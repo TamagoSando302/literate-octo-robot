@@ -300,6 +300,8 @@ def main():
             part_name = PART_NAMES[p_idx]
             st = damage_map.get(part_name, "ok")
             part_tris = record_triangles_colored(records[r_idx], state=st)
+            if not part_tris and r_idx != p_idx and st != "lost":
+                part_tris = record_triangles_colored(records[p_idx], state=st)
             if st != "lost":
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
             all_tris.extend(part_tris)
