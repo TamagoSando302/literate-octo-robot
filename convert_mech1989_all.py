@@ -111,36 +111,29 @@ def rod_triangles(p0, p1, radius=0.04):
     return tris
 
 
-def _bbox_center(tlist):
-    xs, ys, zs = list(), list(), list()
-    for _, v0, v1, v2, _ in tlist:
-        for v in (v0, v1, v2):
-            xs.append(v[0]); ys.append(v[1]); zs.append(v[2])
-    if not xs:
-        return (0.0, 0.0, 0.0)
-    return ((min(xs)+max(xs))*0.5, (min(ys)+max(ys))*0.5, (min(zs)+max(zs))*0.5)
+def _torso_x_center(records, rec_ids):
+    torso_tris = record_triangles_colored(records[rec_ids[4]])
+    xs = [v[0] for _, v0, v1, v2, _ in torso_tris for v in (v0, v1, v2)]
+    return (min(xs) + max(xs)) * 0.5 if xs else 0.0
 
 def patch_death_missing_feet(key, records, rec_ids, p_idx, tris):
-    # Deathモーション(rec_ids >= 54)で元データが間引かれている部位を、
-    # 立ちポーズ(Idle)の完全パーツをバウンディングボックス中心合わせで重ね補完する（回転暴発なし）
-    if rec_ids[p_idx] < 54:
+    # 倒れ込みフレーム(rec_ids >= 54)で脚(p_idx 2:左脚, 3:右脚)が欠損している場合、
+    # そのフレームの「胴体の中心X座標」を軸にして反対側の完全な脚を左右反転して補完する
+    if rec_ids[p_idx] < 54 or p_idx not in (2, 3):
         return tris
     idle_tris = record_triangles_colored(records[p_idx])
-    if key == "BMAPCK" and p_idx == 2:
-        idle_tris = patch_battlemaster_left_foot(key, records, list(range(6)), 2, idle_tris)
-    # 立ちポーズよりポリゴン数が8枚以上欠けている場合のみ補完を実行
-    if len(tris) < len(idle_tris) - 6 and tris:
-        cx_p, cy_p, cz_p = _bbox_center(tris)
-        cx_i, cy_i, cz_i = _bbox_center(idle_tris)
-        dx, dy, dz = cx_p - cx_i, cy_p - cy_i, cz_p - cz_i
-        completed = list()
-        for _, v0, v1, v2, rgb in idle_tris:
-            nv0 = [v0[0] + dx, v0[1] + dy, v0[2] + dz]
-            nv1 = [v1[0] + dx, v1[1] + dy, v1[2] + dz]
-            nv2 = [v2[0] + dx, v2[1] + dy, v2[2] + dz]
-            completed.append((calc_normal(nv0, nv1, nv2), nv0, nv1, nv2, rgb))
-            completed.append((calc_normal(nv0, nv2, nv1), nv0, nv2, nv1, rgb))
-        return completed
+    opp_idx = 3 if p_idx == 2 else 2
+    opp_tris = record_triangles_colored(records[rec_ids[opp_idx]])
+    # 自分の脚が立ちポーズより明らかに欠けていて、反対側の脚の方がポリゴンが多い場合のみ実行
+    if len(tris) < len(idle_tris) - 4 and len(opp_tris) > len(tris):
+        tx = _torso_x_center(records, rec_ids)
+        mirrored = list()
+        for _, v0, v1, v2, rgb in opp_tris:
+            mv0 = [2.0 * tx - v0[0], v0[1], v0[2]]
+            mv1 = [2.0 * tx - v1[0], v1[1], v1[2]]
+            mv2 = [2.0 * tx - v2[0], v2[1], v2[2]]
+            mirrored.append((calc_normal(mv0, mv2, mv1), mv0, mv2, mv1, rgb))
+        return mirrored
     return tris
 
 def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
@@ -320,7 +313,7 @@ def export_all_motions(mech_name, key, records, damage_map, is_damaged):
                 if not part_tris and r_idx != p_idx and st != "lost":
                     part_tris = record_triangles_colored(records[p_idx], state=st)
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
-                pass
+                part_tris = patch_death_missing_feet(key, records, rec_ids, p_idx, part_tris)
                 all_tris.extend(part_tris)
 
             if all_tris:
@@ -388,7 +381,7 @@ def main():
                 part_tris = record_triangles_colored(records[p_idx], state=st)
             if st != "lost":
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
-                pass
+                part_tris = patch_death_missing_feet(key, records, rec_ids, p_idx, part_tris)
             all_tris.extend(part_tris)
 
         out_dir = os.path.join(OUT_BASE, mech_name)
