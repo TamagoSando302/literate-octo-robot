@@ -131,13 +131,14 @@ def record_triangles_colored(record, state="ok"):
     if state == "lost":
         return []
     tris = []
-    for prim in iter_runtime_primitives(record, index_mode="auto"):
+    verts = [[float(v[0]) / 64.0, float(v[2]) / 64.0, -float(v[1]) / 64.0] for v in getattr(record, "vertices", list())]
+    for prim, idxs in iter_runtime_primitives(record, index_mode="auto"):
         shade = 7
         if getattr(prim, "shadeBytes", None):
             sb = prim.shadeBytes
             shade = ((sum(sb[:4]) + 2) // 4) & 0x0F if len(sb) >= 4 else (sb[0] & 0x0F)
         rgb = DAMAGE_RGB.get(state, EGA_PALETTE[shade])
-        pts = prim.points
+        pts = [verts[i] for i in idxs if i < len(verts)]
         if prim.kind == "line" and len(pts) >= 2:
             for n, a, b, c in rod_triangles(pts[0], pts[1], radius=0.04):
                 tris.append((n, a, b, c, rgb))
@@ -145,6 +146,7 @@ def record_triangles_colored(record, state="ok"):
             for j in range(1, len(pts) - 1):
                 v0, v1, v2 = pts[0], pts[j], pts[j + 1]
                 tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
+                tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
     return tris
 
 def write_stl(out_path, title, tris):
