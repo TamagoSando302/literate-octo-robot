@@ -112,7 +112,7 @@ def rod_triangles(p0, p1, radius=0.04):
 
 def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
     # p_idx == 2 (Record 2: 左脚) に対して、Record 3 (右脚) の頂点30番目以降の足先データをX軸反転して補完
-    if key != "BMAPCK" or p_idx != 2 or len(records) <= 3:
+    if key != "BMAPCK" or p_idx != 2 or rec_ids[p_idx] != 2 or len(records) <= 3:
         return tris
     r2_verts = getattr(records[2], "vertices", list())
     r3_verts = getattr(records[3], "vertices", list())
