@@ -111,21 +111,31 @@ def rod_triangles(p0, p1, radius=0.04):
     return tris
 
 def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
-    if key != "BMAPCK" or p_idx != 3:
+    # p_idx == 2 (Record 2: 左脚) に対して、Record 3 (右脚) の頂点30番目以降の足先データをX軸反転して補完
+    if key != "BMAPCK" or p_idx != 2 or len(records) <= 3:
         return tris
-    r_right_idx = rec_ids[2]
-    if r_right_idx >= len(records):
+    r2_verts = getattr(records[2], "vertices", list())
+    r3_verts = getattr(records[3], "vertices", list())
+    if len(r3_verts) <= 30:
         return tris
-    # 右脚(p_idx=2)の足先部分(Z座標が低い頂点を持つ面)をX軸反転して左脚へ補完
-    right_tris = record_triangles_colored(records[r_right_idx], state="ok")
-    foot_tris = []
-    for n, v0, v1, v2, rgb in right_tris:
-        if min(v0[2], v1[2], v2[2]) < -0.55 or max(v0[2], v1[2], v2[2]) < -0.35:
-            mv0 = (-v0[0], v0[1], v0[2])
-            mv1 = (-v1[0], v1[1], v1[2])
-            mv2 = (-v2[0], v2[1], v2[2])
-            foot_tris.append((calc_normal(mv0, mv2, mv1), mv0, mv2, mv1, rgb))
-    return tris + foot_tris
+    # Record 2 の先頭30頂点 + Record 3 の30番目以降の頂点(X座標を反転)を結合
+    base_v = [[float(v[0]) / 64.0, float(v[2]) / 64.0, -float(v[1]) / 64.0] for v in r2_verts[:30]]
+    donor_v = [[-float(v[0]) / 64.0, float(v[2]) / 64.0, -float(v[1]) / 64.0] for v in r3_verts[30:]]
+    combined_verts = base_v + donor_v
+    added_tris = list()
+    for prim, idxs in iter_runtime_primitives(records[3], index_mode="auto"):
+        if any(i >= 30 for i in idxs) and len(idxs) >= 3:
+            shade = 7
+            if getattr(prim, "shadeBytes", None):
+                sb = prim.shadeBytes
+                shade = ((sum(sb[:4]) + 2) // 4) & 0x0F if len(sb) >= 4 else (sb[0] & 0x0F)
+            rgb = EGA_PALETTE[shade]
+            pts = [combined_verts[i] for i in idxs if i < len(combined_verts)]
+            for j in range(1, len(pts) - 1):
+                v0, v1, v2 = pts[0], pts[j], pts[j + 1]
+                added_tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
+                added_tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
+    return tris + added_tris
 
 def record_triangles_colored(record, state="ok"):
     if state == "lost":
