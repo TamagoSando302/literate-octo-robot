@@ -193,6 +193,20 @@ def main():
                         rec_tris.append(tri)
                         rec_tris_col.append((tri, rgb))
             if rec_tris:
+                if base == "BMAPCK" and ri == 3 and len(records) > 2 and getattr(records[2], "vertices", None):
+                    r_verts = [[float(getattr(v, "x", v[0])) / 64.0, -float(getattr(v, "y", v[1])) / 64.0, float(getattr(v, "z", v[2])) / 64.0] for v in records[2].vertices]
+                    for prim2, idxs2 in iter_runtime_primitives(records[2], index_mode="auto"):
+                        if getattr(prim2, "kind", "").startswith("polygon") and len(idxs2) >= 3:
+                            pts2 = [r_verts[i] for i in idxs2]
+                            # 足先エリア（Y座標が膝より下の部分）をX軸反転(-x)して左足へ補完
+                            if min(p[1] for p in pts2) < -15.0:
+                                rgb2 = DAMAGE_TINTS[p_state] if p_state in DAMAGE_TINTS else get_rgb(prim2)
+                                m_pts = [[-p[0], p[1], p[2]] for p in pts2]
+                                for k in range(1, len(m_pts) - 1):
+                                    tf = (m_pts[0], m_pts[k+1], m_pts[k])
+                                    tb = (m_pts[0], m_pts[k], m_pts[k+1])
+                                    rec_tris.extend((tf, tb))
+                                    rec_tris_col.extend(((tf, rgb2), (tb, rgb2)))
                 write_stl(os.path.join(mech_dir, f"{base}_part_{ri:02d}.stl"), rec_tris)
                 all_tris.extend(rec_tris)
                 part_meshes.append((f"{base}_part_{ri:02d}", rec_tris_col))
