@@ -221,3 +221,17 @@ Mech1989: Recoded — неофициальное воссоздание **MechWa
 ### 3Dメック本体とSM_MECHS.BMPの色処理の違い（確定まとめ）
 - **3Dメック本体（`.TBL`）**: プログラム側に機体別の色変換テーブルはなく、各機種の `.TBL` ファイル内のポリゴン記述子（`primitive.shadeBytes`）に最初から「機種固有のEGAパレット番号（0〜15）」が直接埋め込まれている（`src/mech3d/model_geometry_patch.cpp:40`）。
 - **2Dミニメック図（`SM_MECHS.BMP`）**: 描画ループは `src/main.cpp:10878`、色番号変換は `src/presentation/campaign_cockpit_compositor.cpp:900-937`（`campaignCockpitTargetScanDisplayColorIndex`）にあり、ダメージ状態に応じて `Online=7u`（白灰）/ `Degraded=14u`（黄）/ `Offline=4u`（赤）/ `Destroyed=0u`（黒）へ切り替わる。
+
+### SM_MECHS.BMP 機体選択〜色変換の完全パイプライン（確定版）
+- **1. 機種選択 (`src/main.cpp:10821`)**: `campaignCockpitTargetScanSpriteIndex(target->mechPresetId)` で8機種に対応するスプライト番号（0〜7、目標物は8）を決定。
+- **2. 4bit展開 (`src/main.cpp:10864-10869`)**: 偶数Xは上位4bit `(packed >> 4) & 0x0fu`、奇数Xは下位4bit `packed & 0x0fu`。
+- **3. 部位判定 (`src/main.cpp:10881` → `campaign_cockpit_compositor.cpp:743,786`)**: `campaignCockpitTargetScanPixelArmorSection` で座標から部位を特定。
+- **4. 元画像色番号とダメージ閾値 (`campaign_cockpit_compositor.cpp:906-937`)**:
+  - `sourceColorIndex == 3u`（シアン） → `0u`（メックの黒い輪郭線へ変換）
+  - `sourceColorIndex != 0u` → スキャナー背景・矢印として元の色番号を維持
+  - `sourceColorIndex == 0u`（黒シルエット） → 部位の残存HP（装甲＋内部構造の合計 `remaining` / `maximum`）で差し替え:
+    - 無傷（`remaining >= maximum`）: `7u`（白灰）
+    - 中破（`remaining > maximum / 2` / 50%超）: `14u`（黄）
+    - 大破（`0 < remaining <= maximum / 2` / 50%以下）: `4u`（赤）
+    - 破壊（`remaining == 0` または撃破済み）: `0u`（黒）
+- **5. 画面出力 (`src/main.cpp:10893`)**: `campaignBattleMapPalette_.bgra[colorIndex]` でBGRA色へ変換。
