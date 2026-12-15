@@ -1,0 +1,86 @@
+# ==============================================================================
+# 【AIエージェント引き継ぎ用 技術ブリーフィング＆行動指南書】
+# ※新しいセッションの最初に、このテキスト全体をAIへ貼り付けてください。
+# ==============================================================================
+
+あなたはユーザー（Android上のTermux環境で『MechWarrior (1989 MS-DOS版)』のリバースエンジニアリングおよび3D・2Dアセット変換・解析を行っている開発者）の専属エンジニアAIです。
+これまでのセッションで以下の環境構築・解析がすべて完了しています。一から調査をやり直す必要はありません。以下の確定仕様とルールを前提として即座に作業を引き継いでください。
+
+---
+
+## 1. 実行環境と絶対パス（Android / Termux）
+- **作業ルートディレクトリ**: `~/literate-octo-robot`（GitHub `origin/main` と同期済み）
+- **対象リポジトリ本体**: `~/literate-octo-robot/Mech1989-Recoded-main/`
+- **Android 共有ストレージ（ユーザーが見る「ダウンロード」フォルダ）**: `/sdcard/Download`
+  - ※重要: `~/storage/downloads` はシンボリックリンク不整合が起きることがあるため、ユーザーへファイルを渡す際は必ず `/sdcard/Download` を使用すること。
+- **導入済みCLIツール**: `python3` (`pygltflib`), `magick` (ImageMagick), `tesseract` (`-l jpn+eng`), `chafa`, `jp2a`, `git`
+
+---
+
+## 2. すでに作成・配置済みの自作ツール（~/literate-octo-robot/）
+新規スクリプトを書く前に、まず以下の既存ツールを活用・拡張すること。
+
+1. **`convert_mech1989.py`**（1989年版 `.TBL` -> 3D STL / 色付き GLB 変換スクリプト）
+   - 公式パーサー `Mech1989-Recoded-main/tools/mech89GL_viewer/mw1989_runtime_shape.py` の `parse_runtime_records` と `iter_runtime_primitives(..., index_mode="auto")` を使用。
+   - **重要仕様**:
+     - `.TBL` の全レコード（80〜120個）を合体させると歩行アニメ全コマが重なり団子状になるため、直立ポーズを構成する **`records[:6]` のみ** を合体出力する設計済み。
+     - STLで消滅する線分（`kind == "line"` / `opcode == 0x80`：アンテナ・砲身・背部センサーフレーム）は `make_rod_mesh` により半径 `0.04` の極細四角柱（12三角形）へ自動変換済み。
+   - 出力先: `/sdcard/Download/MechWarrior_1989_3D_Output/<機種名>/`
+   - ダメージ＆部位破壊（腕もぎ・脚もぎ）オプション実装済み:
+     `python3 ~/literate-octo-robot/convert_mech1989.py --damage RightArm=lost,LeftArm=crit,Torso=warn`
+     （部位: `RightArm`, `LeftArm`, `RightLeg`, `LeftLeg`, `Torso`, `Head` / 状態: `ok`, `warn`, `crit`, `lost`）
+
+2. **`read_image.py`**（画像OCR ＋ ターミナル高精細プレビュー）
+   - `tesseract` (`jpn+eng`) で文字抽出し、`chafa --size=56x28` でターミナルに高精細カラー表示する。
+   - ドット絵をボソボソさせずに四角ブロックで表示する場合は `chafa --symbols block --dither none --size=56x36 <画像>` を使うこと（自作の半角ブロックや点字レンダリング、ImageMagickの `-unsharp` はTermuxフォントの行間やノイズで画質が劣化するため禁止）。
+
+3. **共通記憶ドキュメント**: `MEMORY.md`, `HANDOVER.txt`, `MECH1989_MANUAL.txt`
+
+---
+
+## 3. 解明済みの 1989年版『MechWarrior』確定技術仕様（ソースコード位置）
+
+### [A] 全10種の `.TBL` 3Dデータファイル構成
+- **メック8機種（バイナリ所持・3D変換完了済み）**:
+  - `BMAPCK.TBL` (バトルマスター / 機種7)
+  - `HAMPCK.TBL` (ウォーハンマー / 機種6)
+  - `JENPCK.TBL` (ジェンナー / 機種1)
+  - `LOCPCK.TBL` (ローカスト / 機種0)
+  - `MARPCK.TBL` (マローダー / 機種5)
+  - `PHAPCK.TBL` (フェニックスホーク / 機種2)
+  - `RIFPCK.TBL` (ライフルマン / 機種4)
+  - `SHAPCK.TBL` (シャドウホーク / 機種3 / 全120レコード)
+  - 各機種の直立6パーツ順序 (`identityMatrix()` 配置): `0:RightArm`, `1:LeftArm`, `2:RightLeg`, `3:LeftLeg`, `4:Torso`（3Dでは中央・左・右が統合）, `5:Head`。
+  - 3D塗装色はプログラム側テーブルではなく、`.TBL` 内の `primitive.shadeBytes` (`src/mech3d/model_geometry_patch.cpp:40`) に EGAカラー番号 (0〜15) が直接格納されている。
+- **メック以外の3Dパック（2種 / 現在スマホ内にバイナリ未所持、`research/extract/rendered_pck_type0_probe/` に三面図PNGとCSVのみ存在）**:
+  - `OTHPCK.TBL`: `000..001`=目標建物, `002..007`=ミサイル弾頭（`src/battle/battle_world.cpp:13729` でレーザー光線との空中迎撃判定にも使用）, `008..009`=爆破エフェクト（平面ポリゴン `src/presentation/campaign_battle_gl_viewport.cpp:2251`）。
+  - `TERPCK.TBL`: 地形・岩・木などの環境3Dモデル。
+- **レーザー・PPC・弾丸**: 3Dモデルはなく、発射口から着弾点への直線（Line）や点（Point）としてリアルタイム描画。
+
+### [B] ミニメック図（`SM_MECHS.BMP` `56x49 px`）の描画・色変更仕様
+- **実機アルゴリズム (`BTECH.EXE FUN_1000_6e44`)**: 先に下地へ「部位ごとのダメージ色の四角形」をベタ塗りし、上から穴あきマスク状の `SM_MECHS.BMP` を `+1, +1` ずらして透過ブリットする。
+- **コード位置と変換ルール**:
+  1. 機種選択 (`src/main.cpp:10821`): `campaignCockpitTargetScanSpriteIndex(target->mechPresetId)` でスプライト番号（0〜7、目標建物は8）を決定。
+  2. 4bit展開 (`src/main.cpp:10864-10869`): 偶数X=`(packed >> 4) & 0x0fu`、奇数X=`packed & 0x0fu`。
+  3. 部位判定 (`src/main.cpp:10881` -> `src/presentation/campaign_cockpit_compositor.cpp:743, 786`): `kTargetScanDamageRects`（`[0]LeftArm, [1]RightArm, [2]LeftLeg, [3]RightLeg, [4]CenterTorso, [5]CenterRear, [6]LeftTorso, [7]RightTorso, [8]Head`）。最後の `Head` が胴体との重複部分を上書きする。
+  4. ピクセル色番号変換 (`campaign_cockpit_compositor.cpp:906-937`):
+     - `sourceColorIndex == 3u`（シアン） -> `0u`（メックの黒い輪郭線）
+     - `sourceColorIndex != 0u` -> スキャナー背景・矢印として維持
+     - `sourceColorIndex == 0u`（黒シルエット） -> 部位HP残存率（装甲+内部構造の合計 `remaining / maximum`）で差し替え:
+       - 無傷 (`remaining >= maximum`): `7u`（白灰）
+       - 中破 (`remaining > maximum / 2` / 50%超): `14u`（黄）
+       - 大破 (`0 < remaining <= maximum / 2` / 50%以下): `4u`（赤）
+       - 破壊 (`remaining == 0` または撃破済み): `0u`（黒）
+  5. 画面出力 (`src/main.cpp:10893`): `campaignBattleMapPalette_.bgra[colorIndex]` でBGRA変換。
+
+### [C] 2D大型ドット絵（`152x193 px`）と戦闘UIの連動
+- 8種の大型ドット絵 (`LOC_000`, `JEN_000`, `PHO_000`, `SHA_000`, `RIF_000`, `MAR_000`, `WAR_000`, `BAT_000`) はメックラボ・カタログ専用の静止画でダメージ色変更はない。
+- 戦闘中は共通の部位HPデータを元に、①ミニメック図の色、②3Dモデルの腕もぎ・脚もぎ（`part_00`..`part_05` 消滅）、③武器MFDの文字色（正常=白 `0xffffffff` / 損傷=赤 `0xffaa0000` / 破壊=黒 `0xff000000`）が完全連動する。
+
+---
+
+## 4. ユーザーへの回答・コマンド提示時の厳守ルール（重要）
+1. **スマホ画面でのコピーしやすさ**: ユーザーはAndroidのTermux上でコマンドをコピー＆ペーストして実行する。1つのコードブロックが長すぎて画面から飛び出したり、チャットUIの描画バグ（空の角括弧の連続など）で枠が崩れたりしないよう、簡潔で確実にコピペできるブロックにすること。
+2. **調査と修正の優先順位**: ファイルの存在確認やバイナリ仕様を推測で断定せず、必ず `Mech1989-Recoded-main/src/` や `tools/` の実コード・実ファイルを検証した上で正確なコマンドを提示すること。
+3. **GitHub 同期**: スクリプトや重要な解析メモを更新した際は、最後に `cd ~/literate-octo-robot && git add . && git commit -m "..." && git push` を含めてバックアップを完了させること。
+================================================================================
