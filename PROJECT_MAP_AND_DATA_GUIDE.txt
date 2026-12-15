@@ -71,3 +71,16 @@
 ※ 今後、元の MS-DOS アーカイブから `OTHPCK.TBL` や `TERPCK.TBL` のバイナリ本体を入手して `/sdcard/Download` に保存すれば、
    メック8機種と同じ公式パーサー（`mw1989_runtime_shape.py`）で STL / GLB 化が可能。
 ================================================================================
+
+■ 5. 機体当たり判定（射線レイキャスト・胴体3分割・腕もぎ判定消滅）
+  - `src/battle/battle_hit_geometry.cpp` (18〜75行 `battleMechHitPose` / `battleMechHitPointToBind`)
+    * 歩行アニメーションフレーム（`walkPoses`）と胴体旋回角（`torsoYaw`）をリアルタイム適用した
+      3D三角形メッシュ（`posed.triangles`）を生成し、着弾座標は逆行列で立ちポーズ基準（`bindPose`）へ逆変換。
+  - `src/battle/battle_world.cpp`
+    * 6488〜6528行: 破壊済みパーツ（`hiddenComponentIds` / `disabledComponentIds`）の三角形をスキップ
+      （腕もぎ・脚もぎ後は当たり判定も消滅）し、射線と全三角形の最小距離交差（`rayTriangleDistance`）を判定。
+    * 6531〜6558行 (`provisionalTorsoSection`): 胴体（`Torso`）ヒット時、横幅（`minimumX..maximumX`）を3等分し、
+      左1/3=`RightTorso`、右1/3=`LeftTorso`、中央1/3は射線の前後向き（`localDirection.z > 0.0` で `CenterRear`、
+      `<= 0.0` で `CenterTorso`）へ自動振り分け。
+    * 6560〜6570行 (`systemRoleForArmorSection`): 命中部位に応じたシステム障害連動（`Head`→`Cockpit`, `Arm`→`Weapons` 等）。
+================================================================================
