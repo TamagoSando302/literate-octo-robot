@@ -111,73 +111,36 @@ def rod_triangles(p0, p1, radius=0.04):
     return tris
 
 
-def _fit_idle_to_posed(idle_tris, posed_tris):
-    # 立ちポーズ(idle)の完全パーツを、倒れ込みパーツ(posed)の重心と傾き(主軸)に合わせて回転・移動する
-    import math
-    def get_pts(tlist):
-        pts = list()
-        for _, v0, v1, v2, _ in tlist:
-            pts.extend((v0, v1, v2))
-        return pts
-
-    i_pts = get_pts(idle_tris)
-    p_pts = get_pts(posed_tris)
-    if not i_pts or not p_pts:
-        return idle_tris
-
-    ic = [sum(p[k] for p in i_pts) / len(i_pts) for k in range(3)]
-    pc = [sum(p[k] for p in p_pts) / len(p_pts) for k in range(3)]
-
-    # 最も遠い頂点方向（パーツの長手軸）を求めて回転角を合わせる
-    def main_dir(pts, c):
-        best = [0.0, 1.0, 0.0]
-        best_d = -1.0
-        for p in pts:
-            v = [p[k] - c[k] for k in range(3)]
-            d = v[0]*v[0] + v[1]*v[1] + v[2]*v[2]
-            if d > best_d:
-                best_d = d
-                best = v
-        ln = math.sqrt(max(best_d, 1e-9))
-        return [best[k] / ln for k in range(3)]
-
-    u = main_dir(i_pts, ic)
-    v = main_dir(p_pts, pc)
-    # ロドリゲスの回転公式でベクトル u を v へ回転
-    cx, cy, cz = u[1]*v[2] - u[2]*v[1], u[2]*v[0] - u[0]*v[2], u[0]*v[1] - u[1]*v[0]
-    dot = max(-1.0, min(1.0, u[0]*v[0] + u[1]*v[1] + u[2]*v[2]))
-    s = math.sqrt(cx*cx + cy*cy + cz*cz)
-
-    def rot(pt):
-        px, py, pz = pt[0] - ic[0], pt[1] - ic[1], pt[2] - ic[2]
-        if s < 1e-6:
-            rx, ry, rz = (px, py, pz) if dot > 0 else (-px, -py, -pz)
-        else:
-            kx, ky, kz = cx / s, cy / s, cz / s
-            c_ang = dot
-            k_dot_p = kx*px + ky*py + kz*pz
-            rx = px*c_ang + (ky*pz - kz*py)*s + kx*k_dot_p*(1.0 - c_ang)
-            ry = py*c_ang + (kz*px - kx*pz)*s + ky*k_dot_p*(1.0 - c_ang)
-            rz = pz*c_ang + (kx*py - ky*px)*s + kz*k_dot_p*(1.0 - c_ang)
-        return [rx + pc[0], ry + pc[1], rz + pc[2]]
-
-    fitted = list()
-    for _, v0, v1, v2, rgb in idle_tris:
-        nv0, nv1, nv2 = rot(v0), rot(v1), rot(v2)
-        fitted.append((calc_normal(nv0, nv1, nv2), nv0, nv1, nv2, rgb))
-        fitted.append((calc_normal(nv0, nv2, nv1), nv0, nv2, nv1, rgb))
-    return fitted
+def _bbox_center(tlist):
+    xs, ys, zs = list(), list(), list()
+    for _, v0, v1, v2, _ in tlist:
+        for v in (v0, v1, v2):
+            xs.append(v[0]); ys.append(v[1]); zs.append(v[2])
+    if not xs:
+        return (0.0, 0.0, 0.0)
+    return ((min(xs)+max(xs))*0.5, (min(ys)+max(ys))*0.5, (min(zs)+max(zs))*0.5)
 
 def patch_death_missing_feet(key, records, rec_ids, p_idx, tris):
-    # Deathモーション(rec_ids >= 54)で立ちポーズよりポリゴンが欠損している部位を、
-    # 立ちポーズ(records[p_idx])の完全パーツから姿勢フィットさせて補完する
+    # Deathモーション(rec_ids >= 54)で元データが間引かれている部位を、
+    # 立ちポーズ(Idle)の完全パーツをバウンディングボックス中心合わせで重ね補完する（回転暴発なし）
     if rec_ids[p_idx] < 54:
         return tris
     idle_tris = record_triangles_colored(records[p_idx])
     if key == "BMAPCK" and p_idx == 2:
         idle_tris = patch_battlemaster_left_foot(key, records, list(range(6)), 2, idle_tris)
-    if len(tris) < len(idle_tris) - 4:
-        return _fit_idle_to_posed(idle_tris, tris)
+    # 立ちポーズよりポリゴン数が8枚以上欠けている場合のみ補完を実行
+    if len(tris) < len(idle_tris) - 6 and tris:
+        cx_p, cy_p, cz_p = _bbox_center(tris)
+        cx_i, cy_i, cz_i = _bbox_center(idle_tris)
+        dx, dy, dz = cx_p - cx_i, cy_p - cy_i, cz_p - cz_i
+        completed = list()
+        for _, v0, v1, v2, rgb in idle_tris:
+            nv0 = [v0[0] + dx, v0[1] + dy, v0[2] + dz]
+            nv1 = [v1[0] + dx, v1[1] + dy, v1[2] + dz]
+            nv2 = [v2[0] + dx, v2[1] + dy, v2[2] + dz]
+            completed.append((calc_normal(nv0, nv1, nv2), nv0, nv1, nv2, rgb))
+            completed.append((calc_normal(nv0, nv2, nv1), nv0, nv2, nv1, rgb))
+        return completed
     return tris
 
 def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
