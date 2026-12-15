@@ -10,19 +10,14 @@ IMAGE_EXTS = {
 
 DENSE_CHARS = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
 
-# 2x2ピクセルの明暗パターンに対応する16種のクォーターブロック文字
-QUAD_BLOCKS = [
-    " ", "▘", "▝", "▀",
-    "▖", "▌", "▞", "▛",
-    "▗", "▚", "▐", "▜",
-    "▄", "▙", "▟", "█"
+# 点字ブロック(2x4ピクセル)のビット配置
+BRAILLE_BITS = [
+    (0, 0, 0x01), (0, 1, 0x02), (0, 2, 0x04), (0, 3, 0x40),
+    (1, 0, 0x08), (1, 1, 0x10), (1, 2, 0x20), (1, 3, 0x80)
 ]
 
-def get_ppm_pixels(img_path, width, sharpen=True):
-    cmd = ["magick", img_path, "-resize", f"{width}x"]
-    if sharpen:
-        cmd += ["-unsharp", "0x1+1.2+0.05", "-modulate", "105,120,100"]
-    cmd += ["-compress", "none", "ppm:-"]
+def get_ppm_pixels(img_path, width):
+    cmd = ["magick", img_path, "-resize", f"{width}x", "-unsharp", "0x1+1.5+0.05", "-modulate", "110,130,100", "-compress", "none", "ppm:-"]
     out = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL)
     tokens = [t for line in out.splitlines() if not line.startswith("#") for t in line.split()]
     if len(tokens) < 4 or tokens[0] != "P3":
@@ -38,83 +33,57 @@ def get_ppm_pixels(img_path, width, sharpen=True):
         pixels.append(row)
     return w, h, pixels
 
-def render_visual(img_path, width=96, mode="hd"):
+def render_visual(img_path, width=56, mode="braille"):
     try:
-        if mode == "hd":
-            # 横2倍・縦2倍の解像度(2x2クォーターブロック)で輪郭を極限までシャープに描画
-            data = get_ppm_pixels(img_path, width * 2, sharpen=True)
+        if mode == "braille":
+            # 背景色を使わず点字(2x4=8ドット)と前景色だけで描くため行間の縞模様がゼロになる
+            data = get_ppm_pixels(img_path, width * 2)
             if not data:
                 return "(画像変換不可)"
             w, h, pixels = data
             lines = []
-            for y in range(0, h - 1, 2):
+            for y in range(0, h - 3, 4):
                 row_str = ""
                 for x in range(0, w - 1, 2):
-                    tl = pixels[y][x]
-                    tr = pixels[y][x+1]
-                    bl = pixels[y+1][x]
-                    br = pixels[y+1][x+1]
-                    quads = [tl, tr, bl, br]
-                    lums = [0.299*r + 0.587*g + 0.114*b for r, g, b in quads]
-                    avg_lum = sum(lums) / 4.0
-                    mask = 0
-                    fg_cols, bg_cols = [], []
-                    for i, (col, lum) in enumerate(zip(quads, lums)):
-                        if lum >= avg_lum:
-                            mask |= (1 << i)
-                            fg_cols.append(col)
-                        else:
-                            bg_cols.append(col)
-                    if not fg_cols: fg_cols = quads
-                    if not bg_cols: bg_cols = fg_cols
-                    fr = sum(c[0] for c in fg_cols) // len(fg_cols)
-                    fg = sum(c[1] for c in fg_cols) // len(fg_cols)
-                    fb = sum(c[2] for c in fg_cols) // len(fg_cols)
-                    br_c = sum(c[0] for c in bg_cols) // len(bg_cols)
-                    bg_c = sum(c[1] for c in bg_cols) // len(bg_cols)
-                    bb_c = sum(c[2] for c in bg_cols) // len(bg_cols)
-                    row_str += f"\033[38;2;{fr};{fg};{fb}m\033[48;2;{br_c};{bg_c};{bb_c}m{QUAD_BLOCKS[mask]}"
+                    code = 0x2800
+                    active_cols = []
+                    for dx, dy, bit in BRAILLE_BITS:
+                        r, g, b = pixels[y + dy][x + dx]
+                        lum = 0.299 * r + 0.587 * g + 0.114 * b
+                        if lum > 35:
+                            code |= bit
+                            active_cols.append((r, g, b))
+                    if active_cols:
+                        ar = sum(c[0] for c in active_cols) // len(active_cols)
+                        ag = sum(c[1] for c in active_cols) // len(active_cols)
+                        ab = sum(c[2] for c in active_cols) // len(active_cols)
+                        row_str += f"\033[38;2;{ar};{ag};{ab}m{chr(code)}"
+                    else:
+                        row_str += " "
                 lines.append(row_str + "\033[0m")
             return "\n".join(lines)
 
-        data = get_ppm_pixels(img_path, width, sharpen=True)
+        data = get_ppm_pixels(img_path, width)
         if not data:
             return "(画像変換不可)"
         w, h, pixels = data
         lines = []
-
-        if mode == "color":
-            for y in range(0, h, 2):
-                row_str = ""
-                for x in range(w):
-                    r1, g1, b1 = pixels[y][x]
-                    r2, g2, b2 = pixels[y+1][x] if y + 1 < h else (0, 0, 0)
-                    row_str += f"\033[38;2;{r1};{g1};{b1}m\033[48;2;{r2};{g2};{b2}m▀"
-                lines.append(row_str + "\033[0m")
-        elif mode == "color_ascii":
-            for y in range(0, h, 2):
-                row_str = ""
-                for x in range(w):
-                    r, g, b = pixels[y][x]
-                    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-                    ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+        for y in range(0, h, 2):
+            row_str = ""
+            for x in range(w):
+                r, g, b = pixels[y][x]
+                lum = int(0.299 * r + 0.587 * g + 0.114 * b)
+                ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+                if mode == "color_ascii":
                     row_str += f"\033[38;2;{r};{g};{b}m{ch}"
-                lines.append(row_str + "\033[0m")
-        else:
-            for y in range(0, h, 2):
-                row_str = ""
-                for x in range(w):
-                    r, g, b = pixels[y][x]
-                    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-                    ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+                else:
                     row_str += ch
-                lines.append(row_str)
-
+            lines.append(row_str + ("\033[0m" if mode == "color_ascii" else ""))
         return "\n".join(lines)
     except Exception as e:
         return f"(描画エラー: {e})"
 
-def analyze_single_image(img_path, psm_mode="3", width=96, art_mode="hd"):
+def analyze_single_image(img_path, psm_mode="3", width=56, art_mode="braille"):
     size_info = "不明"
     try:
         size_info = subprocess.check_output(["magick", "identify", "-format", "%wx%h px (%m)", img_path], text=True).strip()
@@ -166,13 +135,13 @@ def analyze_single_image(img_path, psm_mode="3", width=96, art_mode="hd"):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: 96] [表示: hd / color / color_ascii / text]")
+        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: 56] [表示: braille / color_ascii / text]")
         sys.exit(1)
 
     target = sys.argv[1]
     psm = sys.argv[2] if len(sys.argv) >= 3 else "3"
-    width = int(sys.argv[3]) if len(sys.argv) >= 4 else 96
-    art_mode = sys.argv[4] if len(sys.argv) >= 5 else "hd"
+    width = int(sys.argv[3]) if len(sys.argv) >= 4 else 56
+    art_mode = sys.argv[4] if len(sys.argv) >= 5 else "braille"
 
     if os.path.isdir(target):
         found = []
