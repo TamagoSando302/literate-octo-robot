@@ -3,7 +3,8 @@ import subprocess
 
 # ==============================================================================
 #  【ミニメック図 カスタムテンプレート】
-#  ★下の「1. 機種」「2. 複数部位のダメージ状態」「3. 保存するかどうか」を書き換えるだけ！
+#  ★下の「1. 機種」と「2. 複数部位のダメージ状態」を書き換えて実行するだけ！
+#  ※画像表示後に「画像を保存しますか？ [y/n]: 」と聞いてきます。
 # ==============================================================================
 
 # 【1. 機種を選ぶ】 0 〜 7 の数字を入れる
@@ -26,27 +27,6 @@ PARTS = {
     "RightLeg":    2,  # 右脚               → 2（赤色）
 }
 
-# 【3. 高画質PNGとしてダウンロードフォルダに保存するか】（任意）
-#   False = 画面に見るだけ（保存しない）
-#   True  = /sdcard/Download/minimech_preview.png にも保存する
-SAVE_PNG = False
-
-# ==============================================================================
-#  【同時に2つ以上の部位を変える！コピペ用パターン例】
-#
-#  ■ パターン1：頭と中央胴の2箇所を同時に赤く（大破）したいとき
-#    "Head": 2, "CenterTorso": 2 に変える（他は 0）
-#
-#  ■ パターン2：両腕を黄色（中破）にしつつ、左脚を黒（破壊）にしたいとき
-#    "LeftArm": 1, "RightArm": 1, "LeftLeg": 3 に変える（他は 0）
-#
-#  ■ パターン3：右半身（右腕・右胴・右脚）の3箇所を同時に真っ赤にしたいとき
-#    "RightArm": 2, "RightTorso": 2, "RightLeg": 2 に変える（他は 0）
-# ==============================================================================
-
 STATE_NAMES = {0: "ok", 1: "warn", 2: "crit", 3: "dead"}
 arg_str = ",".join(f"{k}={STATE_NAMES.get(v, 'ok')}" for k, v in PARTS.items())
-cmd = ["python3", os.path.expanduser("~/literate-octo-robot/preview_damage.py"), str(MECH_ID), arg_str]
-if SAVE_PNG:
-    cmd.append("--save")
-subprocess.run(cmd)
+subprocess.run(["python3", os.path.expanduser("~/literate-octo-robot/preview_damage.py"), str(MECH_ID), arg_str])

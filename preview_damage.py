@@ -73,8 +73,11 @@ subprocess.run(["magick", tmp_ppm, tmp_png], check=True)
 print(f"=== 機種 {mech_idx} ({os.path.basename(target_img)}) ダメージ色変更シミュレーション ===")
 subprocess.run(["chafa", "--symbols", "block", "--dither", "none", "--size=56x28", tmp_png])
 os.remove(tmp_ppm)
-if "--save" in sys.argv:
+ans = input("画像を保存しますか？ [y/n]: ").strip().lower()
+if ans == "y":
     import shutil
     shutil.copy(tmp_png, "/sdcard/Download/minimech_preview.png")
     print("高画質PNG保存先: /sdcard/Download/minimech_preview.png")
+else:
+    print("保存せずに終了しました。")
 os.remove(tmp_png)
