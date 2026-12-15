@@ -119,8 +119,8 @@ def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
     if len(r3_verts) <= 30:
         return tris
     # Record 2 の先頭30頂点 + Record 3 の30番目以降の頂点(X座標を反転)を結合
-    base_v = [[-float(v[0]) / 64.0, float(v[2]) / 64.0, float(v[1]) / 64.0] for v in r2_verts[:30]]
-    donor_v = [[float(v[0]) / 64.0, float(v[2]) / 64.0, float(v[1]) / 64.0] for v in r3_verts[30:]]
+    base_v = [[float(v[0]) / 64.0, float(v[2]) / 64.0, float(v[1]) / 64.0] for v in r2_verts[:30]]
+    donor_v = [[-float(v[0]) / 64.0, float(v[2]) / 64.0, float(v[1]) / 64.0] for v in r3_verts[30:]]
     combined_verts = base_v + donor_v
     added_tris = list()
     for prim, idxs in iter_runtime_primitives(records[3], index_mode="auto"):
@@ -133,14 +133,14 @@ def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
             pts = [combined_verts[i] for i in idxs if i < len(combined_verts)]
             for j in range(1, len(pts) - 1):
                 v0, v1, v2 = pts[0], pts[j], pts[j + 1]
-                added_tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
+                added_tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
     return tris + added_tris
 
 def record_triangles_colored(record, state="ok"):
     if state == "lost":
         return []
     tris = []
-    verts = [[-float(v[0]) / 64.0, float(v[2]) / 64.0, float(v[1]) / 64.0] for v in getattr(record, "vertices", list())]
+    verts = [[float(v[0]) / 64.0, float(v[2]) / 64.0, float(v[1]) / 64.0] for v in getattr(record, "vertices", list())]
     for prim, idxs in iter_runtime_primitives(record, index_mode="auto"):
         shade = 7
         if getattr(prim, "shadeBytes", None):
@@ -155,7 +155,7 @@ def record_triangles_colored(record, state="ok"):
         elif len(pts) >= 3:
             for j in range(1, len(pts) - 1):
                 v0, v1, v2 = pts[0], pts[j], pts[j + 1]
-                tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
+                tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
     return tris
 
 def write_stl(out_path, title, tris):
