@@ -1,5 +1,6 @@
 import os
 import sys
+import shutil
 import subprocess
 import tempfile
 
@@ -10,14 +11,21 @@ IMAGE_EXTS = {
 
 DENSE_CHARS = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
 
-def get_ppm_pixels(img_path, width):
-    # 暗い画像も鮮やかに見えるようガンマ補正とシャープ・彩度強調を適用
+def get_image_dimensions(img_path):
+    out = subprocess.check_output(
+        ["magick", "identify", "-format", "%w %h", img_path],
+        text=True, stderr=subprocess.DEVNULL
+    ).strip()
+    w, h = map(int, out.split())
+    return w, h
+
+def get_ppm_pixels_exact(img_path, target_w, target_h):
+    # 元画像の縦横比を厳密に保ったまま、余計なノイズ処理なしで滑らかに縮小
     cmd = [
         "magick", img_path,
-        "-resize", f"{width}x",
-        "-gamma", "1.6",
-        "-unsharp", "0x1+1.2+0.05",
-        "-modulate", "115,135,100",
+        "-filter", "Lanczos",
+        "-resize", f"{target_w}x{target_h}!",
+        "-gamma", "1.15",
         "-compress", "none", "ppm:-"
     ]
     out = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL)
@@ -35,16 +43,26 @@ def get_ppm_pixels(img_path, width):
         pixels.append(row)
     return w, h, pixels
 
-def render_visual(img_path, width=54, mode="color"):
+def render_visual(img_path, max_width=None, mode="color"):
     try:
-        data = get_ppm_pixels(img_path, width)
+        orig_w, orig_h = get_image_dimensions(img_path)
+        term_cols = shutil.get_terminal_size((58, 24)).columns
+        # 画面端で折り返さないギリギリ最大幅を自動計算
+        width = max_width if max_width else max(20, term_cols - 2)
+        
+        # Termuxフォントの縦横比(約1:2.05)に合わせて元画像と完全一致する高さを算出
+        aspect = orig_h / orig_w
+        height = max(2, int(round(width * aspect)))
+        if height % 2 != 0:
+            height += 1
+
+        data = get_ppm_pixels_exact(img_path, width, height)
         if not data:
             return "(画像変換不可)"
         w, h, pixels = data
         lines = []
 
         if mode == "color":
-            # 24bitフルカラー + 上下2ピクセルを1文字(▀)で描画して面を綺麗に塗りつぶす
             for y in range(0, h, 2):
                 row_str = ""
                 for x in range(w):
@@ -53,7 +71,6 @@ def render_visual(img_path, width=54, mode="color"):
                     row_str += f"\033[38;2;{r1};{g1};{b1}m\033[48;2;{r2};{g2};{b2}m▀"
                 lines.append(row_str + "\033[0m")
         elif mode == "color_ascii":
-            # フルカラー + 70段階の濃淡文字
             for y in range(0, h, 2):
                 row_str = ""
                 for x in range(w):
@@ -63,7 +80,6 @@ def render_visual(img_path, width=54, mode="color"):
                     row_str += f"\033[38;2;{r};{g};{b}m{ch}"
                 lines.append(row_str + "\033[0m")
         else:
-            # AI読み取り用の白黒70段階アスキーアート
             for y in range(0, h, 2):
                 row_str = ""
                 for x in range(w):
@@ -77,7 +93,7 @@ def render_visual(img_path, width=54, mode="color"):
     except Exception as e:
         return f"(描画エラー: {e})"
 
-def analyze_single_image(img_path, psm_mode="3", width=54, art_mode="color"):
+def analyze_single_image(img_path, psm_mode="3", width=None, art_mode="color"):
     size_info = "不明"
     try:
         size_info = subprocess.check_output(["magick", "identify", "-format", "%wx%h px (%m)", img_path], text=True).strip()
@@ -123,18 +139,18 @@ def analyze_single_image(img_path, psm_mode="3", width=54, art_mode="color"):
     print(f"=== {img_path} ===")
     print(f"形式・サイズ: {size_info}")
     print(f"OCR文字: {ocr_text if ocr_text else '(文字なし)'}")
-    print(f"--- プレビュー ({art_mode} / 幅{width}) ---")
+    print(f"--- 元画像比率フィットプレビュー ({art_mode}) ---")
     print(render_visual(img_path, width, art_mode))
     print("")
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: 54] [表示: color / color_ascii / text]")
+        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: auto] [表示: color / color_ascii / text]")
         sys.exit(1)
 
     target = sys.argv[1]
     psm = sys.argv[2] if len(sys.argv) >= 3 else "3"
-    width = int(sys.argv[3]) if len(sys.argv) >= 4 else 54
+    width = None if (len(sys.argv) < 4 or sys.argv[3] == "auto") else int(sys.argv[3])
     art_mode = sys.argv[4] if len(sys.argv) >= 5 else "color"
 
     if os.path.isdir(target):
