@@ -49,6 +49,7 @@ def detect_mech_name(path):
 
 def find_tbl_files():
     search_dirs = [
+        REPO_ROOT,
         os.path.join(REPO_ROOT, "Mech1989-Recoded-main"),
         "/sdcard/Download",
     ]
