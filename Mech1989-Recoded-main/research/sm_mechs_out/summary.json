@@ -1,0 +1,9 @@
+{
+  "tool": "BMP/bmp_extract/bmp_extract.py",
+  "schema_version": 1,
+  "input": ".",
+  "output": "Mech1989-Recoded-main/research/sm_mechs_out",
+  "file_count": 0,
+  "image_count": 0,
+  "files": []
+}

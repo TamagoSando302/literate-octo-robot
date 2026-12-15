@@ -117,11 +117,11 @@ def get_rgb(prim):
 
 def main():
     search_roots = [
-        os.path.expanduser("~/storage/downloads"),
+        os.path.expanduser("/sdcard/Download"),
         os.path.expanduser("~/storage/shared"),
         os.path.expanduser("~/literate-octo-robot"),
     ]
-    out_dir = os.path.expanduser("~/storage/downloads/MechWarrior_1989_3D_Output")
+    out_dir = os.path.expanduser("/sdcard/Download/MechWarrior_1989_3D_Output")
     os.makedirs(out_dir, exist_ok=True)
 
     extract_dir = os.path.join(out_dir, "extracted_source")
