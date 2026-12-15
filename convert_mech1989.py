@@ -144,13 +144,14 @@ def main():
                 continue
             verts = [[float(getattr(v, "x", v[0])) / 64.0, -float(getattr(v, "y", v[1])) / 64.0, float(getattr(v, "z", v[2])) / 64.0] for v in rec.vertices]
             rec_tris, rec_tris_col = list(), list()
-            for prim, idxs in iter_runtime_primitives(rec, index_mode="raw"):
+            for prim, idxs in iter_runtime_primitives(rec, index_mode="auto"):
                 if len(idxs) < 2:
                     continue
+                kind = getattr(prim, "kind", "")
                 rgb = get_rgb(prim)
-                if getattr(prim, "opcode", 0) == 0x80 or len(idxs) == 2:
+                if kind == "line":
                     for li in range(len(idxs) - 1):
-                        rv, rq = make_rod_mesh(verts[idxs[li]], verts[idxs[li+1]], 0.025)
+                        rv, rq = make_rod_mesh(verts[idxs[li]], verts[idxs[li+1]], 0.04)
                         bi = len(verts)
                         verts.extend(rv)
                         for qf in rq:
@@ -158,7 +159,7 @@ def main():
                                 tri = (verts[bi + qf[0]], verts[bi + qf[k]], verts[bi + qf[k+1]])
                                 rec_tris.append(tri)
                                 rec_tris_col.append((tri, rgb))
-                elif len(idxs) >= 3:
+                elif kind.startswith("polygon") and len(idxs) >= 3:
                     for k in range(1, len(idxs) - 1):
                         tri = (verts[idxs[0]], verts[idxs[k]], verts[idxs[k+1]])
                         rec_tris.append(tri)
