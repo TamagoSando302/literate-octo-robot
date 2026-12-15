@@ -110,6 +110,33 @@ def rod_triangles(p0, p1, radius=0.04):
         tris.append((calc_normal(a, c, d), a, c, d))
     return tris
 
+
+def patch_death_missing_feet(key, records, rec_ids, p_idx, tris):
+    # p_idx 2(左脚) と 3(右脚) で、立ちポーズよりポリゴン数が大きく欠けている場合、
+    # 同じフレームの反対側の脚(X軸反転ミラー)の足元ポリゴンを補完する
+    if p_idx not in (2, 3) or rec_ids[p_idx] < 54:
+        return tris
+    idle_tris = record_triangles_colored(records[p_idx])
+    if len(tris) >= len(idle_tris) - 4:
+        return tris
+    opp_idx = 3 if p_idx == 2 else 2
+    opp_rec = rec_ids[opp_idx]
+    if opp_rec >= len(records):
+        return tris
+    opp_tris = record_triangles_colored(records[opp_rec])
+    if len(opp_tris) <= len(tris):
+        return tris
+    # 反対側の脚をX軸反転(-x)し、既存の脚と重ならない足先(Y座標が低い部分)を補完
+    min_y_cur = min((min(v0[1], v1[1], v2[1]) for _, v0, v1, v2, _ in tris), default=0.0)
+    added = list()
+    for _, v0, v1, v2, rgb in opp_tris:
+        mv0 = [-v0[0], v0[1], v0[2]]
+        mv1 = [-v1[0], v1[1], v1[2]]
+        mv2 = [-v2[0], v2[1], v2[2]]
+        if min(mv0[1], mv1[1], mv2[1]) < min_y_cur + 0.15:
+            added.append((calc_normal(mv0, mv2, mv1), mv0, mv2, mv1, rgb))
+    return tris + added
+
 def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
     # p_idx == 2 (Record 2: 左脚) に対して、Record 3 (右脚) の頂点30番目以降の足先データをX軸反転して補完
     if key != "BMAPCK" or p_idx != 2 or rec_ids[p_idx] != 2 or len(records) <= 3:
@@ -287,6 +314,7 @@ def export_all_motions(mech_name, key, records, damage_map, is_damaged):
                 if not part_tris and r_idx != p_idx and st != "lost":
                     part_tris = record_triangles_colored(records[p_idx], state=st)
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
+            part_tris = patch_death_missing_feet(key, records, rec_ids, p_idx, part_tris)
                 all_tris.extend(part_tris)
 
             if all_tris:
@@ -354,6 +382,7 @@ def main():
                 part_tris = record_triangles_colored(records[p_idx], state=st)
             if st != "lost":
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
+            part_tris = patch_death_missing_feet(key, records, rec_ids, p_idx, part_tris)
             all_tris.extend(part_tris)
 
         out_dir = os.path.join(OUT_BASE, mech_name)
