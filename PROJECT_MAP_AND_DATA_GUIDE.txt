@@ -99,3 +99,12 @@
     * PhoenixHawk（フェニックス）   : 全幅=5.31 / 全高=10.00 / 奥行= 2.19 / 衝突半径=2.66（半径最小）
     * ShadowHawk（シャドウホーク）  : 全幅=5.31 / 全高= 9.69 / 奥行= 2.41 / 衝突半径=2.66（半径最小）
 ================================================================================
+
+■ 7. 建物・地形・ミサイルの当たり判定アルゴリズム
+  - `src/battle/battle_world.cpp`
+    * 6438〜6454行 (`projectileTerrainContact`): 地面（`y <= 0.0`）との交差を `start.y / (start.y - end.y)` で線形補間して着弾判定。
+    * 6455〜6463行 (`segmentConvexTerrainPrismContact`): 山・岩・一般建物（`terrainCollisionObstacles`）を「凸多角柱プリズム」として厳密な線分交差・視線遮蔽（LOS）を判定。
+    * 12897〜13009行: ミサイル（`OTHPCK.TBL`）のターゲット追尾・目標喪失時の直進・サブステップごとの地形衝突判定。
+    * 13729行 (`laser_ray_exact_OTHPCK_missile_model_intersection_`): レーザーによるミサイル3Dモデル（`OTHPCK` 002..007）の空中迎撃当たり判定。
+  - `BattleShotTargetKind::Objective`: ミッション目標建物は通常の地形プリズムとは別枠で専用のHP・破壊判定（`objectiveCanTakeDamage`）を持つ。
+================================================================================
