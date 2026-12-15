@@ -133,7 +133,7 @@ def analyze_single_image(img_path, psm_mode="3", width=None, art_mode="color_asc
     print(f"形式・サイズ: {size_info}")
     print(f"OCR文字: {ocr_text if ocr_text else '(文字なし)'}")
     print(f"--- カラーアスキーアート ({art_mode}) ---")
-    print(render_visual(img_path, width, art_mode))
+    subprocess.run(["chafa", "--size=56x28", img_path])
     print("")
 
 if __name__ == "__main__":
