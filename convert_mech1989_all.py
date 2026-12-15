@@ -133,7 +133,6 @@ def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
             pts = [combined_verts[i] for i in idxs if i < len(combined_verts)]
             for j in range(1, len(pts) - 1):
                 v0, v1, v2 = pts[0], pts[j], pts[j + 1]
-                added_tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
                 added_tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
     return tris + added_tris
 
