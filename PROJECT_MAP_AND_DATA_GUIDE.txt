@@ -1,61 +1,73 @@
 ================================================================================
-  MechWarrior (1989) プロジェクト全体マップ＆データ逆引き指南書
-  ― 「どこに何のデータ・コードがあるか」を1秒で探すための地図 ―
+  MechWarrior (1989) プロジェクト全体マップ＆データ逆引き指南書 [超詳細版]
+  ― 「どのファイルの何行目に何が書いてあるか」を1秒で探す完全リファレンス ―
 ================================================================================
 
-【第1章】これまで作成したドキュメント＆スクリプト一覧（~/literate-octo-robot/）
+【第1章】作成済みの全ドキュメント＆スクリプト配置一覧
 --------------------------------------------------------------------------------
-※すべて Android の「ダウンロード（/sdcard/Download）」にも同じ名前で保存済み。
+※すべてのテキストファイルは `~/literate-octo-robot/` と `/sdcard/Download/` の両方に保存済み。
 
 1. `AI_AGENT_BRIEFING.txt`
-   → 新しいチャットや別の AI にそのまま貼り付けて前提知識を引き継ぐための「AI専用ブリーフィング書」。
+   → 別のAI（新しいチャットや Claude Code 等）へ、口調・相棒トーン・NG事項・全技術仕様を丸ごと引き継ぐためのマスタープロンプト。
 2. `MECH1989_MANUAL.txt`
-   → 自分自身が作業手順やトラブル対処法を見返すための「人間用・基本操作マニュアル」。
+   → 自分自身がコマンド手順・3D変換オプション・実機仕様・トラブル対処法を確認するための総合実践マニュアル。
 3. `ALL_SCRIPTS_GUIDE.txt`
-   → 作成した3つの最新スクリプト（3D変換・画像OCR・ミニメック図）の「コマンド実践ガイド」。
+   → 自作3大スクリプト（`convert_mech1989_all.py` / `read_image.py` / `preview_damage.py`）のコマンド・オプション実践ガイド。
 4. `LATEST_SCRIPTS_COLLECTION.txt`
-   → 3つの最新スクリプトの「Pythonソースコード全文」を1つにまとめたバックアップ集。
-5. `MEMORY.md`
-   → Claude Code や Graphify Cloud が自動参照する「技術仕様の共通記憶ファイル」。
+   → 自作3大スクリプトの「最新完成版Pythonソースコード全文」を1つにまとめたバックアップファイル。
+5. `PROJECT_MAP_AND_DATA_GUIDE.txt`
+   → 本書。C++ソースコードの行番号・バイナリレコード番号・同梱リサーチデータの逆引き地図。
+6. `MEMORY.md`
+   → Claude Code や Graphify Cloud が自動参照する技術仕様メモ。
 
-【第2章】1989年版『MechWarrior』ソースコード逆引き地図（Mech1989-Recoded-main/）
+【第2章】C++ ソースコード逆引き地図（Mech1989-Recoded-main/src/）
 --------------------------------------------------------------------------------
-「〇〇の仕組みを調べたい・改造したい」と思ったときに開くべきファイルと行番号の一覧。
+■ 1. 3Dメックのパーツ定義・アニメーションレコード番号・組み立て
+  - `src/mech3d/mech_catalog.cpp`
+    * 30〜45行: `CatalogMechSpec` 構造体定義（`components`, `animationIds`, `deathFirstRecords`, `deathFrameCounts`）。
+    * 47〜70行: `BMAPCK.TBL`（バトルマスター）定義（`deathFirstRecords = {{54}}`, `deathFrameCounts = {{5}}`）。
+    * 71〜93行: `HAMPCK.TBL`（ウォーハンマー）定義（`deathFirstRecords = {{54}}`）。
+    * 94〜116行: `MARPCK.TBL`（マローダー）定義（`deathFirstRecords = {{54}}`）。
+    * 117〜139行: `LOCPCK.TBL`（ローカスト）定義（`deathFirstRecords = {{54}}`）。
+    * 140〜162行: `RIFPCK.TBL`（ライフルマン）定義（`deathFirstRecords = {{54}}`）。
+    * 163〜185行: `JENPCK.TBL`（ジェンナー）定義（`deathFirstRecords = {{54, 90}}`, `deathFrameCounts = {{6, 5}}` ※54=ジャンプ, 90=撃破）。
+    * 186〜208行: `PHAPCK.TBL`（フェニックスホーク）定義（`deathFirstRecords = {{54, 90}}`）。
+    * 209〜231行: `SHAPCK.TBL`（シャドウホーク）定義（`deathFirstRecords = {{54, 90}}`）。
+    * 341〜348行: 全8機種の9部位アーマー＆内部構造（Internal Structure）初期値マスターテーブル。
+  - `src/mech3d/model_assembly.cpp`
+    * 643行 (`buildModelAssembly`): 6パーツ（`0:右腕, 1:左腕, 2:左脚, 3:右脚, 4:胴体, 5:頭`）の行列組み立て処理。
+  - `src/mech3d/model_geometry_patch.cpp`
+    * 40行: `.TBL` 内の `primitive.shadeBytes` から EGA 16色パレット番号（0〜15）を抽出する処理。
 
-■ 3Dメックの形状・組み立て・パーツ構成を知りたいとき
-  - `src/mech3d/mech_catalog.cpp` (1〜220行)
-    → 全8機種のパーツ構成（レコード 0〜5 の割り当て）とスケール定義。
-  - `src/mech3d/model_assembly.cpp` (643行 `buildModelAssembly`)
-    → 腕・脚・胴体・頭を1体の人型メックに組み立てる行列処理。
-  - `src/mech3d/model_geometry_patch.cpp` (40行)
-    → `.TBL` 内の `primitive.shadeBytes` から EGA 16色番号を取り出す処理。
-  - `src/legacy3d/shape_parser.cpp` (190〜235行 / 343行 / 590〜636行)
-    → `.TBL` バイナリの解凍（RLE/LZW）、線分（`opcode 0x80`）・ポリゴン分類、頂点インデックス解決。
+■ 2. `.TBL` バイナリ解凍・ポリゴン・線分（opcode 0x80）解析
+  - `src/legacy3d/shape_parser.cpp`
+    * 190〜235行 (`classifyPrimitive`): `opcode == 0x80 || indices.size() == 2` を線分（アンテナ・銃身・背部フレーム）として分類。
+    * 343行 (`validIndices`): 0始まり（`raw`）と1始まり（`minus1`）の頂点インデックス自動判定。
+    * 590〜636行 (`buildGpuBatch`): 頂点座標・色・法線のGPUバッチ生成。
   - `tools/mech89GL_viewer/mw1989_runtime_shape.py`
-    → 上記 C++ パーサーを Python 化した公式モジュール（`convert_mech1989_all.py` が直接利用中）。
+    * 上記 C++ パーサーを Python 化した公式パーサーモジュール（`convert_mech1989_all.py` が直接インポートして使用）。
 
-■ コックピット画面・ミニメック図（SM_MECHS.BMP）・武器UIを知りたいとき
-  - `src/main.cpp` (10821行〜10896行)
-    → ターゲット中の機種判定、4bitピクセル展開、ダメージ色の画面描画ループ。
-  - `src/presentation/campaign_cockpit_compositor.cpp` (743行 / 786行 / 895〜938行)
-    → 8機種×9部位のダメージ矩形テーブル（`kTargetScanDamageRects`）と、HP残存率（100% / 50%超 / 50%以下 / 0%）による色番号変換ロジック。
+■ 3. コックピット画面・ミニメック図（SM_MECHS.BMP）・ダメージ色変換
+  - `src/main.cpp`
+    * 10821行 (`campaignCockpitTargetScanSpriteIndex`): ターゲット機種IDからスプライト番号（0〜7、目標建物は8）を決定。
+    * 10845〜10896行: `56x49 px` のピクセル描画ループ。偶数X=`(packed >> 4) & 0x0fu`、奇数X=`packed & 0x0fu` で4bit展開。
+  - `src/presentation/campaign_cockpit_compositor.cpp`
+    * 743行 (`kTargetScanDamageRects`): 全8機種×9部位（`LeftArm, RightArm, LeftLeg, RightLeg, CenterTorso, CenterRear, LeftTorso, RightTorso, Head`）の矩形座標テーブル。
+    * 786行 (`campaignCockpitTargetScanPixelArmorSection`): ピクセル座標から部位を判定（最後に判定される `Head` が胴体重複部を上書き）。
+    * 895〜938行 (`campaignCockpitTargetScanDisplayColorIndex`): 元色 `3u`(シアン)を輪郭線 `0u`(黒)へ変換し、元色 `0u`(黒シルエット)を部位HP割合に応じた色番号（無傷=`7u`, 中破=`14u`, 大破=`4u`, 破壊=`0u`）へ差し替え。
 
-■ 戦闘ルール・ミサイル迎撃・爆破エフェクトを知りたいとき
-  - `src/battle/battle_world.cpp` (13729行付近)
-    → レーザー光線とミサイル3Dモデル（`OTHPCK` 002..007）の空中迎撃当たり判定。
-  - `src/presentation/campaign_battle_gl_viewport.cpp` (2251行付近)
-    → 爆破エフェクト（`OTHPCK` 008..009）やフィールド3D描画の制御。
+■ 4. 戦闘ロジック（ミサイル空中迎撃・爆破エフェクト）
+  - `src/battle/battle_world.cpp`
+    * 13729行 (`laser_ray_exact_OTHPCK_missile_model_intersection_`): レーザー光線とミサイル3Dモデル（`OTHPCK` 002..007）の厳密な空中迎撃当たり判定。
+  - `src/presentation/campaign_battle_gl_viewport.cpp`
+    * 2251行: 爆破エフェクト（`OTHPCK` 008..009 の平面瞬間ポリゴン）の描画制御。
 
-【第3章】同梱されている解析済みリサーチデータ（そのまま使えるお宝フォルダ）
+【第3章】リポジトリ内の解析済みお宝データ（そのまま閲覧可能）
 --------------------------------------------------------------------------------
 - `Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/OTHPCK_TBL/`
-  → 建物（000..001）・ミサイル（002..007）・爆破エフェクト（008..009）のレンダリング済み三面図 PNG。
+  → 目標建物（000..001）・ミサイル弾頭（002..007）・爆破エフェクト（008..009）の三面図レンダリングPNG。
 - `Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/TERPCK_TBL/`
-  → 地形・岩・木などの環境オブジェクトのレンダリング済み三面図 PNG。
-
-【第4章】Graphify Cloud（ナレッジグラフ）の運用メモ
---------------------------------------------------------------------------------
-- 無料枠は「1リポジトリあたり 1日10回（00:00 UTC ＝ 日本時間 朝9:00 リセット）」の自動ビルド制限がある。
-- 日中は細かいコミットごとに `git push` せず、作業の区切りでまとめて `git push` すると無料枠を節約できる。
-- 上限に達した場合でも GitHub 上のデータはすべて安全に保存されており、翌朝9時以降に `Reindex` を押せば最新状態が反映される。
+  → 地形・岩・木などの環境オブジェクト三面図レンダリングPNG。
+※ 今後、元の MS-DOS アーカイブから `OTHPCK.TBL` や `TERPCK.TBL` のバイナリ本体を入手して `/sdcard/Download` に保存すれば、
+   メック8機種と同じ公式パーサー（`mw1989_runtime_shape.py`）で STL / GLB 化が可能。
 ================================================================================
