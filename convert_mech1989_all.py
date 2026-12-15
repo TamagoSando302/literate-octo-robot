@@ -302,7 +302,7 @@ def main():
     parser.add_argument("--damage", default="", help="例: RightArm=lost,LeftArm=crit,Torso=warn")
     parser.add_argument("--mode", choices=["idle", "walk", "jump", "death"], default="idle")
     parser.add_argument("--frame", type=int, default=0)
-parser.add_argument("--all-frames", action="store_true", help="全モーション全フレームを一括出力")
+    parser.add_argument("--all-frames", action="store_true", help="全モーション全フレームを一括出力")
     args = parser.parse_args()
 
     damage_map, is_damaged = parse_damage(args.damage)
