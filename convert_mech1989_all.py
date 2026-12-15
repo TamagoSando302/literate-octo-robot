@@ -133,7 +133,7 @@ def patch_battlemaster_left_foot(key, records, rec_ids, p_idx, tris):
             pts = [combined_verts[i] for i in idxs if i < len(combined_verts)]
             for j in range(1, len(pts) - 1):
                 v0, v1, v2 = pts[0], pts[j], pts[j + 1]
-                added_tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
+                added_tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
     return tris + added_tris
 
 def record_triangles_colored(record, state="ok"):
@@ -148,13 +148,13 @@ def record_triangles_colored(record, state="ok"):
             shade = ((sum(sb[:4]) + 2) // 4) & 0x0F if len(sb) >= 4 else (sb[0] & 0x0F)
         rgb = DAMAGE_RGB.get(state, EGA_PALETTE[shade])
         pts = [verts[i] for i in idxs if i < len(verts)]
-        if prim.kind == "line" and len(pts) >= 2:
-            for n, a, b, c in rod_triangles(pts[0], pts[1], radius=0.04):
-                tris.append((n, a, b, c, rgb))
+        if (prim.kind == "line" or len(pts) == 2) and len(pts) >= 2:
+            for li in range(len(pts) - 1):
+                for n, a, b, c in rod_triangles(pts[li], pts[li + 1], radius=0.05):
+                    tris.append((n, a, b, c, rgb))
         elif len(pts) >= 3:
             for j in range(1, len(pts) - 1):
                 v0, v1, v2 = pts[0], pts[j], pts[j + 1]
-                tris.append((calc_normal(v0, v1, v2), v0, v1, v2, rgb))
                 tris.append((calc_normal(v0, v2, v1), v0, v2, v1, rgb))
     return tris
 
