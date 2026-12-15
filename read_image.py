@@ -8,34 +8,74 @@ IMAGE_EXTS = {
     ".webp", ".tif", ".tiff", ".ico", ".svg", ".tga", ".pcx"
 }
 
-def render_ascii(img_path, width=56):
-    chars = " .:-=+*#%@"
+# 70段階の高精細グラデーション文字（暗→明）
+DENSE_CHARS = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
+
+def get_ppm_pixels(img_path, width):
+    out = subprocess.check_output(
+        ["magick", img_path, "-resize", f"{width}x", "-compress", "none", "ppm:-"],
+        text=True, stderr=subprocess.DEVNULL
+    )
+    tokens = [t for line in out.splitlines() if not line.startswith("#") for t in line.split()]
+    if len(tokens) < 4 or tokens[0] != "P3":
+        return None
+    w, h, max_val = int(tokens[1]), int(tokens[2]), int(tokens[3])
+    vals = [int(v) * 255 // max_val for v in tokens[4:4 + w * h * 3]]
+    pixels = []
+    for y in range(h):
+        row = []
+        for x in range(w):
+            idx = (y * w + x) * 3
+            row.append((vals[idx], vals[idx+1], vals[idx+2]))
+        pixels.append(row)
+    return w, h, pixels
+
+def render_visual(img_path, width=56, mode="color"):
     try:
-        # ImageMagickで指定幅に縮小し、ASCII PGM(P2)形式でピクセル値を直接出力
-        out = subprocess.check_output(
-            ["magick", img_path, "-resize", f"{width}x", "-colorspace", "Gray", "-compress", "none", "pgm:-"],
-            text=True, stderr=subprocess.DEVNULL
-        )
-        tokens = [t for line in out.splitlines() if not line.startswith("#") for t in line.split()]
-        if len(tokens) < 4 or tokens[0] != "P2":
-            return "(アスキーアート変換不可)"
-        w, h, max_val = int(tokens[1]), int(tokens[2]), int(tokens[3])
-        pixels = [int(v) for v in tokens[4:4 + w * h]]
-        
+        data = get_ppm_pixels(img_path, width)
+        if not data:
+            return "(画像変換不可)"
+        w, h, pixels = data
         lines = []
-        # ターミナルの文字縦横比(約1:2)を補正するため縦を2行ごとに間引く
-        for y in range(0, h, 2):
-            row = ""
-            for x in range(w):
-                val = pixels[y * w + x]
-                idx = min(len(chars) - 1, val * len(chars) // (max_val + 1))
-                row += chars[idx]
-            lines.append(row)
+
+        if mode == "color":
+            # 24bitフルカラー + 上下2ピクセルを1文字(▀)で描画し縦解像度を2倍化
+            for y in range(0, h, 2):
+                row_str = ""
+                for x in range(w):
+                    r1, g1, b1 = pixels[y][x]
+                    if y + 1 < h:
+                        r2, g2, b2 = pixels[y+1][x]
+                    else:
+                        r2, g2, b2 = (0, 0, 0)
+                    row_str += f"\033[38;2;{r1};{g1};{b1}m\033[48;2;{r2};{g2};{b2}m▀"
+                lines.append(row_str + "\033[0m")
+        elif mode == "color_ascii":
+            # フルカラー文字 + 70段階の濃淡記号のハイブリッド
+            for y in range(0, h, 2):
+                row_str = ""
+                for x in range(w):
+                    r, g, b = pixels[y][x]
+                    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
+                    ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+                    row_str += f"\033[38;2;{r};{g};{b}m{ch}"
+                lines.append(row_str + "\033[0m")
+        else:
+            # AI読み取り用の色コードなし70段階高精細アスキーアート
+            for y in range(0, h, 2):
+                row_str = ""
+                for x in range(w):
+                    r, g, b = pixels[y][x]
+                    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
+                    ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+                    row_str += ch
+                lines.append(row_str)
+
         return "\n".join(lines)
     except Exception as e:
-        return f"(アスキーアートエラー: {e})"
+        return f"(描画エラー: {e})"
 
-def analyze_single_image(img_path, psm_mode="3", show_ascii=True, ascii_width=56):
+def analyze_single_image(img_path, psm_mode="3", width=56, art_mode="color"):
     size_info = "不明"
     try:
         size_info = subprocess.check_output(["magick", "identify", "-format", "%wx%h px (%m)", img_path], text=True).strip()
@@ -81,19 +121,19 @@ def analyze_single_image(img_path, psm_mode="3", show_ascii=True, ascii_width=56
     print(f"=== {img_path} ===")
     print(f"形式・サイズ: {size_info}")
     print(f"OCR文字: {ocr_text if ocr_text else '(文字なし)'}")
-    if show_ascii:
-        print("--- アスキーアートプレビュー ---")
-        print(render_ascii(img_path, ascii_width))
+    print(f"--- プレビュー ({art_mode} / 幅{width}) ---")
+    print(render_visual(img_path, width, art_mode))
     print("")
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("使い方: python3 read_image.py <画像 または フォルダ> [PSMモード: 3/11] [横幅文字数: デフォルト56]")
+        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: 56] [表示: color / color_ascii / text]")
         sys.exit(1)
 
     target = sys.argv[1]
     psm = sys.argv[2] if len(sys.argv) >= 3 else "3"
     width = int(sys.argv[3]) if len(sys.argv) >= 4 else 56
+    art_mode = sys.argv[4] if len(sys.argv) >= 5 else "color"
 
     if os.path.isdir(target):
         found = []
@@ -103,8 +143,8 @@ if __name__ == "__main__":
                     found.append(os.path.join(root, fn))
         print(f"フォルダ「{target}」内の全画像（計 {len(found)} 件）を解析します\n")
         for fp in found:
-            analyze_single_image(fp, psm, True, width)
+            analyze_single_image(fp, psm, width, art_mode)
     elif os.path.isfile(target):
-        analyze_single_image(target, psm, True, width)
+        analyze_single_image(target, psm, width, art_mode)
     else:
         print(f"エラー: '{target}' が見つかりません。")
