@@ -139,7 +139,7 @@ def main():
         mech_dir = os.path.join(out_dir, base)
         os.makedirs(mech_dir, exist_ok=True)
         all_tris, part_meshes = list(), list()
-        for ri, rec in enumerate(records):
+        for ri, rec in enumerate(records[:6]):
             if not getattr(rec, "vertices", None):
                 continue
             verts = [[float(getattr(v, "x", v[0])) / 64.0, -float(getattr(v, "y", v[1])) / 64.0, float(getattr(v, "z", v[2])) / 64.0] for v in rec.vertices]
