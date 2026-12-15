@@ -135,3 +135,65 @@ Tesseract（日本語＋英語同時認識）による文字抽出、および `
     - `"dead"` : 破壊（残存HP 0% ＝ `0u` 黒色 `RGB(0,0,0)`）
   - スクリプト内の `states` リストを書き換えることで、任意の損傷パターンを即座にテスト可能。
 ================================================================================
+
+================================================================================
+【第4部】そのままコピペして使える！スクリプト別・実践コマンド例文集
+================================================================================
+
+■ 1. `convert_mech1989_all.py` の実践コマンド例文（8パターン）
+--------------------------------------------------------------------------------
+  # 【例文1】基本：全8機種の立ちポーズ（無傷・正面向き）を一括変換する
+  python3 ~/literate-octo-robot/convert_mech1989_all.py
+
+  # 【例文2】全アニメ一括：全8機種の立ち・歩行・ジャンプ・撃破（計130コマ）をフォルダ分け出力する
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --all-frames
+
+  # 【例文3】歩行ポーズ：歩行アニメーションの3コマ目（0〜7）だけを出力する
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --mode walk --frame 3
+
+  # 【例文4】ジャンプポーズ：ジャンプジェット噴射中の2コマ目（0〜5）を出力する
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --mode jump --frame 2
+
+  # 【例文5】撃破・横倒し：撃破されて倒れ切った最後のコマ（0〜4）を出力する
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --mode death --frame 4
+
+  # 【例文6】ダメージ塗装：右腕を大破（赤）、胴体を中破（黄）にした3Dモデルを作る
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --damage RightArm=crit,Torso=warn
+
+  # 【例文7】部位破壊（腕もぎ・脚もぎ）：右腕と左脚をもぎ取った状態の3Dモデルを作る
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --damage RightArm=lost,LeftLeg=lost
+
+  # 【例文8】最強コンボ：右腕をもぎ取られたまま歩く・ジャンプする全130コマを一括出力する
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --all-frames --damage RightArm=lost,LeftArm=crit
+
+■ 2. `read_image.py`（＆ `chafa` / `termux-open`）の実践コマンド例文（5パターン）
+--------------------------------------------------------------------------------
+  # 【例文1】ダウンロードフォルダ内のスクリーンショットの文字を読み取り＆プレビューする
+  python3 ~/literate-octo-robot/read_image.py /sdcard/Download/screenshot.png
+
+  # 【例文2】ゲームのコックピットやステータス画面など、数値が散らばった画像を読み取る（PSM 11）
+  python3 ~/literate-octo-robot/read_image.py /sdcard/Download/cockpit.png 11
+
+  # 【例文3】フォルダ内の画像をまとめて連続でOCR＆プレビューする
+  python3 ~/literate-octo-robot/read_image.py /sdcard/Download/Mech_Images/
+
+  # 【例文4】レトロゲームのドット絵を四角ブロックでボソボソさせずに原寸風プレビューする
+  chafa --symbols block --dither none --size=56x36 ~/literate-octo-robot/Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/OTHPCK_TBL/OTHPCK_TBL.png
+
+  # 【例文5】Android の標準画像ビューアアプリで元の高画質画像を直接開く
+  termux-open /sdcard/Download/screenshot.png
+
+■ 3. `preview_damage.py` の実践コマンド例文（4パターン）
+--------------------------------------------------------------------------------
+  # 【例文1】バトルマスター（機種7）のミニメック図ダメージ色シミュレーションを表示する
+  python3 ~/literate-octo-robot/preview_damage.py 7
+
+  # 【例文2】ローカスト（機種0）のミニメック図ダメージ色シミュレーションを表示する
+  python3 ~/literate-octo-robot/preview_damage.py 0
+
+  # 【例文3】シャドウホーク（機種3）のミニメック図ダメージ色シミュレーションを表示する
+  python3 ~/literate-octo-robot/preview_damage.py 3
+
+  # 【例文4】全8機種（0〜7）のダメージ図を一気に連続表示して見比べる
+  for i in 0 1 2 3 4 5 6 7; do python3 ~/literate-octo-robot/preview_damage.py $i; done
+================================================================================
