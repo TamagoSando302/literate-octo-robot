@@ -235,3 +235,13 @@ Mech1989: Recoded — неофициальное воссоздание **MechWa
     - 大破（`0 < remaining <= maximum / 2` / 50%以下）: `4u`（赤）
     - 破壊（`remaining == 0` または撃破済み）: `0u`（黒）
 - **5. 画面出力 (`src/main.cpp:10893`)**: `campaignBattleMapPalette_.bgra[colorIndex]` でBGRA色へ変換。
+
+### SM_MECHS.BMP 機体選択〜色変換の完全パイプライン（確定版）
+- **1. 機種選択 (`src/main.cpp:10821`)**: `campaignCockpitTargetScanSpriteIndex(target->mechPresetId)` で8機種に対応するスプライト番号（0〜7、目標物は8）を決定。
+- **2. 4bit展開 (`src/main.cpp:10864-10869`)**: 偶数Xは上位4bit `(packed >> 4) & 0x0fu`、奇数Xは下位4bit `packed & 0x0fu`。
+- **3. 部位判定 (`src/main.cpp:10881` → `campaign_cockpit_compositor.cpp:743,786`)**: `campaignCockpitTargetScanPixelArmorSection` で座標から部位を特定。
+- **4. 元画像色番号とダメージ閾値 (`campaign_cockpit_compositor.cpp:906-937`)**:
+  - `sourceColorIndex == 3u`（シアン） → `0u`（メックの黒い輪郭線へ変換）
+  - `sourceColorIndex != 0u` → スキャナー背景・矢印として元の色番号を維持
+  - `sourceColorIndex == 0u`（黒シルエット） → 部位の残存HP（装甲＋内部構造の合計 `remaining` / `maximum`）で差し替え: 無傷=`7u`（白灰）、中破（50%超）=`14u`（黄）、大破（50%以下）=`4u`（赤）、破壊=`0u`（黒）
+- **5. 画面出力 (`src/main.cpp:10893`)**: `campaignBattleMapPalette_.bgra[colorIndex]` でBGRA色へ変換。
