@@ -320,7 +320,7 @@ def export_all_motions(mech_name, key, records, damage_map, is_damaged):
                 if not part_tris and r_idx != p_idx and st != "lost":
                     part_tris = record_triangles_colored(records[p_idx], state=st)
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
-                part_tris = patch_death_missing_feet(key, records, rec_ids, p_idx, part_tris)
+                pass
                 all_tris.extend(part_tris)
 
             if all_tris:
@@ -388,7 +388,7 @@ def main():
                 part_tris = record_triangles_colored(records[p_idx], state=st)
             if st != "lost":
                 part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
-                part_tris = patch_death_missing_feet(key, records, rec_ids, p_idx, part_tris)
+                pass
             all_tris.extend(part_tris)
 
         out_dir = os.path.join(OUT_BASE, mech_name)
