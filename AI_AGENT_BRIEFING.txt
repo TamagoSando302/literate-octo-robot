@@ -125,3 +125,10 @@ export ANTHROPIC_AUTH_TOKEN=freellmapi-cf32b6ea7d1af340af8dc0e28f66152f05f3b08d5
 export DISABLE_AUTOUPDATER=1
 alias start="(cd ~/freellmapi && npm run dev > /dev/null 2>&1 &) && sleep 3 && cd ~/literate-octo-robot && claude"
 ================================================================================
+
+---
+## 7. ローカル Graphify（`graphify-out/`）運用＆メモリ落ち（signal 9）防止ルール
+- Termux 環境ではメモリ上限（Android Phantom Process / OOM Killer による `signal 9`）を避けるため、
+  `Claude Code` セッション内で重い `graphify update .` を実行させないこと。
+- グラフ更新が必要な場合は、ユーザーに通常の bash プロンプト（`~/literate-octo-robot $`）で
+  単体コマンド `graphify update .` を実行してもらうよう案内すること。

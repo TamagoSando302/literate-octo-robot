@@ -107,3 +107,28 @@
 ・新しいチャットセッションや別のAIに作業を引き継ぐとき:
   `/sdcard/Download/AI_AGENT_BRIEFING.txt` の中身をすべてコピーして、新しいAIの最初のメッセージに貼り付ける。
 ================================================================================
+
+【第6章】ローカル版 Graphify（`graphify-out/`）の使い方とメモリ落ち対処法
+--------------------------------------------------------------------------------
+1. `graphify-out/` とは何か？
+   スマホ（`~/literate-octo-robot/graphify-out/`）の中に自動生成される「完全ローカル版の
+   ナレッジグラフ一式」が入ったフォルダ。Web版（Graphify Cloud）の「1日10回制限」に
+   一切縛られず、無料・回数無制限でグラフの更新と閲覧ができる。
+   ・`GRAPH_REPORT.md` : AIや人間が読んで全体像を把握する要約レポート
+   ・`graph.json`      : プログラムが読み込むグラフ構造データ本体
+   ・`graph.html`      : ブラウザで開いて視覚的に触れるネットワーク図
+
+2. `graphify-out/` を操作する基本コマンド（通常の黒い画面 `~/literate-octo-robot $` で実行）
+   ・ローカルグラフを最新コードに合わせて無料更新する:
+     graphify update .
+   ・最新のグラフ図（`graph.html`）をスマホのブラウザで直接開いて見る:
+     termux-open ~/literate-octo-robot/graphify-out/graph.html
+   ・アプリ版 Claude に渡すために要約レポートをダウンロードフォルダへコピーする:
+     cp ~/literate-octo-robot/graphify-out/GRAPH_REPORT.md /sdcard/Download/GRAPH_REPORT.md
+
+3. 固まって `[Process completed (signal 9)]` と出たときの対処法
+   ・原因: Android OS がメモリ不足と判断して Termux を強制終了した状態（故障ではない）。
+   ・復旧: 画面で `Enter` キーを押せばすぐに Termux が再起動する。
+   ・予防: `graphify update .` は `Claude Code` の中（`/graphify update`）からではなく、
+     必ず通常の黒い画面（`~/literate-octo-robot $`）から単体で実行するとメモリを食わず安定する。
+================================================================================
