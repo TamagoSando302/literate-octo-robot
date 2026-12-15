@@ -111,3 +111,26 @@
   ▼ 例文4：レトロゲームのドット絵を四角ブロックでボソボソさせずに原寸風プレビューする
   chafa --symbols block --dither none --size=56x36 /sdcard/Download/minimech_preview.png
 ================================================================================
+
+================================================================================
+【追記】同時に2つ以上の部位を変える＆任意保存のコマンド例文集
+================================================================================
+■ 1. `preview_damage.py` で同時に複数部位を変える（カンマ `,` でつなげるだけ！）
+  ※通常は画面表示のみ。最後に `--save` をつけたときだけ PNG 保存されます。
+
+  ▼ 例A：バトルマスター（7番）の「頭を赤」＋「中央胴を黄色」の2箇所を同時に変える
+  python3 ~/literate-octo-robot/preview_damage.py 7 Head=crit,CenterTorso=warn
+
+  ▼ 例B：ウォーハンマー（6番）の「両腕を黄色」＋「左脚を黒（破壊）」の3箇所を同時に変える
+  python3 ~/literate-octo-robot/preview_damage.py 6 LeftArm=warn,RightArm=warn,LeftLeg=dead
+
+  ▼ 例C：マローダー（5番）の「右半身3箇所（右腕・右胴・右脚）を同時に真っ赤」にしてPNG保存もする
+  python3 ~/literate-octo-robot/preview_damage.py 5 RightArm=crit,RightTorso=crit,RightLeg=crit --save
+
+■ 2. `convert_mech1989_all.py`（3Dモデル）で同時に複数部位を変える（カンマ `,` でつなげるだけ！）
+  ▼ 例A：「右腕もぎ（lost）」＋「左腕大破（crit）」＋「胴体中破（warn）」の3箇所を同時に変える
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --damage RightArm=lost,LeftArm=crit,Torso=warn
+
+  ▼ 例B：「両腕もぎ（lost）」＋「頭を赤（crit）」にした3Dモデルを作る
+  python3 ~/literate-octo-robot/convert_mech1989_all.py --damage RightArm=lost,LeftArm=lost,Head=crit
+================================================================================
