@@ -292,8 +292,8 @@ def export_all_motions(mech_name, key, records, damage_map, is_damaged):
             if all_tris:
                 dmg_tag = "_DAMAGED" if is_damaged else ""
                 fname = f"{mech_name}_{m_type}_f{f_idx}{dmg_tag}"
-                write_stl(os.path.join(sub_dir, f"{fname}.stl"), fname, all_tris)
-                write_glb(os.path.join(sub_dir, f"{fname}.glb"), all_tris)
+                write_stl(os.path.join(sub_dir, "stl", f"{fname}.stl"), fname, all_tris)
+                write_glb(os.path.join(sub_dir, "glb", f"{fname}.glb"), all_tris)
                 total_files += 1
     print(f"全モーション一括出力完了: {mech_name} ({total_files} コマ -> {base_dir}/01_Idle..04_Death)")
 
