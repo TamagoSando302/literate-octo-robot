@@ -10,6 +10,27 @@ from pygltflib import GLTF2, Scene, Node, Mesh, Primitive, Attributes, Buffer, B
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/tools/mech89GL_viewer"))
 from mw1989_runtime_shape import parse_runtime_records, iter_runtime_primitives
 
+
+# パーツ状態指定: ok(元色), warn(黄), crit(赤), lost(部位破壊・腕もぎ消滅)
+PART_NAMES = ["RightArm", "LeftArm", "RightLeg", "LeftLeg", "Torso", "Head"]
+DAMAGE_TINTS = {
+    "warn": (255, 255, 85),  # EGA黄（中破）
+    "crit": (255, 50, 50),   # EGA赤（大破）
+}
+
+def parse_damage_args():
+    # 例: python3 convert_mech1989.py --damage RightArm=lost,LeftArm=crit,Torso=warn
+    states = {name: "ok" for name in PART_NAMES}
+    if "--damage" in sys.argv:
+        idx = sys.argv.index("--damage")
+        if idx + 1 < len(sys.argv):
+            for item in sys.argv[idx + 1].split(","):
+                if "=" in item:
+                    k, v = item.strip().split("=", 1)
+                    if k in states and v in ("ok", "warn", "crit", "lost"):
+                        states[k] = v
+    return states
+
 EGA_PALETTE = [
     (0,0,0), (0,0,170), (0,170,0), (0,170,170),
     (170,0,0), (170,0,170), (170,85,0), (170,170,170),
@@ -139,7 +160,14 @@ def main():
         mech_dir = os.path.join(out_dir, base)
         os.makedirs(mech_dir, exist_ok=True)
         all_tris, part_meshes = list(), list()
+        dmg_states = parse_damage_args()
+        is_damaged_mode = any(v != "ok" for v in dmg_states.values())
+        suffix = "_DAMAGED" if is_damaged_mode else "_FULL"
         for ri, rec in enumerate(records[:6]):
+            part_label = PART_NAMES[ri] if ri < len(PART_NAMES) else f"Part{ri}"
+            p_state = dmg_states.get(part_label, "ok")
+            if p_state == "lost":
+                continue  # 部位破壊（腕もぎ・脚もぎ）：3Dメッシュから除外
             if not getattr(rec, "vertices", None):
                 continue
             verts = [[float(getattr(v, "x", v[0])) / 64.0, -float(getattr(v, "y", v[1])) / 64.0, float(getattr(v, "z", v[2])) / 64.0] for v in rec.vertices]
@@ -148,7 +176,7 @@ def main():
                 if len(idxs) < 2:
                     continue
                 kind = getattr(prim, "kind", "")
-                rgb = get_rgb(prim)
+                rgb = DAMAGE_TINTS[p_state] if p_state in DAMAGE_TINTS else get_rgb(prim)
                 if kind == "line":
                     for li in range(len(idxs) - 1):
                         rv, rq = make_rod_mesh(verts[idxs[li]], verts[idxs[li+1]], 0.04)
@@ -169,8 +197,8 @@ def main():
                 all_tris.extend(rec_tris)
                 part_meshes.append((f"{base}_part_{ri:02d}", rec_tris_col))
         if all_tris:
-            write_stl(os.path.join(mech_dir, f"{base}_FULL.stl"), all_tris)
-            write_glb(os.path.join(mech_dir, f"{base}_FULL.glb"), part_meshes)
+            write_stl(os.path.join(mech_dir, f"{base}{suffix}.stl"), all_tris)
+            write_glb(os.path.join(mech_dir, f"{base}{suffix}.glb"), part_meshes)
             print(f"出力完了: {base} ({len(all_tris)} 三角形ポリゴン / アンテナ立体化済み)")
 
 if __name__ == "__main__":
