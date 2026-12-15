@@ -251,11 +251,58 @@ def parse_damage(arg_str):
             changed = True
     return states, changed
 
+
+def export_all_motions(mech_name, key, records, damage_map, is_damaged):
+    base_dir = os.path.join("/sdcard/Download/MechWarrior_1989_3D_Output", mech_name)
+    is_jump_mech = key in ("JENPCK", "PHAPCK", "SHAPCK")
+    tasks = [("01_Idle", "idle", 1)]
+    if len(records) >= 54:
+        tasks.append(("02_Walk", "walk", 8))
+    if is_jump_mech and len(records) >= 90:
+        tasks.append(("03_Jump", "jump", 6))
+    base_death = 90 if is_jump_mech else 54
+    if len(records) >= base_death + 30:
+        tasks.append(("04_Death", "death", 5))
+
+    total_files = 0
+    for folder, m_type, f_count in tasks:
+        sub_dir = os.path.join(base_dir, folder)
+        os.makedirs(sub_dir, exist_ok=True)
+        for f_idx in range(f_count):
+            if m_type == "idle":
+                rec_ids = list(range(6))
+            elif m_type == "walk":
+                rec_ids = [6 + p * 8 + f_idx for p in range(6)]
+            elif m_type == "jump":
+                rec_ids = [54 + p * 6 + f_idx for p in range(6)]
+            else:
+                src_f = (4 - f_idx) if is_jump_mech else f_idx
+                rec_ids = [base_death + p * 5 + src_f for p in range(6)]
+
+            all_tris = list()
+            for p_idx in range(6):
+                r_idx = rec_ids[p_idx]
+                st = damage_map.get(PART_ORDER[p_idx], "ok") if "PART_ORDER" in globals() else "ok"
+                part_tris = record_triangles_colored(records[r_idx], state=st)
+                if not part_tris and r_idx != p_idx and st != "lost":
+                    part_tris = record_triangles_colored(records[p_idx], state=st)
+                part_tris = patch_battlemaster_left_foot(key, records, rec_ids, p_idx, part_tris)
+                all_tris.extend(part_tris)
+
+            if all_tris:
+                dmg_tag = "_DAMAGED" if is_damaged else ""
+                fname = f"{mech_name}_{m_type}_f{f_idx}{dmg_tag}"
+                write_stl(os.path.join(sub_dir, f"{fname}.stl"), fname, all_tris)
+                write_glb(os.path.join(sub_dir, f"{fname}.glb"), all_tris)
+                total_files += 1
+    print(f"全モーション一括出力完了: {mech_name} ({total_files} コマ -> {base_dir}/01_Idle..04_Death)")
+
 def main():
     parser = argparse.ArgumentParser(description="MechWarrior 1989 統合3D変換ツール")
     parser.add_argument("--damage", default="", help="例: RightArm=lost,LeftArm=crit,Torso=warn")
     parser.add_argument("--mode", choices=["idle", "walk", "jump", "death"], default="idle")
     parser.add_argument("--frame", type=int, default=0)
+parser.add_argument("--all-frames", action="store_true", help="全モーション全フレームを一括出力")
     args = parser.parse_args()
 
     damage_map, is_damaged = parse_damage(args.damage)
