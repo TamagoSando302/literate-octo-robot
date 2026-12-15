@@ -1,9 +1,44 @@
 import os, glob, shutil, zipfile
-os.makedirs(os.path.expanduser('~/storage/downloads/MechWarrior_1989_3D_Output'), exist_ok=True)
-for p in glob.glob(os.path.expanduser('~/storage/downloads/**/*.[tT][bB][lL]'), recursive=True):
-    dst = os.path.basename(p)
-    if not os.path.exists(dst): shutil.copy2(p, dst)
 
+search_roots = [
+    os.path.expanduser('~/storage/downloads'),
+    os.path.expanduser('~/storage/shared'),
+    os.path.expanduser('~/literate-octo-robot'),
+]
+
+# 1. ZIPファイルがあれば自動解凍（MechWarrior関連ZIPを優先）
+extract_dir = os.path.expanduser('~/storage/downloads/MechWarrior_1989_AutoExtracted')
+for root in search_roots:
+    if not os.path.exists(root): continue
+    for zpath in glob.glob(os.path.join(root, '**/*.[zZ][iI][pP]'), recursive=True):
+        if 'Output' in zpath or '3D' in zpath: continue
+        try:
+            with zipfile.ZipFile(zpath, 'r') as zf:
+                names = zf.namelist()
+                if any(n.lower().endswith('.tbl') for n in names):
+                    print(f"ZIPを発見して自動解凍中: {os.path.basename(zpath)}")
+                    os.makedirs(extract_dir, exist_ok=True)
+                    zf.extractall(extract_dir)
+        except Exception:
+            pass
+
+# 2. 全フォルダから .TBL ファイルを自動収集
+found_tbls = []
+for root in search_roots:
+    if not os.path.exists(root): continue
+    for p in glob.glob(os.path.join(root, '**/*.[tT][bB][lL]'), recursive=True):
+        dst = os.path.basename(p).upper()
+        if not os.path.exists(dst):
+            shutil.copy2(p, dst)
+        found_tbls.append(dst)
+
+if not found_tbls:
+    print("エラー: スマホ内に .TBL ファイルも、.TBL を含む .ZIP ファイルも見つかりませんでした。")
+    print("ブラウザ等で元データの ZIP または .TBL を「ダウンロード」フォルダに保存してから再実行してください。")
+    raise SystemExit(1)
+
+print(f"検出された .TBL ファイル ({len(set(found_tbls))}件): {', '.join(sorted(set(found_tbls)))}")
+os.makedirs(os.path.expanduser('~/storage/downloads/MechWarrior_1989_3D_Output'), exist_ok=True)
 
 def make_rod_mesh(p0, p1, radius=0.025):
     ux, uy, uz = p1[0]-p0[0], p1[1]-p0[1], p1[2]-p0[2]
