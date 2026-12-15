@@ -65,9 +65,19 @@ def render_visual(img_path, max_width=None, mode="color_ascii"):
             for x in range(w):
                 r, g, b = pixels[y][x]
                 lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-                ch = ASCII_CHARS[min(len(ASCII_CHARS) - 1, lum * len(ASCII_CHARS) // 256)]
+                if lum < 18:
+                    row_str += " "
+                    continue
+                # 黒背景に溶け込まないよう文字色の最低輝度を底上げする
+                boost = max(1.0, 110.0 / max(1, lum))
+                dr = min(255, int(r * boost))
+                dg = min(255, int(g * boost))
+                db = min(255, int(b * boost))
+                # 密度の高い記号・英数字（後半35文字）を優先して輪郭をクッキリさせる
+                dense_set = ASCII_CHARS[35:]
+                ch = dense_set[min(len(dense_set) - 1, lum * len(dense_set) // 256)]
                 if mode == "color_ascii":
-                    row_str += f"\033[38;2;{r};{g};{b}m{ch}"
+                    row_str += f"\033[38;2;{dr};{dg};{db}m{ch}"
                 else:
                     row_str += ch
             lines.append(row_str + ("\033[0m" if mode == "color_ascii" else ""))
