@@ -82,7 +82,7 @@ def write_glb(path, part_meshes):
     while len(bin_data) % 4 != 0:
         bin_data.append(0)
     gltf.buffers.append(Buffer(byteLength=len(bin_data)))
-    gltf.set_binary_buffer(bytes(bin_data))
+    gltf.set_binary_blob(bytes(bin_data))
     gltf.save(path)
 
 def get_rgb(prim):
