@@ -254,7 +254,7 @@ def main():
 
     for tbl in tbl_files:
         mech_name, key = detect_mech_name(tbl)
-        records = parse_runtime_records(tbl)
+        records = parse_runtime_records(Path(tbl))
         if len(records) < 6:
             continue
 
