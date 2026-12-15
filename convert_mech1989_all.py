@@ -316,6 +316,9 @@ def main():
         records = parse_runtime_records(Path(tbl))
         if len(records) < 6:
             continue
+        if getattr(args, "all_frames", False):
+            export_all_motions(mech_name, key, records, damage_map, is_damaged)
+            continue
 
         is_jump = key in ("JENPCK", "PHAPCK", "SHAPCK")
         if args.mode == "walk" and len(records) >= 54:
