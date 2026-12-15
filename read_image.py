@@ -9,7 +9,8 @@ IMAGE_EXTS = {
     ".webp", ".tif", ".tiff", ".ico", ".svg", ".tga", ".pcx"
 }
 
-DENSE_CHARS = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
+# 明るさ(0〜255)に応じて繊細に変化する70種の英字・数字・記号
+ASCII_CHARS = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
 
 def get_image_dimensions(img_path):
     out = subprocess.check_output(
@@ -20,12 +21,12 @@ def get_image_dimensions(img_path):
     return w, h
 
 def get_ppm_pixels_exact(img_path, target_w, target_h):
-    # 元画像の縦横比を厳密に保ったまま、余計なノイズ処理なしで滑らかに縮小
     cmd = [
         "magick", img_path,
         "-filter", "Lanczos",
         "-resize", f"{target_w}x{target_h}!",
-        "-gamma", "1.15",
+        "-gamma", "1.35",
+        "-modulate", "115,130,100",
         "-compress", "none", "ppm:-"
     ]
     out = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL)
@@ -43,18 +44,15 @@ def get_ppm_pixels_exact(img_path, target_w, target_h):
         pixels.append(row)
     return w, h, pixels
 
-def render_visual(img_path, max_width=None, mode="color"):
+def render_visual(img_path, max_width=None, mode="color_ascii"):
     try:
         orig_w, orig_h = get_image_dimensions(img_path)
         term_cols = shutil.get_terminal_size((58, 24)).columns
-        # 画面端で折り返さないギリギリ最大幅を自動計算
         width = max_width if max_width else max(20, term_cols - 2)
-        
-        # Termuxフォントの縦横比(約1:2.05)に合わせて元画像と完全一致する高さを算出
+
+        # フォント1文字の縦横比(約1:2.05)に合わせて高さを計算し、元画像と完全同じ比率にする
         aspect = orig_h / orig_w
-        height = max(2, int(round(width * aspect)))
-        if height % 2 != 0:
-            height += 1
+        height = max(1, int(round(width * aspect * 0.48)))
 
         data = get_ppm_pixels_exact(img_path, width, height)
         if not data:
@@ -62,38 +60,23 @@ def render_visual(img_path, max_width=None, mode="color"):
         w, h, pixels = data
         lines = []
 
-        if mode == "color":
-            for y in range(0, h, 2):
-                row_str = ""
-                for x in range(w):
-                    r1, g1, b1 = pixels[y][x]
-                    r2, g2, b2 = pixels[y+1][x] if y + 1 < h else (0, 0, 0)
-                    row_str += f"\033[38;2;{r1};{g1};{b1}m\033[48;2;{r2};{g2};{b2}m▀"
-                lines.append(row_str + "\033[0m")
-        elif mode == "color_ascii":
-            for y in range(0, h, 2):
-                row_str = ""
-                for x in range(w):
-                    r, g, b = pixels[y][x]
-                    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-                    ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+        for y in range(h):
+            row_str = ""
+            for x in range(w):
+                r, g, b = pixels[y][x]
+                lum = int(0.299 * r + 0.587 * g + 0.114 * b)
+                ch = ASCII_CHARS[min(len(ASCII_CHARS) - 1, lum * len(ASCII_CHARS) // 256)]
+                if mode == "color_ascii":
                     row_str += f"\033[38;2;{r};{g};{b}m{ch}"
-                lines.append(row_str + "\033[0m")
-        else:
-            for y in range(0, h, 2):
-                row_str = ""
-                for x in range(w):
-                    r, g, b = pixels[y][x]
-                    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-                    ch = DENSE_CHARS[min(len(DENSE_CHARS) - 1, lum * len(DENSE_CHARS) // 256)]
+                else:
                     row_str += ch
-                lines.append(row_str)
+            lines.append(row_str + ("\033[0m" if mode == "color_ascii" else ""))
 
         return "\n".join(lines)
     except Exception as e:
         return f"(描画エラー: {e})"
 
-def analyze_single_image(img_path, psm_mode="3", width=None, art_mode="color"):
+def analyze_single_image(img_path, psm_mode="3", width=None, art_mode="color_ascii"):
     size_info = "不明"
     try:
         size_info = subprocess.check_output(["magick", "identify", "-format", "%wx%h px (%m)", img_path], text=True).strip()
@@ -139,19 +122,19 @@ def analyze_single_image(img_path, psm_mode="3", width=None, art_mode="color"):
     print(f"=== {img_path} ===")
     print(f"形式・サイズ: {size_info}")
     print(f"OCR文字: {ocr_text if ocr_text else '(文字なし)'}")
-    print(f"--- 元画像比率フィットプレビュー ({art_mode}) ---")
+    print(f"--- カラーアスキーアート ({art_mode}) ---")
     print(render_visual(img_path, width, art_mode))
     print("")
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: auto] [表示: color / color_ascii / text]")
+        print("使い方: python3 read_image.py <画像/フォルダ> [PSM: 3/11] [幅: auto] [表示: color_ascii / text]")
         sys.exit(1)
 
     target = sys.argv[1]
     psm = sys.argv[2] if len(sys.argv) >= 3 else "3"
     width = None if (len(sys.argv) < 4 or sys.argv[3] == "auto") else int(sys.argv[3])
-    art_mode = sys.argv[4] if len(sys.argv) >= 5 else "color"
+    art_mode = sys.argv[4] if len(sys.argv) >= 5 else "color_ascii"
 
     if os.path.isdir(target):
         found = []
