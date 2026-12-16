@@ -168,3 +168,16 @@
       - Marauder（5門）     : RA=PPC×1 + Medium Laser×1, LA=PPC×1 + Medium Laser×1, RT=AC/5×1
       - BattleMaster（10門）: RA=PPC×1, LA=MG×2, RT=Medium Laser×2, LT=SRM-6×1 + Medium Laser×4
 ================================================================================
+
+■ 12. 機種ごとのプレイヤーアイレベル（カメラ高さ）＆コックピット窓サイズの違い
+  - `src/mech3d/mech_catalog.cpp` (848〜873行 `catalogCockpitCameraHeight`)
+    * アイレベルは全機種共通の固定値ではなく、機種ごとの3Dモデル実寸から自動算出される:
+      `height = cockpit->worldBounds.center.y - instance.assembly.bounds.min.y`
+      （足裏の接地面 `bounds.min.y` から、各機種のコックピット部位 `catalogCockpitComponentId` の
+       上下中心 `worldBounds.center.y` までの実測高さがそのままプレイヤー視点高さになる）
+  - `src/battle/battle_module.cpp` (603〜608行)
+    * コックピット窓の横幅（`cockpitViewportWidth`）も重量級クラスごとに変化する:
+      - 軽量級（Light: Locust, Jenner）        : `297 px`
+      - 中量級（Medium: Phoenix Hawk, Shadow Hawk）: `301 px`
+      - 重量・強襲級（Heavy / Assault 4機種）  : `320 px`
+================================================================================
