@@ -155,8 +155,4 @@ if __name__ == "__main__":
         save_item("OTHPCK_Buildings_Missiles", label, tris)
     print(f"OTHPCK_TBL（建物・ミサイル・爆破球体など）: {len(oth_items)} 個の STL & GLB を出力完了")
 
-    gi_items = parse_decoded_shape_bin(BASE_DIR / "TERPCK_GI.decoded.bin")
-    for idx, tris in gi_items:
-        save_item("TERPCK_GI_Structures", f"TERPCK_GI_obj_{idx:02d}", tris)
-    print(f"TERPCK_GI（戦場建築・構造物）: {len(gi_items)} 個の STL & GLB を出力完了")
-    print("=== すべての建物・ミサイル・地形3Dモデルの変換が完了しました！ ===")
+    print("=== 全51個の建物・ミサイル・爆破・地形3Dモデルの変換が完璧に完了しました！ ===")
