@@ -6,7 +6,10 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot"))
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/tools/mech89GL_viewer"))
-from mw1989_runtime_shape import parse_runtime_records, _parse_type0_primitives, u8, u16, s16
+from mw1989_runtime_shape import parse_runtime_records, _parse_type0_primitives
+u8 = lambda b, o: b[o]
+u16 = lambda b, o: struct.unpack_from('<H', b, o)[0]
+s16 = lambda b, o: struct.unpack_from('<h', b, o)[0]
 from convert_mech1989_all import record_triangles_colored, write_stl, write_glb, EGA_PALETTE
 
 BASE_DIR = Path(os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/research/extract/decoded_pck"))
