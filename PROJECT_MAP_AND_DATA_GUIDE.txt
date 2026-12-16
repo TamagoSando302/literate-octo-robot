@@ -222,3 +222,11 @@
 - 特定スレッドのみを `.txt` 抽出するワンライナー:
   `python3 -c 'import glob,re,html,zipfile; z=sorted(glob.glob("/sdcard/Download/takeout-*.zip"))[-1]; raw=zipfile.ZipFile(z).read([n for n in zipfile.ZipFile(z).namelist() if n.endswith(".html") and "アーカイブ概要" not in n][0]).decode("utf-8","ignore"); t=html.unescape(re.sub(r"<[^>]+>","\n",re.sub(r"<(script|style)[^>]*>.*?</\1>","",raw,flags=re.S|re.I))); c="\n".join(l.strip() for l in t.splitlines() if l.strip()); m=[x for x in re.split(r"(?=AI モード\n「|「[^」]+」を検索しました)",c) if re.search(r"f[lr]eellmapi\s+claude\s+導入",x[:200],re.I)]; open("/sdcard/Download/Freellmapi_Claude_Chat.txt","w",encoding="utf-8").write(m[0].split("="*40)[0].strip())'`
 ================================================================================
+■ 16. ミニメック図（コックピットHUDダメージ表示）の正面視・左右対応ルール
+  - 1989年実機のコックピット左下ダメージ図は「メックを正面から見た図」であるため、画面上の左右と
+    機体部位配列（`[0:LA, 1:RA, 2:LL, 3:RL, 4:CT, 5:rCT, 6:LT, 7:RT, 8:HD]`）の左右が逆転する:
+    * 画面の左側（負のX方向）＝ 機体の右半身: `1:RA`（右腕）, `7:RT`（右胴）, `3:RL`（右脚）
+    * 画面の右側（正のX方向）＝ 機体の左半身: `0:LA`（左腕）, `6:LT`（左胴）, `2:LL`（左脚）
+    * 画面の中央               ＝ `8:HD`（頭）, `4:CT`（中央胴）
+  - 誤って画面左に `0:LA`、画面右に `1:RA` を割り当てると、被弾部位や武器喪失の左右表示が逆になるため注意。
+================================================================================
