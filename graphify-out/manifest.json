@@ -9306,9 +9306,9 @@
     "semantic_hash": ""
   },
   "ALL_SCRIPTS_GUIDE.txt": {
-    "mtime": 1797349340.774775,
-    "seen": 1797350956.9968028,
-    "ast_hash": "68e13a336c42e311a01e2839be4d2193",
+    "mtime": 1797405427.3573713,
+    "seen": 1797412007.7542424,
+    "ast_hash": "eaf5843b07b9ed1c516df42032946d57",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -9324,9 +9324,9 @@
     "semantic_hash": ""
   },
   "PROJECT_MAP_AND_DATA_GUIDE.txt": {
-    "mtime": 1797347790.3067744,
-    "seen": 1797350957.029914,
-    "ast_hash": "d7650aad3465282487854d6044ca0fb8",
+    "mtime": 1797411963.5659304,
+    "seen": 1797412007.789343,
+    "ast_hash": "9b417b72791afcc12acef302212947dc",
     "semantic_hash": ""
   },
   "SESSION_LOG_20261216.txt": {
@@ -9339,6 +9339,24 @@
     "mtime": 1797344848.178773,
     "seen": 1797350957.029976,
     "ast_hash": "2c7eb1ea96ad29647f80ae57b56621cf",
+    "semantic_hash": ""
+  },
+  "ALL_SCRIPTS_GUIDE.md": {
+    "mtime": 1797412002.7379303,
+    "seen": 1797412007.7542167,
+    "ast_hash": "eaf5843b07b9ed1c516df42032946d57",
+    "semantic_hash": ""
+  },
+  "GEMINI.md": {
+    "mtime": 1797351260.826776,
+    "seen": 1797412007.7544708,
+    "ast_hash": "c554dc69014b26d786c3872ac1ef2dc7",
+    "semantic_hash": ""
+  },
+  "PROJECT_MAP_AND_DATA_GUIDE.md": {
+    "mtime": 1797412002.7099304,
+    "seen": 1797412007.789338,
+    "ast_hash": "9b417b72791afcc12acef302212947dc",
     "semantic_hash": ""
   }
 }
