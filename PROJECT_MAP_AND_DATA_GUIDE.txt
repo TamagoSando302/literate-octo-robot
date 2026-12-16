@@ -138,3 +138,17 @@
     * 歩行SE: `180ms` × 8コマ（1440ms周期）の第3・第7コマ着地時に足音トークン `11` を再生
     * オリジナルBGM 5曲: `MECH.MUS`, `LAUNCH.MUS`, `MECHBAR.MUS`, `VICTORY.MUS`, `DEATH.MUS`
 ================================================================================
+
+■ 10. プレイヤーのカメラ位置・視点揺れ＆機体の武器・ミサイル発射位置
+  - プレイヤーのカメラ位置（`src/battle/battle_world.cpp` 6022〜6033行 `crosshairAimRay`）:
+    * 向き: `heading = attacker.transform.headingRadians + torsoYawRadians`
+    * X座標: `transform.x + sin(heading) * cockpitCameraForwardOffset`
+    * Y座標: `transform.y + profile.aimOriginHeight + battleCockpitBobOffsetWorldUnits(...)`
+      （`battle_hit_geometry.cpp` 70〜78行: 歩行時は `sin(2π * elapsed / cycleMs) * maxWorldUnits * speedRatio` で上下揺れ）
+    * Z座標: `transform.z + cos(heading) * cockpitCameraForwardOffset`（中心より少し前方に配置）
+  - 機体の武器・ミサイル発射位置（`src/battle/battle_module.cpp` 248〜270行）:
+    * 当たり判定の基準射線（`shot.aimOrigin`）はカメラ（照準）起点から発射。
+    * 見た目の発射位置は装備部位名（`locationId`）の先頭1文字で左右振り分け:
+      - `L`（左腕・左胴）: `lateralSign = -1.0` / `R`（右腕・右胴）: `lateralSign = +1.0` / 中央: `0.0`
+      - 機体向きの真横方向へ `kProvisionalMountLateralOffset = 70.0` だけずらした位置から射出。
+================================================================================
