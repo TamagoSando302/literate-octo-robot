@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>MechWarrior 1989 - Recoded Web Edition</title>
+<style>
+  * { box-sizing: border-box; user-select: none; -webkit-user-select: none; margin: 0; padding: 0; }
+  body { background: #000; color: #55ff55; font-family: 'Courier New', monospace; overflow: hidden; touch-action: none; }
+  #gameCanvas { display: block; width: 100vw; height: 100vh; }
+  #menuOverlay { position: fixed; inset: 0; background: rgba(0,8,20,0.94); z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; }
+  h1 { color: #55ffff; font-size: 20px; text-shadow: 0 0 8px #00aaaa; margin-bottom: 6px; text-align: center; }
+  .sub { color: #ffff55; font-size: 11px; margin-bottom: 10px; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; width: 100%; max-width: 480px; margin-bottom: 12px; }
+  .card { background: #001830; border: 2px solid #0088aa; padding: 8px; border-radius: 4px; cursor: pointer; }
+  .card.selected { border-color: #ffff55; background: #002a4a; box-shadow: 0 0 10px #ffff5555; }
+  .card .name { color: #55ffff; font-weight: bold; font-size: 13px; }
+  .card .stat { color: #cccccc; font-size: 10px; line-height: 1.35; margin-top: 3px; }
+  #startBtn { background: #00aa00; color: #fff; border: 2px solid #55ff55; padding: 12px 32px; font-size: 16px; font-weight: bold; font-family: inherit; border-radius: 4px; cursor: pointer; }
+  #hudControls { position: fixed; inset: 0; pointer-events: none; z-index: 10; display: none; }
+  .touch-zone { position: absolute; pointer-events: auto; }
+  #stickLeft { left: 16px; bottom: 20px; width: 115px; height: 115px; border-radius: 50%; border: 2px solid rgba(85,255,85,0.45); background: rgba(0,40,0,0.25); }
+  #stickKnob { position: absolute; left: 42px; top: 42px; width: 30px; height: 30px; border-radius: 50%; background: rgba(85,255,85,0.7); }
+  #aimZone { right: 0; top: 0; width: 55vw; height: 68vh; }
+  #btnPanel { right: 12px; bottom: 16px; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+  .btn-row { display: flex; gap: 6px; }
+  .wbtn { background: rgba(0,30,60,0.85); color: #55ffff; border: 2px solid #00aaaa; padding: 10px 12px; font-size: 12px; font-weight: bold; font-family: inherit; border-radius: 6px; }
+  .wbtn:active, .wbtn.active { background: #aa0000; border-color: #ffff55; color: #fff; }
+  #btnAlpha { background: rgba(80,0,0,0.85); border-color: #ff5555; color: #ffff55; padding: 12px 16px; }
+  #btnJump { background: rgba(0,50,80,0.85); border-color: #55ffff; color: #55ffff; }
+  #btnMenu { position: fixed; top: 8px; right: 8px; z-index: 15; pointer-events: auto; background: #222; color: #fff; border: 1px solid #888; padding: 4px 8px; font-size: 11px; font-family: inherit; }
+</style>
+</head>
+<body>
+<canvas id="gameCanvas"></canvas>
+<div id="menuOverlay">
+  <h1>MECHWARRIOR (1989) RECODED</h1>
+  <div class="sub">BTECH.EXE 実機装甲9部位・全10武器・アイレベル完全再現版</div>
+  <div class="grid" id="mechGrid"></div>
+  <button id="startBtn">LAUNCH MISSION (出撃)</button>
+</div>
+<div id="hudControls">
+  <button id="btnMenu">MECH SELECT</button>
+  <div id="stickLeft" class="touch-zone"><div id="stickKnob"></div></div>
+  <div id="aimZone" class="touch-zone"></div>
+  <div id="btnPanel" class="touch-zone">
+    <div class="btn-row"><button class="wbtn" id="btnJump">JUMP JET</button><button class="wbtn" id="btnAlpha">ALPHA STRIKE</button></div>
+    <div class="btn-row"><button class="wbtn" id="btnGrp1">1: ENERGY</button><button class="wbtn" id="btnGrp2">2: BALLISTIC/MSL</button></div>
+  </div>
+</div>
+<script>
+const WEAPONS = {
+  small_laser:  { name: "S LAS", dmg: 3,  heat: 1, cd: 30, mode: "beam", color: "#ff5555", minR: 0, maxR: 160, se: 1 },
+  medium_laser: { name: "M LAS", dmg: 5,  heat: 1, cd: 30, mode: "beam", color: "#55ff55", minR: 0, maxR: 360, se: 1 },
+  large_laser:  { name: "L LAS", dmg: 8,  heat: 2, cd: 30, mode: "beam", color: "#55ffff", minR: 0, maxR: 560, se: 1 },
+  machine_gun:  { name: "MG",    dmg: 2,  heat: 1, cd: 2,  mode: "mg",   color: "#ffff55", minR: 0, maxR: 160, se: 1, ammo: "mg" },
+  ppc:          { name: "PPC",   dmg: 10, heat: 3, cd: 30, mode: "beam", color: "#5588ff", minR: 90, maxR: 680, se: 4 },
+  ac5:          { name: "AC/5",  dmg: 5,  heat: 4, cd: 15, mode: "proj", color: "#ffaa00", minR: 90, maxR: 680, se: 2, ammo: "ac5", speed: 18 },
+  lrm5:         { name: "LRM5",  dmg: 5,  heat: 1, cd: 15, mode: "msl",  color: "#ff55ff", minR: 180, maxR: 780, se: 3, ammo: "lrm5", speed: 11 },
+  srm2:         { name: "SRM2",  dmg: 2,  heat: 1, cd: 15, mode: "msl",  color: "#ff8855", minR: 0, maxR: 360, se: 3, ammo: "srm2", speed: 13 },
+  srm4:         { name: "SRM4",  dmg: 4,  heat: 1, cd: 15, mode: "msl",  color: "#ff8855", minR: 0, maxR: 360, se: 3, ammo: "srm4", speed: 13 },
+  srm6:         { name: "SRM6",  dmg: 6,  heat: 2, cd: 15, mode: "msl",  color: "#ff8855", minR: 0, maxR: 360, se: 3, ammo: "srm6", speed: 13 }
+};
+const MECH_CATALOG = [
+  { id: "locust", name: "LOCUST", tons: 20, eyeH: 7.4, speed: 129, jjCap: 0, jjCount: 0, armor:[4,4,8,8,10,6,8,8,16], internal:[3,3,4,4,6,5,5,6], ammo: { ac5:0, lrm5:0, srm2:0, srm4:0, srm6:0, mg:200 }, weapons: [["medium_laser","CT"],["machine_gun","RA"],["machine_gun","LA"]] },
+  { id: "jenner", name: "JENNER", tons: 35, eyeH: 7.1, speed: 118, jjCap: 150, jjCount: 3, armor:[4,4,6,6,10,11,8,8,14], internal:[6,6,8,8,11,8,8,6], ammo: { ac5:0, lrm5:0, srm2:0, srm4:25, srm6:0, mg:0 }, weapons: [["srm4","CT"],["medium_laser","RA"],["medium_laser","RA"],["medium_laser","LA"],["medium_laser","LA"]] },
+  { id: "phoenix_hawk", name: "PHOENIX HAWK", tons: 45, eyeH: 10.2, speed: 97, jjCap: 180, jjCount: 6, armor:[10,10,15,15,23,13,18,18,18], internal:[7,7,11,11,14,11,11,9], ammo: { ac5:0, lrm5:0, srm2:0, srm4:0, srm6:0, mg:200 }, weapons: [["large_laser","RA"],["medium_laser","RA"],["medium_laser","LA"],["machine_gun","LA"],["machine_gun","RA"]] },
+  { id: "shadow_hawk", name: "SHADOW HAWK", tons: 55, eyeH: 11.4, speed: 86, jjCap: 90, jjCount: 3, armor:[16,16,16,16,23,20,18,18,27], internal:[3,3,4,4,6,5,5,9], ammo: { ac5:20, lrm5:24, srm2:50, srm4:0, srm6:0, mg:0 }, weapons: [["ac5","LT"],["lrm5","RT"],["srm2","HD"],["medium_laser","RA"]] },
+  { id: "rifleman", name: "RIFLEMAN", tons: 60, eyeH: 11.8, speed: 64, jjCap: 0, jjCount: 0, armor:[15,15,12,12,22,8,15,15,24], internal:[10,10,14,14,20,14,14,12], ammo: { ac5:20, lrm5:0, srm2:0, srm4:0, srm6:0, mg:0 }, weapons: [["large_laser","RA"],["large_laser","LA"],["ac5","RA"],["ac5","LA"],["medium_laser","RT"],["medium_laser","LT"]] },
+  { id: "warhammer", name: "WARHAMMER", tons: 70, eyeH: 12.6, speed: 64, jjCap: 0, jjCount: 0, armor:[20,20,15,15,22,25,17,17,36], internal:[11,11,15,15,22,15,15,12], ammo: { ac5:0, lrm5:0, srm2:0, srm4:0, srm6:15, mg:200 }, weapons: [["ppc","RA"],["ppc","LA"],["srm6","RT"],["medium_laser","RT"],["medium_laser","LT"],["small_laser","RT"],["small_laser","LT"],["machine_gun","RT"],["machine_gun","LT"]] },
+  { id: "marauder", name: "MARAUDER", tons: 75, eyeH: 12.2, speed: 64, jjCap: 0, jjCount: 0, armor:[22,22,18,18,35,26,17,17,36], internal:[12,12,16,16,23,16,16,12], ammo: { ac5:20, lrm5:0, srm2:0, srm4:0, srm6:0, mg:0 }, weapons: [["ppc","RA"],["ppc","LA"],["medium_laser","RA"],["medium_laser","LA"],["ac5","RT"]] },
+  { id: "battlemaster", name: "BATTLEMASTER", tons: 85, eyeH: 14.8, speed: 64, jjCap: 0, jjCount: 0, armor:[24,24,26,26,40,27,28,28,36], internal:[14,14,18,18,27,18,18,12], ammo: { ac5:0, lrm5:0, srm2:0, srm4:0, srm6:30, mg:200 }, weapons: [["ppc","RA"],["medium_laser","RT"],["medium_laser","RT"],["machine_gun","LA"],["machine_gun","LA"],["srm6","LT"],["medium_laser","LT"],["medium_laser","LT"],["medium_laser","LT"],["medium_laser","LT"]] }
+];
+let selectedIdx = 5;
+const grid = document.getElementById("mechGrid");
+MECH_CATALOG.forEach((m, i) => {
+  const div = document.createElement("div");
+  div.className = "card" + (i === selectedIdx ? " selected" : "");
+  const totArmor = m.armor.reduce((a,b)=>a+b, 0);
+  div.innerHTML = `<div class="name">${m.name} (${m.tons}t)</div><div class="stat">ARMOR:${totArmor} | SPD:${m.speed} | JJ:${m.jjCount}基<br>WPN:${m.weapons.map(w=>WEAPONS[w[0]].name).slice(0,4).join(",")}</div>`;
+  div.onclick = () => { selectedIdx = i; document.querySelectorAll(".card").forEach((c, idx) => c.classList.toggle("selected", idx === i)); };
+  grid.appendChild(div);
+});
+let audioCtx = null;
+function playSE(token) {
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    const now = audioCtx.currentTime;
+    const freqMap = { 1: 880, 2: 210, 3: 180, 4: 380, 11: 72 };
+    osc.type = token === 1 ? "sawtooth" : (token === 4 ? "square" : "sine");
+    osc.frequency.value = freqMap[token] || 300;
+    gain.gain.value = 0.12;
+    osc.start(now);
+    osc.stop(now + (token === 11 ? 0.08 : 0.16));
+  } catch (e) {}
+}
+const canvas = document.getElementById("gameCanvas"), ctx = canvas.getContext("2d");
+function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+window.addEventListener("resize", resize); resize();
+let player = null, enemies = [], projectiles = [], beams = [], obstacles = [], particles = [];
+let running = false, tick = 0, score = 0, msgText = "", msgTimer = 0;
+function showMsg(txt) { msgText = txt; msgTimer = 90; }
+function createMechEntity(spec, x, z, isPlayer) {
+  return { spec, isPlayer, x, y: 0, z, heading: isPlayer ? 0 : Math.PI, torsoYaw: 0, pitch: 0, vel: 0, vy: 0, jjFuel: spec.jjCap, jumping: false, heat: 0, maxHeat: 30, shutdown: false, walkPhase: 0, lastStepFrame: -1, armor: [...spec.armor], internal: [...spec.internal], ammo: { ...spec.ammo }, destroyedParts: {}, weapons: spec.weapons.map(([typeId, loc]) => ({ typeId, loc, cd: 0 })), alive: true };
+}
+function startMission() {
+  document.getElementById("menuOverlay").style.display = "none";
+  document.getElementById("hudControls").style.display = "block";
+  const pSpec = MECH_CATALOG[selectedIdx];
+  player = createMechEntity(pSpec, 0, 0, true);
+  enemies = [];
+  for (let i = 0; i < 3; i++) {
+    const eSpec = MECH_CATALOG[(selectedIdx + i + 1) % MECH_CATALOG.length];
+    const ang = (i - 1) * 0.65, dist = 260 + i * 90;
+    enemies.push(createMechEntity(eSpec, Math.sin(ang) * dist, Math.cos(ang) * dist, false));
+  }
+  obstacles = [ { x: -110, z: 180, w: 36, h: 55 }, { x: 130, z: 240, w: 45, h: 70 }, { x: -180, z: 360, w: 50, h: 45 }, { x: 80, z: 420, w: 40, h: 65 } ];
+  projectiles = []; beams = []; particles = []; tick = 0; running = true;
+  showMsg(`${pSpec.name} SYSTEM ONLINE - DESTROY ENEMY LANCE`);
+}
+document.getElementById("startBtn").onclick = startMission;
+document.getElementById("btnMenu").onclick = () => { running = false; document.getElementById("hudControls").style.display = "none"; document.getElementById("menuOverlay").style.display = "flex"; };
+const input = { moveY: 0, turnX: 0, jump: false };
+const stickLeft = document.getElementById("stickLeft"), stickKnob = document.getElementById("stickKnob");
+let stickId = null;
+stickLeft.addEventListener("touchstart", e => { e.preventDefault(); stickId = e.changedTouches[0].identifier; updateStick(e.changedTouches[0]); });
+stickLeft.addEventListener("touchmove", e => { e.preventDefault(); for (const t of e.changedTouches) if (t.identifier === stickId) updateStick(t); });
+const resetStick = () => { stickId = null; input.moveY = 0; input.turnX = 0; stickKnob.style.left = "42px"; stickKnob.style.top = "42px"; };
+stickLeft.addEventListener("touchend", resetStick); stickLeft.addEventListener("touchcancel", resetStick);
+function updateStick(t) {
+  const r = stickLeft.getBoundingClientRect();
+  const dx = Math.max(-42, Math.min(42, t.clientX - (r.left + r.width / 2)));
+  const dy = Math.max(-42, Math.min(42, t.clientY - (r.top + r.height / 2)));
+  stickKnob.style.left = (42 + dx) + "px"; stickKnob.style.top = (42 + dy) + "px";
+  input.turnX = dx / 42; input.moveY = -dy / 42;
+}
+const aimZone = document.getElementById("aimZone");
+let aimId = null, lastAimX = 0, lastAimY = 0;
+aimZone.addEventListener("touchstart", e => { e.preventDefault(); const t = e.changedTouches[0]; aimId = t.identifier; lastAimX = t.clientX; lastAimY = t.clientY; });
+aimZone.addEventListener("touchmove", e => {
+  e.preventDefault(); if (!player) return;
+  for (const t of e.changedTouches) {
+    if (t.identifier === aimId) {
+      player.torsoYaw = Math.max(-1.3, Math.min(1.3, player.torsoYaw + (t.clientX - lastAimX) * 0.006));
+      player.pitch = Math.max(-0.45, Math.min(0.45, player.pitch - (t.clientY - lastAimY) * 0.005));
+      lastAimX = t.clientX; lastAimY = t.clientY;
+    }
+  }
+});
+aimZone.addEventListener("touchend", () => { aimId = null; });
+function fireWeapons(mech, filterMode) {
+  if (!mech.alive || mech.shutdown) return;
+  const totalYaw = mech.heading + mech.torsoYaw;
+  const fx = Math.sin(totalYaw), fz = Math.cos(totalYaw);
+  const rx = Math.cos(totalYaw), rz = -Math.sin(totalYaw);
+  let firedAny = false;
+  for (const w of mech.weapons) {
+    if (w.cd > 0 || mech.destroyedParts[w.loc]) continue;
+    const def = WEAPONS[w.typeId];
+    if (filterMode === "energy" && def.mode !== "beam") continue;
+    if (filterMode === "ballistic" && def.mode === "beam") continue;
+    if (def.ammo) { if ((mech.ammo[def.ammo] || 0) <= 0) continue; mech.ammo[def.ammo]--; }
+    w.cd = def.cd; mech.heat += def.heat; firedAny = true;
+    if (mech.isPlayer) playSE(def.se);
+    const lat = w.loc.startsWith("L") ? -7 : (w.loc.startsWith("R") ? 7 : 0);
+    const ox = mech.x + rx * lat + fx * 8, oy = mech.y + mech.spec.eyeH * 0.85, oz = mech.z + rz * lat + fz * 8;
+    if (def.mode === "beam" || def.mode === "mg") {
+      let hitDist = def.maxR, hitTarget = null, hitProj = null;
+      if (def.mode === "beam") {
+        for (const p of projectiles) {
+          if (p.owner === mech || !p.alive) continue;
+          const dx = p.x - ox, dz = p.z - oz, along = dx * fx + dz * fz, perp = Math.abs(dx * rx + dz * rz);
+          if (along > 10 && along < hitDist && perp < 12) { hitDist = along; hitProj = p; }
+        }
+      }
+      for (const t of (mech.isPlayer ? enemies : [player])) {
+        if (!t.alive) continue;
+        const dx = t.x - ox, dz = t.z - oz, along = dx * fx + dz * fz, perp = Math.abs(dx * rx + dz * rz);
+        if (along > 10 && along < hitDist && perp < 11 + t.spec.tons * 0.08) { hitDist = along; hitTarget = t; hitProj = null; }
+      }
+      if (hitProj) {
+        hitProj.alive = false; spawnExplosion(hitProj.x, hitProj.y, hitProj.z, "#55ffff", 8);
+        if (mech.isPlayer) showMsg("MISSILE INTERCEPTED BY LASER!");
+      } else if (hitTarget) {
+        const effDmg = hitDist < def.minR ? Math.max(1, Math.floor(def.dmg * 0.5)) : def.dmg;
+        applyDamage(hitTarget, effDmg, ox + fx * hitDist, oy + Math.sin(mech.pitch) * hitDist, oz + fz * hitDist);
+      }
+      if (def.mode === "beam") beams.push({ x1: ox, y1: oy, z1: oz, x2: ox + fx * hitDist, y2: oy + Math.sin(mech.pitch) * hitDist, z2: oz + fz * hitDist, color: def.color, life: 4 });
+    } else {
+      let lockTarget = null;
+      if (def.mode === "msl") {
+        let best = 9999;
+        for (const t of (mech.isPlayer ? enemies : [player])) {
+          if (!t.alive) continue;
+          const d = Math.hypot(t.x - ox, t.z - oz);
+          if (d < best) { best = d; lockTarget = t; }
+        }
+      }
+      projectiles.push({ owner: mech, x: ox, y: oy, z: oz, vx: fx * def.speed, vy: Math.sin(mech.pitch) * def.speed, vz: fz * def.speed, speed: def.speed, dmg: def.dmg, color: def.color, isMissile: def.mode === "msl", target: lockTarget, life: 75, alive: true });
+    }
+  }
+  if (firedAny && mech.heat >= mech.maxHeat) { mech.shutdown = true; if (mech.isPlayer) showMsg("WARNING: OVERHEAT SHUTDOWN!"); }
+}
+function applyDamage(target, dmg, hx, hy, hz) {
+  spawnExplosion(hx, hy, hz, "#ffaa00", 6);
+  const weights = [10,10,12,12,18,6,14,14,8];
+  let r = Math.random() * 104, partIdx = 4;
+  for (let i = 0; i < weights.length; i++) { r -= weights[i]; if (r <= 0) { partIdx = i; break; } }
+  const rem = target.armor[partIdx] - dmg;
+  if (rem >= 0) target.armor[partIdx] = rem;
+  else {
+    target.armor[partIdx] = 0;
+    const intMap = [0,1,2,3,4,4,5,6,7];
+    const iIdx = intMap[partIdx];
+    target.internal[iIdx] = Math.max(0, target.internal[iIdx] + rem);
+    if (target.internal[iIdx] <= 0) {
+      const code = ["LA","RA","LL","RL","CT","LT","RT","HD"][iIdx];
+      target.destroyedParts[code] = true;
+      if (target.isPlayer) showMsg(`CRITICAL: ${code} DESTROYED!`);
+      if (["CT","HD","LL","RL"].includes(code)) {
+        target.alive = false; spawnExplosion(target.x, target.spec.eyeH * 0.6, target.z, "#ff5555", 22);
+        if (!target.isPlayer) { score += target.spec.tons * 100; showMsg(`TARGET DESTROYED: ${target.spec.name} (+${target.spec.tons*100})`); }
+        else showMsg("MECH DESTROYED - MISSION FAILED");
+      }
+    }
+  }
+}
+function spawnExplosion(x, y, z, color, count) {
+  for (let i = 0; i < count; i++) particles.push({ x, y, z, vx: (Math.random() - 0.5) * 4, vy: Math.random() * 3.5, vz: (Math.random() - 0.5) * 4, color, life: 18 + Math.random() * 12 });
+}
+document.getElementById("btnAlpha").onclick = () => fireWeapons(player, "all");
+document.getElementById("btnGrp1").onclick = () => fireWeapons(player, "energy");
+document.getElementById("btnGrp2").onclick = () => fireWeapons(player, "ballistic");
+const btnJump = document.getElementById("btnJump");
+btnJump.addEventListener("touchstart", e => { e.preventDefault(); input.jump = true; btnJump.classList.add("active"); });
+btnJump.addEventListener("touchend", () => { input.jump = false; btnJump.classList.remove("active"); });
+function updateMech(m, isPlayer) {
+  if (!m.alive) return;
+  for (const w of m.weapons) if (w.cd > 0) w.cd--;
+  if (m.heat > 0) m.heat = Math.max(0, m.heat - 0.08);
+  if (m.shutdown && m.heat < 12) { m.shutdown = false; if (isPlayer) showMsg("REACTOR RESTARTED"); }
+  if (isPlayer && !m.shutdown) {
+    m.heading += input.turnX * 0.032;
+    m.vel += (input.moveY * m.spec.speed * 0.022 - m.vel) * 0.15;
+    if (input.jump && m.spec.jjCount > 0 && m.jjFuel > 0) { m.vy = 0.9 + m.spec.jjCount * 0.08; m.jjFuel = Math.max(0, m.jjFuel - 1.5); }
+    else if (m.y <= 0 && m.jjFuel < m.spec.jjCap) m.jjFuel = Math.min(m.spec.jjCap, m.jjFuel + 0.5);
+  } else if (!isPlayer && !m.shutdown && player.alive) {
+    const dx = player.x - m.x, dz = player.z - m.z, dist = Math.hypot(dx, dz);
+    let diff = Math.atan2(dx, dz) - m.heading;
+    while (diff > Math.PI) diff -= Math.PI * 2; while (diff < -Math.PI) diff += Math.PI * 2;
+    m.heading += Math.sign(diff) * Math.min(Math.abs(diff), 0.022);
+    m.vel = dist > 140 ? m.spec.speed * 0.015 : 0;
+    if (Math.abs(diff) < 0.25 && dist < 520 && tick % 25 === 0) fireWeapons(m, "all");
+  }
+  m.x += Math.sin(m.heading) * m.vel; m.z += Math.cos(m.heading) * m.vel;
+  if (m.y > 0 || m.vy > 0) { m.y += m.vy; m.vy -= 0.06; if (m.y <= 0) { m.y = 0; m.vy = 0; if (isPlayer) playSE(11); } }
+  if (Math.abs(m.vel) > 0.15 && m.y === 0) {
+    m.walkPhase += Math.abs(m.vel) * 0.08;
+    const frame = Math.floor(m.walkPhase) % 8;
+    if ((frame === 2 || frame === 6) && m.lastStepFrame !== frame) { m.lastStepFrame = frame; if (isPlayer) playSE(11); }
+  }
+}
+function updateWorld() {
+  if (!running) return;
+  tick++; if (msgTimer > 0) msgTimer--;
+  updateMech(player, true); for (const e of enemies) updateMech(e, false);
+  for (const p of projectiles) {
+    if (!p.alive) continue;
+    if (--p.life <= 0) { p.alive = false; continue; }
+    if (p.isMissile && p.target && p.target.alive) {
+      const dx = p.target.x - p.x, dy = (p.target.y + p.target.spec.eyeH * 0.6) - p.y, dz = p.target.z - p.z;
+      const d = Math.hypot(dx, dy, dz) || 1;
+      p.vx += (dx / d * p.speed - p.vx) * 0.12; p.vy += (dy / d * p.speed - p.vy) * 0.12; p.vz += (dz / d * p.speed - p.vz) * 0.12;
+    }
+    p.x += p.vx; p.y += p.vy; p.z += p.vz;
+    if (p.y <= 0) { p.alive = false; spawnExplosion(p.x, 1, p.z, "#aa8855", 5); continue; }
+    for (const ob of obstacles) {
+      if (Math.abs(p.x - ob.x) < ob.w / 2 && Math.abs(p.z - ob.z) < ob.w / 2 && p.y < ob.h) { p.alive = false; spawnExplosion(p.x, p.y, p.z, "#888888", 5); break; }
+    }
+    if (!p.alive) continue;
+    for (const t of (p.owner.isPlayer ? enemies : [player])) {
+      if (!t.alive) continue;
+      if (Math.hypot(t.x - p.x, t.z - p.z) < 12 + t.spec.tons * 0.08 && p.y < t.y + t.spec.eyeH * 1.2) { p.alive = false; applyDamage(t, p.dmg, p.x, p.y, p.z); break; }
+    }
+  }
+  beams = beams.filter(b => --b.life > 0);
+  particles = particles.filter(pt => { pt.x += pt.vx; pt.y += pt.vy; pt.z += pt.vz; pt.vy -= 0.15; return --pt.life > 0; });
+  if (enemies.every(e => !e.alive)) {
+    showMsg("WAVE CLEARED! REINFORCEMENTS INBOUND");
+    for (let i = 0; i < 3; i++) {
+      const eSpec = MECH_CATALOG[(selectedIdx + i + 2) % MECH_CATALOG.length], ang = player.heading + (i - 1) * 0.7;
+      enemies.push(createMechEntity(eSpec, player.x + Math.sin(ang) * 340, player.z + Math.cos(ang) * 340, false));
+    }
+  }
+}
+function project3D(wx, wy, wz, camX, camY, camZ, camYaw, camPitch) {
+  const dx = wx - camX, dy = wy - camY, dz = wz - camZ, cosY = Math.cos(-camYaw), sinY = Math.sin(-camYaw);
+  const rx = dx * cosY - dz * sinY, rz = dx * sinY + dz * cosY, ry = dy - rz * Math.sin(camPitch);
+  if (rz <= 2) return null;
+  const fov = Math.min(canvas.width, canvas.height) * 0.85;
+  return { sx: canvas.width / 2 + (rx / rz) * fov, sy: canvas.height * 0.42 - (ry / rz) * fov, z: rz };
+}
+function drawMiniMech(cx, cy, mech) {
+  const col = (idx) => mech.armor[idx] <= 0 ? "#333333" : (mech.armor[idx] / mech.spec.armor[idx] > 0.6 ? "#55ff55" : (mech.armor[idx] / mech.spec.armor[idx] > 0.25 ? "#ffff55" : "#ff5555"));
+  for (const [idx, ox, oy, w, h] of [[8,-3,-14,6,8],[4,-7,-6,14,22],[6,-15,-5,7,19],[7,8,-5,7,19],[0,-23,-3,6,22],[1,17,-3,6,22],[2,-13,17,9,24],[3,4,17,9,24]]) {
+    ctx.fillStyle = col(idx); ctx.fillRect(cx + ox, cy + oy, w, h); ctx.strokeStyle = "#000"; ctx.strokeRect(cx + ox, cy + oy, w, h);
+  }
+}
+function render() {
+  const W = canvas.width, H = canvas.height;
+  ctx.fillStyle = "#000018"; ctx.fillRect(0, 0, W, H);
+  if (!player) return;
+  const bob = (player.y === 0 && Math.abs(player.vel) > 0.1) ? Math.sin(player.walkPhase * Math.PI) * 0.45 : 0;
+  const camYaw = player.heading + player.torsoYaw, camX = player.x + Math.sin(camYaw) * 2.5, camY = player.y + player.spec.eyeH + bob, camZ = player.z + Math.cos(camYaw) * 2.5;
+  const horizonY = H * 0.42 + Math.sin(player.pitch) * H * 0.7;
+  ctx.fillStyle = "#001428"; ctx.fillRect(0, 0, W, horizonY); ctx.fillStyle = "#181008"; ctx.fillRect(0, horizonY, W, H - horizonY);
+  ctx.strokeStyle = "#443311"; ctx.beginPath(); ctx.moveTo(0, horizonY); ctx.lineTo(W, horizonY); ctx.stroke();
+  for (const ob of obstacles) {
+    const pB = project3D(ob.x, 0, ob.z, camX, camY, camZ, camYaw, player.pitch), pT = project3D(ob.x, ob.h, ob.z, camX, camY, camZ, camYaw, player.pitch);
+    if (!pB || !pT) continue;
+    const sw = (ob.w / pB.z) * Math.min(W, H) * 0.85;
+    ctx.fillStyle = "#223344"; ctx.strokeStyle = "#55aaaa"; ctx.fillRect(pB.sx - sw / 2, pT.sy, sw, pB.sy - pT.sy); ctx.strokeRect(pB.sx - sw / 2, pT.sy, sw, pB.sy - pT.sy);
+  }
+  for (const e of [...enemies].filter(e => e.alive).sort((a, b) => Math.hypot(b.x - camX, b.z - camZ) - Math.hypot(a.x - camX, a.z - camZ))) {
+    const eBob = e.y === 0 ? Math.abs(Math.sin(e.walkPhase * Math.PI)) * 0.6 : 0;
+    const pF = project3D(e.x, e.y, e.z, camX, camY, camZ, camYaw, player.pitch), pH = project3D(e.x, e.y + e.spec.eyeH * 1.15 + eBob, e.z, camX, camY, camZ, camYaw, player.pitch);
+    if (!pF || !pH) continue;
+    const mh = Math.max(8, pF.sy - pH.sy), mw = mh * 0.62;
+    ctx.fillStyle = "#aa2222"; ctx.strokeStyle = "#ff5555"; ctx.lineWidth = 1.5;
+    ctx.fillRect(pF.sx - mw * 0.28, pH.sy + mh * 0.15, mw * 0.56, mh * 0.42); ctx.strokeRect(pF.sx - mw * 0.28, pH.sy + mh * 0.15, mw * 0.56, mh * 0.42);
+    if (!e.destroyedParts["LA"]) ctx.fillRect(pF.sx - mw * 0.5, pH.sy + mh * 0.2, mw * 0.18, mh * 0.35);
+    if (!e.destroyedParts["RA"]) ctx.fillRect(pF.sx + mw * 0.32, pH.sy + mh * 0.2, mw * 0.18, mh * 0.35);
+    ctx.fillRect(pF.sx - mw * 0.24, pH.sy + mh * 0.57, mw * 0.18, mh * 0.43); ctx.fillRect(pF.sx + mw * 0.06, pH.sy + mh * 0.57, mw * 0.18, mh * 0.43);
+    ctx.fillStyle = "#ffff55"; ctx.font = "11px monospace"; ctx.fillText(`${e.spec.name} [${Math.round(pF.z)}m]`, pF.sx - mw * 0.5, pH.sy - 6);
+  }
+  for (const p of projectiles) {
+    if (!p.alive) continue;
+    const sp = project3D(p.x, p.y, p.z, camX, camY, camZ, camYaw, player.pitch);
+    if (!sp) continue;
+    ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(sp.sx, sp.sy, Math.max(2.5, (p.isMissile ? 450 : 320) / sp.z), 0, Math.PI * 2); ctx.fill();
+  }
+  for (const b of beams) {
+    const s1 = project3D(b.x1, b.y1, b.z1, camX, camY, camZ, camYaw, player.pitch), s2 = project3D(b.x2, b.y2, b.z2, camX, camY, camZ, camYaw, player.pitch);
+    if (!s1 || !s2) continue;
+    ctx.strokeStyle = b.color; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(s1.sx, s1.sy); ctx.lineTo(s2.sx, s2.sy); ctx.stroke();
+  }
+  for (const pt of particles) {
+    const sp = project3D(pt.x, pt.y, pt.z, camX, camY, camZ, camYaw, player.pitch);
+    if (sp) { ctx.fillStyle = pt.color; ctx.fillRect(sp.sx - 2, sp.sy - 2, 4, 4); }
+  }
+  ctx.strokeStyle = "#55ff55"; ctx.lineWidth = 1.5; ctx.strokeRect(W / 2 - 14, H * 0.42 - 14, 28, 28);
+  const hudTop = H * 0.72;
+  ctx.fillStyle = "rgba(0,12,24,0.88)"; ctx.fillRect(0, hudTop, W, H - hudTop); ctx.strokeStyle = "#00aaaa"; ctx.strokeRect(0, hudTop, W, H - hudTop);
+  drawMiniMech(45, hudTop + 34, player);
+  const radX = W / 2, radY = hudTop + 52, radR = 42;
+  ctx.strokeStyle = "#55ff55"; ctx.beginPath(); ctx.arc(radX, radY, radR, 0, Math.PI * 2); ctx.stroke();
+  for (const e of enemies) {
+    if (!e.alive) continue;
+    const dx = e.x - player.x, dz = e.z - player.z, cosY = Math.cos(-camYaw), sinY = Math.sin(-camYaw);
+    const rx = (dx * cosY - dz * sinY) / 14, rz = -(dx * sinY + dz * cosY) / 14;
+    if (Math.hypot(rx, rz) < radR - 3) { ctx.fillStyle = "#ff5555"; ctx.fillRect(radX + rx - 2, radY + rz - 2, 4, 4); }
+  }
+  ctx.fillStyle = "#55ffff"; ctx.font = "bold 12px monospace"; ctx.fillText(`${player.spec.name} | SPD:${Math.round(Math.abs(player.vel)*45)} | SCORE:${score}`, 10, 20);
+  ctx.fillStyle = "#333"; ctx.fillRect(10, 28, 120, 10); ctx.fillStyle = player.heat > 22 ? "#ff5555" : (player.heat > 14 ? "#ffff55" : "#55ff55");
+  ctx.fillRect(10, 28, Math.min(120, (player.heat / player.maxHeat) * 120), 10);
+  ctx.fillStyle = "#fff"; ctx.font = "10px monospace"; ctx.fillText(`HEAT ${Math.round(player.heat)}/${player.maxHeat}`, 136, 37);
+  if (msgTimer > 0) { ctx.fillStyle = "#ffff55"; ctx.font = "bold 13px monospace"; ctx.fillText(msgText, Math.max(10, W / 2 - msgText.length * 4), hudTop - 12); }
+}
+function loop() { updateWorld(); render(); requestAnimationFrame(loop); }
+loop();
+</script>
+</body>
+</html>
