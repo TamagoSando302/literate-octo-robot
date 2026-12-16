@@ -152,3 +152,19 @@
       - `L`（左腕・左胴）: `lateralSign = -1.0` / `R`（右腕・右胴）: `lateralSign = +1.0` / 中央: `0.0`
       - 機体向きの真横方向へ `kProvisionalMountLateralOffset = 70.0` だけずらした位置から射出。
 ================================================================================
+
+■ 11. 全8機種ごとの武装発射位置（ハードポイント）・装甲・機動力・攻撃時挙動
+  - `src/mech3d/mech_catalog.cpp` (321〜420行 `kCatalogWeaponLoadouts` / `kCatalogDamageProfiles` / `kCatalogMobility`)
+    * 攻撃モーションの有無: 全8機種とも専用の攻撃アニメーションフレームは存在せず（`Idle 1コマ` / `Walk 8コマ` /
+      `Jump 6コマ` / `Death 5コマ` のみ）、現在の姿勢のまま上半身（`torsoYawRadians`）を照準へ旋回し、
+      下記の搭載部位（`RA`/`LA`/`RT`/`LT`/`CT`/`HD`）の左右オフセット（`L=-70.0`, `R=+70.0`, `CT/HD=0.0`）から射出する。
+    * 全8機種の武装搭載位置（発射位置）一覧:
+      - Locust（3門）       : RA=MG×1, LA=MG×1, CT=Medium Laser×1
+      - Jenner（5門）       : RA=Medium Laser×2, LA=Medium Laser×2, CT=SRM-4×1
+      - Phoenix Hawk（5門） : RA=Large Laser×1 + Medium Laser×1, LA=Medium Laser×1 + MG×2
+      - Shadow Hawk（4門）  : RA=Medium Laser×1, RT=LRM-5×1, LT=AC/5×1, HD=SRM-2×1（LA武装なし）
+      - Rifleman（6門）     : RA=Large Laser×1 + AC/5×1, LA=Large Laser×1 + AC/5×1, RT=Medium Laser×1, LT=Medium Laser×1
+      - Warhammer（9門）    : RA=PPC×1, LA=PPC×1, RT=SRM-6+M.Las+S.Las+MG, LT=M.Las+S.Las+MG
+      - Marauder（5門）     : RA=PPC×1 + Medium Laser×1, LA=PPC×1 + Medium Laser×1, RT=AC/5×1
+      - BattleMaster（10門）: RA=PPC×1, LA=MG×2, RT=Medium Laser×2, LT=SRM-6×1 + Medium Laser×4
+================================================================================
