@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot"))
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/tools/mech89GL_viewer"))
 from mw1989_runtime_shape import parse_runtime_records
-from convert_mech1989_all import record_triangles_colored, write_binary_stl, write_colored_glb
+from convert_mech1989_all import record_triangles_colored, write_stl, write_glb
 
 BASE_DIR = Path(os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/research/extract"))
 OUT_ROOT = Path("/sdcard/Download/MechWarrior_1989_Props_Output")
@@ -32,8 +32,8 @@ def save_item(folder_name, file_stem, tris):
     glb_dir = OUT_ROOT / folder_name / "glb"
     stl_dir.mkdir(parents=True, exist_ok=True)
     glb_dir.mkdir(parents=True, exist_ok=True)
-    write_binary_stl(stl_dir / f"{file_stem}.stl", tris)
-    write_colored_glb(glb_dir / f"{file_stem}.glb", tris)
+    write_stl(stl_dir / f"{file_stem}.stl", file_stem, tris)
+    write_glb(glb_dir / f"{file_stem}.glb", tris)
     return True
 
 def parse_chunk_via_temp(chunk_bytes):
