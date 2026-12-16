@@ -2,6 +2,7 @@ import os
 import sys
 import csv
 import tempfile
+import struct
 from pathlib import Path
 
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot"))
@@ -38,7 +39,7 @@ def save_item(folder_name, file_stem, tris):
 
 def parse_chunk_via_temp(chunk_bytes):
     with tempfile.NamedTemporaryFile(suffix=".bin", delete=False) as tf:
-        tf.write(chunk_bytes)
+        tf.write(struct.pack("<H", len(chunk_bytes)) + chunk_bytes)
         tmp_path = Path(tf.name)
     try:
         return parse_runtime_records(tmp_path)
