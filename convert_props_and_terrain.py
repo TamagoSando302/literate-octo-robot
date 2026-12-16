@@ -1,12 +1,12 @@
 import os
 import sys
 import csv
-import struct
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot"))
 sys.path.insert(0, os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/tools/mech89GL_viewer"))
-from mw1989_runtime_shape import parse_runtime_records, decode_runtime_record
+from mw1989_runtime_shape import parse_runtime_records
 from convert_mech1989_all import record_triangles_colored, write_binary_stl, write_colored_glb
 
 BASE_DIR = Path(os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/research/extract"))
@@ -36,6 +36,16 @@ def save_item(folder_name, file_stem, tris):
     write_colored_glb(glb_dir / f"{file_stem}.glb", tris)
     return True
 
+def parse_chunk_via_temp(chunk_bytes):
+    with tempfile.NamedTemporaryFile(suffix=".bin", delete=False) as tf:
+        tf.write(chunk_bytes)
+        tmp_path = Path(tf.name)
+    try:
+        return parse_runtime_records(tmp_path)
+    finally:
+        if tmp_path.exists():
+            tmp_path.unlink()
+
 def convert_terpck():
     bin_path = BASE_DIR / "decoded_pck" / "TERPCK_TBL.decoded.bin"
     recs = parse_runtime_records(bin_path)
@@ -46,9 +56,11 @@ def convert_terpck():
             count += 1
     print(f"TERPCK_TBL（地形・岩・木など）: {count} 個の STL & GLB を出力完了")
 
-def convert_othpck():
-    bin_path = BASE_DIR / "decoded_pck" / "OTHPCK_TBL.decoded.bin"
-    csv_path = BASE_DIR / "pck_shape_maps" / "OTHPCK_TBL.objects.csv"
+def convert_mapped_pack(pack_name, folder_name, label_map=None):
+    bin_path = BASE_DIR / "decoded_pck" / f"{pack_name}.decoded.bin"
+    csv_path = BASE_DIR / "pck_shape_maps" / f"{pack_name}.objects.csv"
+    if not bin_path.exists() or not csv_path.exists():
+        return
     data = bin_path.read_bytes()
     offsets = []
     with open(csv_path, "r", encoding="utf-8") as f:
@@ -58,20 +70,22 @@ def convert_othpck():
 
     count = 0
     for idx in range(len(offsets) - 1):
-        start_off = offsets[idx]
-        end_off = offsets[idx + 1]
+        chunk = data[offsets[idx]:offsets[idx + 1]]
         try:
-            rec = decode_runtime_record(data, idx, start_off, end_off)
-            tris = record_triangles_colored(rec)
-            label = OTHPCK_LABELS.get(idx, f"Other_Prop_{idx:02d}")
-            if save_item("OTHPCK_Buildings_Missiles", label, tris):
+            recs = parse_chunk_via_temp(chunk)
+            all_tris = []
+            for r in recs:
+                all_tris.extend(record_triangles_colored(r))
+            label = (label_map or {}).get(idx, f"{pack_name}_obj_{idx:02d}")
+            if save_item(folder_name, label, all_tris):
                 count += 1
         except Exception:
             pass
-    print(f"OTHPCK_TBL（建物・ミサイル・爆破など）: {count} 個の STL & GLB を出力完了")
+    print(f"{pack_name}: {count} 個の STL & GLB を出力完了")
 
 if __name__ == "__main__":
     print(f"出力先フォルダ: {OUT_ROOT}")
     convert_terpck()
-    convert_othpck()
-    print("=== 建物・ミサイル・地形3Dモデルの変換がすべて完了しました！ ===")
+    convert_mapped_pack("OTHPCK_TBL", "OTHPCK_Buildings_Missiles", OTHPCK_LABELS)
+    convert_mapped_pack("TERPCK_GI", "TERPCK_GI_Structures")
+    print("=== 建物・ミサイル・地形3Dモデルの変換処理が完了しました！ ===")
