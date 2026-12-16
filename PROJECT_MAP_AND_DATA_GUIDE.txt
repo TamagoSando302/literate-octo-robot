@@ -217,3 +217,8 @@
       - BattleMaster : 速度=64  / JJ=なし (0/0基)   / 弾薬={0, 0, 0, 0, 30, 200}
     * 武器リロード（クールダウンティック数）: `machine_gun`=2 / `ac5, lrm5, srm2, srm4, srm6`=15 / `lasers, ppc`=30
 ================================================================================
+■ 15. 開発ログ・AI会話履歴のバックアップ＆抽出レシピ（Google Takeout / Termux）
+- Google データエクスポート（Takeout）で「マイ アクティビティ ＞ AI モード」をエクスポート（`002.zip` 側の `マイアクティビティ.html`）。
+- 特定スレッドのみを `.txt` 抽出するワンライナー:
+  `python3 -c 'import glob,re,html,zipfile; z=sorted(glob.glob("/sdcard/Download/takeout-*.zip"))[-1]; raw=zipfile.ZipFile(z).read([n for n in zipfile.ZipFile(z).namelist() if n.endswith(".html") and "アーカイブ概要" not in n][0]).decode("utf-8","ignore"); t=html.unescape(re.sub(r"<[^>]+>","\n",re.sub(r"<(script|style)[^>]*>.*?</\1>","",raw,flags=re.S|re.I))); c="\n".join(l.strip() for l in t.splitlines() if l.strip()); m=[x for x in re.split(r"(?=AI モード\n「|「[^」]+」を検索しました)",c) if re.search(r"f[lr]eellmapi\s+claude\s+導入",x[:200],re.I)]; open("/sdcard/Download/Freellmapi_Claude_Chat.txt","w",encoding="utf-8").write(m[0].split("="*40)[0].strip())'`
+================================================================================

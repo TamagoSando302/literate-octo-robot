@@ -161,3 +161,12 @@
 ・出力内訳:
   - `TERPCK_Terrain_Objects/` (30個): 地形・山・岩・木・ピラミッドなど
   - `OTHPCK_Buildings_Missiles/` (21個): 目標建物（00〜01）、ミサイル弾頭（02〜07）、爆破球体（08〜）
+--------------------------------------------------------------------------------
+■ 6. 指南書・アセット管理 ＆ GitHub 同期・会話ログ抽出コマンド集
+--------------------------------------------------------------------------------
+・最新指南書をスマホのダウンロードフォルダへコピー:
+  cp ~/literate-octo-robot/PROJECT_MAP_AND_DATA_GUIDE.txt /sdcard/Download/
+  cp ~/literate-octo-robot/ALL_SCRIPTS_GUIDE.txt /sdcard/Download/
+・GitHub リポジトリ（TamagoSando302/literate-octo-robot）への一括同期:
+  cd ~/literate-octo-robot && git add . && git commit -m "Update guides" && git push
+================================================================================
