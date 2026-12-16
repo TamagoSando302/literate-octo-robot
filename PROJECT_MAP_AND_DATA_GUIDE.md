@@ -255,3 +255,14 @@
   - `src/battle/campaign_recruitment.cpp` (25〜48行)
     * 全41名のパイロットプールから経済ランク `economyTier` に応じ `rng(9 - 2 * economyTier) + 1` 名を求人提示。
 ================================================================================
+■ 18. 星系データ（146惑星）・歴史カレンダー進行・ダークウィング最終エンディング条件
+  - `src/battle/campaign_contracts.cpp` (`kData = 0x8d00`)
+    * 星系総数: 全 `146` 星系（`targetRatings[146]` は `kData + word(exe, kData + 0x6570 + i * 2) + 3`）。
+    * 敵対部隊規模の上限: `opposition[0] + opposition[1] + opposition[2] <= 12`（最大3ランス12機）。
+    * 歴史カレンダー閾値（`originalContractCalendarPolicy`）:
+      - `3028年7月 dayCounter >= 40` 以降: 情勢変化ポリシー `{50, true}` へ移行。
+      - `3030年` 以降（`year >= 3030`）: 終盤リミットポリシー `{75, false}` へ移行。
+  - `src/battle/campaign_ending.h` (`MW_MAIN 1CF0..1D01`, `2317..2418`)
+    * ダークウィング（Dark Wing）最終エンディング判定: `originalDarkWingEnding(result, context)` で `result == 0 && context == 99` のとき通常精算をバイパスしてエンディングへ突入。
+    * エンディングデモ構成（`originalDarkWingEndingFrame`）: 全45フレーム（0〜4: 車両接近 / 5〜44: 群衆歓声＆トロフィー掲揚ループ）。
+================================================================================
