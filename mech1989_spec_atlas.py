@@ -330,6 +330,18 @@ class Mech1989SpecAtlas:
          }
          return it->profile;
      }
+
+  4) 全8機種別・初期＆最大弾薬数テーブル（`kCatalogAmmunitionProfiles` 実機データ）
+     kCatalogAmmunitionProfiles{{
+             {"locust", {{{0, 0, 0, 0, 0, 200}}}},
+             {"jenner", {{{0, 0, 0, 25, 0, 0}}}},
+             {"phoenix_hawk", {{{0, 0, 0, 0, 0, 200}}}},
+             {"shadow_hawk", {{{20, 24, 50, 0, 0, 0}}}},
+             {"rifleman", {{{20, 0, 0, 0, 0, 0}}}},
+             {"warhammer", {{{0, 0, 0, 0, 15, 200}}}},
+             {"marauder", {{{20, 0, 0, 0, 0, 0}}}},
+             {"battlemaster", {{{0, 0, 0, 0, 30, 200}}}},
+         }};
 ================================================================================
 """
 

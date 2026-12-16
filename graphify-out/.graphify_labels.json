@@ -67,7 +67,6 @@
   "77": "OriginalMechMarket",
   "78": "CampaignBattleOutcomePackage",
   "79": "CampaignBattlePresentationPackage",
-  "80": "OriginalBattlePlacement",
   "81": "ContractOffer",
   "83": "mw_campaign_battle_adapter_smoke.cpp",
   "84": "BattleCollisionDiagnostic",
@@ -123,7 +122,6 @@
   "144": "CampaignBattleRenderTerrainResources",
   "146": "BattleOriginalAiMovementTargetSelectionDiagnostic",
   "147": "BattleOriginalAiSimulationVisibilityNearDiagnostic",
-  "150": "argparse",
   "151": "MW_1PICS/manifest.json",
   "152": "MW_2PICS/manifest.json",
   "153": "MW_APICS/manifest.json",
@@ -292,8 +290,6 @@
   "370": "BattleRetrievalPhase",
   "372": "MechCatalogAnimationKind",
   "374": "CampaignCommandPointerEvent",
-  "376": "BattleWeaponAmmunitionOwnership",
-  "377": "BattleWeaponDeliveryMode",
   "380": "hello.js",
   "381": "patch_lines.py"
 }

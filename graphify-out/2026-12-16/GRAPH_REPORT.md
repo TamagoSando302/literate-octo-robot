@@ -1,27 +1,26 @@
 # Graph Report - literate-octo-robot  (2026-12-16)
 
 ## Corpus Check
-- 691 files · ~2,333,549 words
+- 691 files · ~2,334,186 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 1733 file(s) not represented in the graph (top: .bin 1028, .csv 566, .ppm 108)
 - WARNING: 1733 of 3988 files seen (43%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 9842 nodes · 19654 edges · 403 communities (377 shown, 26 thin omitted)
+- 9844 nodes · 19656 edges · 399 communities (371 shown, 28 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 865 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8ef26710`
+- Built from commit: `b177d4c7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - App
-- wstring_view
+- .drawGpPanel
 - widen
 - BattleViewerApp
-- .changeState
 - mw_battle_viewer.cpp
 - OwnedMech
 - BattleWorld
@@ -30,23 +29,23 @@
 - Options
 - BattleStartParams
 - fstream
-- runSmoke
+- mw_battle_viewer.cpp
 - CombatantSnapshot
 - impl_
 - Combatant
 - mw_terrain_dump.cpp
 - CampaignPresentationProbe
 - model_assembly.cpp
-- BattleHitPoint
+- Combatant
 - bin_extract.py
 - array
 - BattleProjectileState
-- speaker_player.cpp
-- battle_world.cpp
+- SpeakerPlayer
+- MechInternalSectionId
 - mw1989_runtime_shape.py
 - BattleShotDiagnostic
 - wstring
-- campaign_battle_gl_viewport.cpp
+- LoadedVisual
 - .renderCockpitCompositor
 - terrain_parser.cpp
 - BattleMechHitProfile
@@ -67,13 +66,13 @@
 - BattleObjectiveState
 - CampaignBattleRuntimeSession
 - string
-- mw_battle_viewer.cpp
+- string
 - BattleOriginalAiSelectedTargetMovementInput
 - OriginalContractTables
 - BattlePersistentMechState
 - ModelAssemblyComponent
 - CockpitHudState
-- visualAndInputChecks
+- composeCampaignCommandPanels
 - BattleWeaponInstanceState
 - display_settings.cpp
 - StoryAction
@@ -99,21 +98,21 @@
 - CampaignBattlePresentationPackage
 - OriginalBattlePlacement
 - ContractOffer
-- CampaignCockpitFamily
+- CampaignCockpitGaugeState
 - mw_campaign_battle_adapter_smoke.cpp
 - BattleCollisionDiagnostic
 - CampaignEgaPaletteColors
-- print_save
+- _validate_int
 - .create
 - BattleOriginalAiInitialBodyPoseDiagnostic
 - runCampaignCrewGamSmoke
 - _check.js
 - BattlePostureRuntime
-- campaign_salvage.cpp
+- runCampaignSalvageSmoke
 - BattleOriginalAiPoseStepDiagnostic
 - BattleTerrainSnapshot
 - OriginalCampaignResultState
-- Rgb
+- TerrainPalette
 - BattleOriginalAiOrdinaryPoseTransactionDiagnostic
 - runCampaignRepairSmoke
 - GamError
@@ -123,13 +122,13 @@
 - BattleSetupMetadata
 - TerpckGiCollisionSubrecord
 - text_catalog_builder.py
-- Font
+- wstring_view
 - BattleAiJumpRuntime
 - CampaignBattleConsequencePlan
 - CampaignBattleRenderProjectileInstance
 - OriginalBattlefieldSetup
 - BattleOriginalAiCampaignMovementActivationDiagnostic
-- CampaignMechReturnPlan
+- .handleMessage
 - ResolvedMechRuntimeState
 - export_fnt.py
 - fnt_export/6X6/manifest.json
@@ -142,7 +141,7 @@
 - battle_opposition.cpp
 - BattleContractMetadata
 - BattleOriginalAiControlInitializationDiagnostic
-- SpeakerPlayer
+- RecruitPilot
 - mw_battle_sim_smoke.cpp
 - mw_player_laser_geometry_smoke.cpp
 - decoded_structure_probe
@@ -157,16 +156,16 @@
 - decoded_structure_probe
 - decoded_structure_probe
 - impl_
-- string
+- CampaignBattleRenderMachineGunFlashInstance
 - battleSnapshotFingerprint
-- TerrainMesh
+- TerrainMeshVertex
 - CampaignCockpitRadarGeometry
 - CampaignBattleRenderTerrainResources
 - mw_collision_damage_smoke.cpp
 - BattleOriginalAiMovementTargetSelectionDiagnostic
 - BattleOriginalAiSimulationVisibilityNearDiagnostic
 - mission_contract.cpp
-- Bounds
+- runSmoke
 - argparse
 - MW_1PICS/manifest.json
 - MW_2PICS/manifest.json
@@ -175,7 +174,7 @@
 - MW_FPICS/manifest.json
 - MW_GPICS/manifest.json
 - MW_TPICS/manifest.json
-- campaignMechStateFromCombatant
+- .create
 - CampaignBattlePersistentDamageCombatantPlan
 - CampaignBattlePersistentDamageField
 - BattlefieldBoundaryState
@@ -200,14 +199,14 @@
 - BattleOriginalAiRawWorldPoseBridgeDiagnostic
 - BattleOriginalAiSimulationVisibilitySampledDiagnostic
 - BattleOriginalAiTerrainProbeDiagnostic
-- PlanetRecord
+- iostream
 - MenuAction
-- .slot_chassis_name
+- print_save
 - PcSpeaker
 - CampaignBattleConsequenceContext
 - CampaignBattlePersistentCombatantReport
 - BattleMajorSystemRuntimeState
-- runCampaignRngSmoke
+- MusicRenderer
 - MechModelDefinition
 - CampaignBattleMapPlayerMarker
 - MissionSequenceState
@@ -216,10 +215,10 @@
 - BattleOriginalAiOrientedLaneDiagnostic
 - BattleOriginalAiSlotProbeDiagnosticInput
 - OriginalAcceptedContractState
-- OriginalSalvageTables
+- MechArmorSectionId
 - widen
 - GrdPatchStats
-- .commitAcceptedBattleConsequencePlan
+- NewsNetEntry
 - BattleImpactEvent
 - BattleOriginalAiMovementCandidateScoreDiagnostic
 - BattleOriginalAiRawSpeedCommandDiagnostic
@@ -228,7 +227,7 @@
 - OriginalContractRng
 - mw_btech_components_smoke.cpp
 - TerpckGiPlanarQueryResult
-- TerpckGiCollisionRecord
+- BattleMissionSequencePlan
 - CatalogWeaponSpec
 - MechDetailedDamageState
 - CampaignBattleEntryMechStateGuard
@@ -247,26 +246,27 @@
 - BattleOriginalAiPlanarPoseStepDiagnostic
 - RuntimeCommand
 - TerrainObjectPlacement
-- CrewMember
+- TerrainGrid
 - Vec3
 - CampaignCockpitWeaponPanelLayout
 - BattleCombatAiPolicy
 - BattleLanceOrderCommand
 - BattleOriginalAiFirstMovementUpdateResult
 - BattleOriginalAiSlotProbeDiagnostic
+- BattleMissionDefinition
 - RuntimePrimitive
 - RuntimeRecord
 - Mech1989SpecAtlas
 - MechCatalogMobility
 - MechCatalogEntry
-- CampaignCockpitGaugeState
-- CockpitLayout
+- OriginalMarketTables
+- OriginalAiFlightInput
 - runMouseLookAppChecks
-- CampaignBattlePresentationMode
+- BattleLanceOrderCommand
 - BattleLanceOrderState
 - BattleMajorSystemWarningEvent
 - BattleOriginalAiActOnOwnRouteDiagnostic
-- BattleOriginalAiComponentHeadingDiagnostic
+- mw_mech_colors_smoke.cpp
 - BattleOriginalAiDisplayVisibility50eeInput
 - BattleOriginalAiMovementTargetDiagnostic
 - BattleOriginalAiRelationCellDiagnosticInput
@@ -277,11 +277,11 @@
 - behaviorChecks
 - runPhase16ValidationSmoke
 - TerpckRecordInfo
-- .set_slot_ammo
+- GamSave
 - GpuMesh
 - DibSurface
 - pc_speaker.cpp
-- SpeakerBank
+- .initialize
 - BattleCriticalHitKind
 - BattleOriginalAiLanceOrderDiagnostic
 - BattleOriginalAiLiveSlotOverlapDiagnostic
@@ -293,13 +293,13 @@
 - catalogWeaponMounts
 - .windowProc
 - runBattleStartPlacementSmoke
-- mw_btech_armor_smoke.cpp
+- OriginalBattleMissionPlacementModes
 - mw_final_battle_validation_smoke.cpp
 - 3d_viewer/manifest.json
-- BtechOppositionSpawnRequest
-- BattleLanceOrderPhase
+- TerrainWorldObject
+- BattleSetupObjectiveMetadata
 - BattleOriginalAiSimulationVisibilitySample5206Diagnostic
-- MusicPlayer
+- CampaignBattleRenderCockpitResources
 - BattleShotRuntimeEffect
 - ContractBoardStatus
 - ContractGenerationContext
@@ -308,7 +308,7 @@
 - resolveModelGeometryRecord
 - CampaignCockpitBackdropImage
 - runPhase15ClosureSmoke
-- AmmoDefinition
+- pureChecks
 - GridStats
 - WorldStats
 - out_from_map/manifest.json
@@ -325,6 +325,7 @@
 - runCampaignDeploymentSmoke
 - runCampaignLiveFailureSmoke
 - runCampaignLiveVictorySmoke
+- .known_fields
 - out/manifest.json
 - mech1989_spec_atlas.py
 - BattleDriveRuntimeTuning
@@ -333,10 +334,10 @@
 - BattleRidgeState
 - BattleShotDeliveryState
 - campaign_ammunition.cpp
-- BatchBounds
-- CampaignBattleDamageSmokePuff
+- GpuBatch
+- BattleSetupSlotMetadata
 - CampaignBattleGlCockpitOptions
-- set
+- Vec3
 - locpck_record_004_modes/manifest.json
 - BattleEnemyAiState
 - BattleOriginalAiBodyTurnCommandDiagnostic
@@ -353,17 +354,17 @@
 - cpp_battle_viewer_phase2/manifest.json
 - BattleOriginalAiActOnOwnRoute
 - BattleShotHitLocation
-- BtechMechTypeDefinition
+- runSpeakerSceneSmoke
 - BattleWeaponReadiness
 - BattleWeaponTargetPolicy
 - main.cpp
 - MechArmorSectionRuntimeState
-- OriginalSalvageRecords
-- MusicTrack
-- CampaignCockpitFont
-- MechRuntimeState
+- battle_hit_geometry.cpp
+- ReplacementAiAimSolution
+- CurrentMechMarket
+- runCampaignPilotReturnSmoke
 - gpu_viewer_control_mechs/manifest.json
-- Buffer
+- CampaignCockpitViewportHudLayout
 - runCampaignAcceptedGamSmoke
 - runReleaseSmoke
 - MwMainContractTerms
@@ -372,33 +373,28 @@
 - BattleOriginalAiAttackAspect
 - BattleOriginalAiSceneProbeCandidateDiagnosticInput
 - runStartupDisplaySmoke
-- TerpckGiContactCorrection
-- BattleOppositionRosterSlot
-- CampaignBattleGlVirtualViewportRect
-- Buffer
+- BattleCockpitRadarState
+- BattleProjectileTerrainHit
+- BattleShotTargetKind
+- probeMouseProc
 - MechInstalledWeaponDamageState
 - MechInternalSectionRuntimeState
 - TargetScanDamageRect
 - original_cockpit/manifest.json
 - SpeakerOutput
 - BattleSkyMode
-- BattleCockpitBobTuning
+- CampaignPilotExperienceState
 - BattleOriginalAiMovementTargetOwnership
 - BattleReplacementAiTargetKind
 - BattleRetrievalPhase
-- applyOriginalContractOpposition
+- Sample
 - MechCatalogAnimationKind
-- TerpckGiHalfPlaneEdge
+- LayoutResources
 - CampaignCommandPointerEvent
-- TerpckGiPlaneTuple
+- OriginalDeploymentReadiness
 - BattleWeaponAmmunitionOwnership
 - BattleWeaponDeliveryMode
-- TerrainPlacementBounds
-- DisplayResolution
-- BattlePostureCameraFrame
-- PointerEntry
-- MissionSequenceKind
-- OriginalCollisionFall
+- Vec3i
 - JennerSpec
 - LocustSpec
 - PhoenixHawkSpec
@@ -432,47 +428,43 @@
 ## Import Cycles
 - None detected.
 
-## Communities (403 total, 26 thin omitted)
+## Communities (399 total, 28 thin omitted)
 
 ### Community 0 - "App"
 Cohesion: 0.00
 Nodes (527): App, acceptedBattleConsequencePlan_, acceptedBattleContract_, acceptedBattleDamageTranslationPlan_, acceptedBattleMechReturnPlan_, acceptedBattleOutcome_, acceptedBattlePersistenceReport_, acceptedBattleStateGuard_ (+519 more)
 
-### Community 1 - "wstring_view"
+### Community 1 - ".drawGpPanel"
 Cohesion: 0.05
-Nodes (9): MenuItem, action, label, drawDebugConsoleLine(), PlanetEnvironment, Desert, Ice, Tropical (+1 more)
+Nodes (21): BattleMechStatusMaskRegistration, matchingWhitePixels, valid, x, y, Image4bpp, entryIndex, height (+13 more)
 
 ### Community 2 - "widen"
-Cohesion: 0.04
-Nodes (32): originalDarkWingEnding(), ChassisId, Battlemaster, Jenner, Locust, Marauder, PhoenixHawk, Rifleman (+24 more)
+Cohesion: 0.05
+Nodes (14): originalDarkWingEnding(), MissionOutcome, Death, Defeat, Victory, check(), main(), runCampaignEndingSmoke() (+6 more)
 
 ### Community 3 - "BattleViewerApp"
 Cohesion: 0.02
-Nodes (87): applyBattleDriveDefaults(), battleInteractiveMode(), BattleViewerApp, animationDefinition_, animationElapsedMs_, animationFrameIndex_, animationPaused_, assemblyFrameAnimationDefinition_ (+79 more)
-
-### Community 4 - ".changeState"
-Cohesion: 0.04
-Nodes (5): ContractEditableField, Advance, None, Price, Salvage
+Nodes (89): Vec3f, x, y, z, BattleViewerApp, animationDefinition_, animationElapsedMs_, animationFrameIndex_ (+81 more)
 
 ### Community 5 - "mw_battle_viewer.cpp"
-Cohesion: 0.07
-Nodes (25): battleLanceOrderLabel(), battleHeatGaugeSegmentCount(), BattleLanceOrderKind, battleMaximumRawHeat(), battleOriginalForwardJumpRawHeat(), battleOriginalReactorShutdownRawHeat(), battleOriginalVerticalJumpRawHeat(), battleRawHeatPerGaugeSegment() (+17 more)
+Cohesion: 0.10
+Nodes (15): battleCockpitBobPrototypeTuning(), BattleCockpitBobTuning, cycleMs, maxWorldUnits, battleHeatGaugeSegmentCount(), battleMaximumRawHeat(), battleOriginalForwardJumpRawHeat(), battleOriginalReactorShutdownRawHeat() (+7 more)
 
 ### Community 6 - "OwnedMech"
 Cohesion: 0.03
-Nodes (58): DamageState, Functional, HeavyDamage, Junk, LightDamage, MarketMech, askingPrice, mech (+50 more)
+Nodes (54): DamageState, Functional, HeavyDamage, Junk, LightDamage, MechWeaponStatus, condition, location (+46 more)
 
 ### Community 7 - "BattleWorld"
 Cohesion: 0.03
-Nodes (81): CampaignBattleRenderDamageSmokeEmitter, entityId, section, wreck, battlefieldActorExitStatus(), BattlefieldBoundaryEdge, East, North (+73 more)
+Nodes (77): beginBattleFall(), originalAiLandingFlag(), battlefieldActorExitStatus(), BattlefieldBoundaryEdge, East, North, South, West (+69 more)
 
 ### Community 8 - "vector"
 Cohesion: 0.04
-Nodes (59): ContractImageSpec, height, nibblePhase, offset, width, NewsNetEntry, day, messageId (+51 more)
+Nodes (54): ContractImageSpec, height, nibblePhase, offset, width, PilotTextDefinition, id, name (+46 more)
 
 ### Community 9 - "battle_world.cpp"
-Cohesion: 0.07
-Nodes (50): battleOriginalAiAggregate7070(), battleOriginalAiApproximatePlanarDistanceB961(), battleOriginalAiBodyTurnCommand(), battleOriginalAiComponentHeadingCommand(), battleOriginalAiDisplayVisibility50ee(), battleOriginalAiInitialBodyPose1a22(), battleOriginalAiInitialBodyPose1a22ModeZero(), battleOriginalAiLiveSlotOverlap() (+42 more)
+Cohesion: 0.05
+Nodes (71): initialSideHeading(), battleOriginalAiApproximatePlanarDistanceB961(), battleOriginalAiBodyTurnCommand(), battleOriginalAiComponentHeadingCommand(), BattleOriginalAiComponentHeadingDiagnostic, bodyHeading, componentRelativeHeadingAfter, componentRelativeHeadingBefore (+63 more)
 
 ### Community 10 - "Options"
 Cohesion: 0.02
@@ -480,15 +472,15 @@ Nodes (99): applyBattleDriveScenarioStep(), applyResolvedRuntimeStateToOptions()
 
 ### Community 11 - "BattleStartParams"
 Cohesion: 0.02
-Nodes (92): AimPitchProjection, aimPitchProjection(), neutralSlope, stepSlope, aimStepsFromPitch(), BattleMouseLookLimits, pitchDownRadians, pitchUpRadians (+84 more)
+Nodes (97): AimPitchProjection, aimPitchProjection(), neutralSlope, stepSlope, aimStepsFromPitch(), battleCockpitRadarRangeMeters(), BattleMouseLookLimits, pitchDownRadians (+89 more)
 
 ### Community 12 - "fstream"
-Cohesion: 0.03
-Nodes (54): Context, Mt32Synth::description(), Mt32Synth::stopNotes(), Mt32Synth::synthPosition(), envPath(), findMt32Library(), findMt32Roms(), Mt32Synth (+46 more)
+Cohesion: 0.07
+Nodes (25): Context, Mt32Synth::description(), Mt32Synth::stopNotes(), Mt32Synth::synthPosition(), envPath(), findMt32Library(), findMt32Roms(), Mt32Synth (+17 more)
 
-### Community 13 - "runSmoke"
-Cohesion: 0.06
-Nodes (46): buildBattleNonPlayerCombatantVisuals(), buildTerrainObjectBatch(), buildTerrainObjectBatches(), CockpitBmpSprite, height, index, rgba, width (+38 more)
+### Community 13 - "mw_battle_viewer.cpp"
+Cohesion: 0.04
+Nodes (81): battleViewModeName(), buildCliAnimationDefinition(), buildCliAssemblyDefinition(), buildCliAssemblyFrameAnimationDefinition(), CockpitBmpSprite, height, index, rgba (+73 more)
 
 ### Community 14 - "CombatantSnapshot"
 Cohesion: 0.02
@@ -496,47 +488,47 @@ Nodes (85): CombatantSnapshot, activeAnimationId, aiJump, aimPitchStep, airborne
 
 ### Community 15 - "impl_"
 Cohesion: 0.03
-Nodes (58): campaignBattleDamageSmokeStipple(), campaignBattleFarClipDistance(), impl_, cockpitHudNumberTextures, cockpitLayers, cockpitLayerSignature, cockpitOptions, cockpitStrutTextures (+50 more)
+Nodes (55): campaignBattleFarClipDistance(), impl_, cockpitHudNumberTextures, cockpitLayers, cockpitLayerSignature, cockpitOptions, cockpitStrutTextures, cockpitWidgetTextures (+47 more)
 
 ### Community 16 - "Combatant"
 Cohesion: 0.02
 Nodes (81): Combatant, aiJump, aimPitchStep, airborne, ammunitionByPool, ammunitionStateValid, automaticWeaponsEnabled, boundaryContact (+73 more)
 
 ### Community 17 - "mw_terrain_dump.cpp"
-Cohesion: 0.07
-Nodes (72): appendGpuBatch(), appendPlacedTerrainObject(), batchVertexColor(), buildLayoutResources(), buildPlacedTerrainObjectBatch(), buildPlacedTerrainObjectBatches(), buildTerpckRecordInfo(), buildTerpckRecordInfoMap() (+64 more)
+Cohesion: 0.06
+Nodes (81): appendGpuBatch(), appendPlacedTerrainObject(), appendTerrainMesh(), batchVertexColor(), buildLayoutResources(), buildPlacedTerrainObjectBatch(), buildPlacedTerrainObjectBatches(), buildTerpckRecordInfo() (+73 more)
 
 ### Community 18 - "CampaignPresentationProbe"
 Cohesion: 0.03
 Nodes (76): CampaignPresentationProbe, battleStatusBlackArmorPixels, battleStatusBmps, battleStatusBmpsReady, battleStatusCyanOutlinePixels, cockpitBackdropCodec, cockpitBackdropReady, cockpitCommandMapBackdropCodec (+68 more)
 
 ### Community 19 - "model_assembly.cpp"
-Cohesion: 0.11
-Nodes (38): appendBindBatch(), applyAssemblyFrameAnimationFrame(), applyPlayerTorsoYawPose(), assemblyFrameAnimationFrameCount(), assemblyFrameAnimationFrameForElapsedMs(), boundsFromGpuBatch(), buildMechRenderInstance(), buildModelAssembly() (+30 more)
+Cohesion: 0.10
+Nodes (42): appendBindBatch(), applyAssemblyFrameAnimationFrame(), applyPlayerTorsoYawPose(), assemblyFrameAnimationFrameCount(), assemblyFrameAnimationFrameForElapsedMs(), boundsFromGpuBatch(), buildMechRenderInstance(), buildModelAssembly() (+34 more)
 
-### Community 20 - "BattleHitPoint"
-Cohesion: 0.06
-Nodes (65): battleCockpitBobOffsetWorldUnits(), battleCockpitBobSpeedRatio(), battleMechHitPointToBind(), battleMechHitPose(), component(), transform(), add(), BattleAimRay (+57 more)
+### Community 20 - "Combatant"
+Cohesion: 0.07
+Nodes (78): add(), applyDetailedCombatantDamage(), applyDeterministicObjectiveDamage(), applyDeterministicSystemDamage(), applyOriginalDestroyedSectionVisual(), applySystemDestroyedEffect(), BattleAimRay, direction (+70 more)
 
 ### Community 21 - "bin_extract.py"
 Cohesion: 0.07
 Nodes (62): build_cga_video_palette(), build_pics_bin_entries(), category_for_manual_mark(), cga_word_to_pixels(), dac6_to_rgb(), decode_pal_cga_table(), decode_pal_ega_palette(), decode_pics_palette() (+54 more)
 
 ### Community 22 - "array"
-Cohesion: 0.09
-Nodes (23): CockpitHudColor, id, rgb, cockpitHudColorCycle(), cockpitMinimapGroundPatchRgb(), commandMapGroundRgb(), defaultEgaPalette(), egaRgbFloat() (+15 more)
+Cohesion: 0.10
+Nodes (22): CockpitHudColor, id, rgb, cockpitHudColorCycle(), cockpitMinimapGroundPatchRgb(), commandMapGroundRgb(), defaultEgaPalette(), egaRgbFloat() (+14 more)
 
 ### Community 23 - "BattleProjectileState"
 Cohesion: 0.06
 Nodes (36): BattleProjectileState, collisionGeometryFingerprint, collisionGeometryProven, direction, laserInterceptible, launchForwardOffset, launchForwardOffsetProven, launchModelMount (+28 more)
 
-### Community 24 - "speaker_player.cpp"
+### Community 24 - "SpeakerPlayer"
 Cohesion: 0.11
-Nodes (12): SpeakerPlayer::lastRequest(), SpeakerPlayer::requestCount(), SpeakerPlayer::stop(), SpeakerPlayer::stopped(), SpeakerRequest, effect, priority, check() (+4 more)
+Nodes (9): SpeakerPlayer::lastRequest(), SpeakerPlayer::requestCount(), SpeakerPlayer::status(), SpeakerPlayer::stop(), SpeakerPlayer::stopped(), SpeakerPlayer, SpeakerRequest, effect (+1 more)
 
-### Community 25 - "battle_world.cpp"
-Cohesion: 0.05
-Nodes (107): beginBattleFall(), addUniqueComponentId(), applyDetailedCombatantDamage(), applyDeterministicObjectiveDamage(), applyDeterministicSystemDamage(), applyOriginalCriticalAttempt(), applyOriginalDestroyedSectionVisual(), applySystemDestroyedEffect() (+99 more)
+### Community 25 - "MechInternalSectionId"
+Cohesion: 0.07
+Nodes (38): CampaignBattleRenderDamageSmokeEmitter, entityId, section, wreck, applyOriginalCriticalAttempt(), CriticalAttemptResult, Applied, BudgetMiss (+30 more)
 
 ### Community 26 - "mw1989_runtime_shape.py"
 Cohesion: 0.09
@@ -547,28 +539,28 @@ Cohesion: 0.03
 Nodes (64): BattleShotDiagnostic, affectedSystem, aimDirection, aimOrigin, aimProjectionProven, armorAfter, armorBefore, armorDamageApplied (+56 more)
 
 ### Community 28 - "wstring"
-Cohesion: 0.05
+Cohesion: 0.06
 Nodes (22): MissionParticipant, armorPercent, conditionPercent, crewSlot, killed, mechIndex, mechName, name (+14 more)
 
-### Community 29 - "campaign_battle_gl_viewport.cpp"
-Cohesion: 0.07
-Nodes (45): appendPlacedTerrainObject(), batchBounds(), buildTerrainPaletteGpuBatch(), campaignBattleTerrainSkyRgb(), componentByLabel(), componentLabelContains(), CampaignBattleGlViewport::lastError(), damageSmokePuffsForScene() (+37 more)
+### Community 29 - "LoadedVisual"
+Cohesion: 0.14
+Nodes (20): campaignBattleTerrainSkyRgb(), componentByLabel(), componentLabelContains(), CampaignBattleGlViewport::lastError(), damageSmokePuffsForScene(), drawLoadedVisual(), findComponent(), LoadedVisual (+12 more)
 
 ### Community 30 - ".renderCockpitCompositor"
-Cohesion: 0.11
-Nodes (13): battleCommandMapActive(), battlefieldMapAllowedExitMask(), checkGl(), cockpitFamilyUsesSharedHud(), cockpitLayoutForOptions(), cockpitPaletteNameForOptions(), CockpitSpriteTexture, fillRgb (+5 more)
+Cohesion: 0.05
+Nodes (48): battleCommandMapActive(), battlefieldMapAllowedExitMask(), checkGl(), CockpitFamily, Heavy, Light, Medium, cockpitFamilyShowsJumpGauge() (+40 more)
 
 ### Community 31 - "terrain_parser.cpp"
-Cohesion: 0.07
-Nodes (45): ParseError, readFileBytes(), arithmeticShiftRightDword(), buildOriginalTerrainPaletteGpuBatch(), buildTerrainMesh(), composeTerrainGrid2x2(), dosLinearOffset(), loadTerpckGiResource() (+37 more)
+Cohesion: 0.08
+Nodes (39): readFileBytes(), arithmeticShiftRightDword(), buildOriginalTerrainPaletteGpuBatch(), composeTerrainGrid2x2(), dosLinearOffset(), loadTerpckGiResource(), loadTerrainGrid(), loadTerrainScenarioRecords() (+31 more)
 
 ### Community 32 - "BattleMechHitProfile"
-Cohesion: 0.03
-Nodes (63): BattleMechHitPose, assembly, triangles, BattleMechHitProfile, aimOriginHeight, bindPose, cockpitBobAffectsAim, cockpitViewportHeight (+55 more)
+Cohesion: 0.04
+Nodes (50): BattleHitBounds, maximum, minimum, valid, BattleMechHitPose, assembly, triangles, BattleMechHitProfile (+42 more)
 
 ### Community 33 - "battle_module.cpp"
-Cohesion: 0.11
-Nodes (37): acceptedShotResult(), campaignBattleCatalogCockpitCameraHeight(), campaignBattleCatalogCollisionRadius(), campaignBattleCatalogHitProfile(), campaignBattleDiagnosticTickLimitReached(), campaignBattleEnvironmentIdFromPlanetTerrainCode(), campaignBattleInterpolatedRenderSceneFromSnapshots(), campaignBattleMachineGunFlashSpriteIndex() (+29 more)
+Cohesion: 0.08
+Nodes (50): acceptedShotResult(), campaignBattleCatalogCockpitCameraHeight(), campaignBattleCatalogCollisionRadius(), campaignBattleCatalogHitProfile(), campaignBattleDiagnosticTickLimitReached(), campaignBattleEnvironmentIdFromPlanetTerrainCode(), campaignBattleInterpolatedPresentationPackageFromSnapshots(), campaignBattleInterpolatedRenderSceneFromSnapshots() (+42 more)
 
 ### Community 34 - "BattleOriginalAiMotionRuntimeState"
 Cohesion: 0.04
@@ -580,7 +572,7 @@ Nodes (51): CampaignBattleGlResourceProbe, beamWeaponMountCount, damageSmokeColo
 
 ### Community 37 - "shape_parser.cpp"
 Cohesion: 0.10
-Nodes (35): buildGpuBatch(), classifyPrimitive(), cross(), dot(), egaRgb(), estimateGpuBatchStats(), loadRuntimeShapeRecords(), LsbBitReader (+27 more)
+Nodes (40): buildGpuBatch(), classifyPrimitive(), cross(), dot(), egaRgb(), estimateGpuBatchStats(), loadRuntimeShapeRecords(), LsbBitReader (+32 more)
 
 ### Community 38 - ".handleMessage"
 Cohesion: 0.09
@@ -592,15 +584,15 @@ Nodes (28): classify_primitive(), entropy(), iter_primitives(), looks_like_recor
 
 ### Community 40 - "TerrainWorld"
 Cohesion: 0.05
-Nodes (45): TerpckGiIndexEntry, absOffset, attrOrColor, length, relOffset, TerpckGiQuad, a, b (+37 more)
+Nodes (42): TerpckGiCollisionRecord, extentX, extentZ, modeByte4, pointer, priorityByte5, recordIndex, resultByte6 (+34 more)
 
 ### Community 41 - "mw1989_gpu.py"
-Cohesion: 0.12
-Nodes (23): build_group_matrices(), cross(), dot(), _gray01(), _identity(), normalize(), _ortho(), _perspective_from_focal() (+15 more)
+Cohesion: 0.13
+Nodes (22): build_group_matrices(), cross(), dot(), _gray01(), _identity(), normalize(), _ortho(), _perspective_from_focal() (+14 more)
 
 ### Community 42 - "Transform"
-Cohesion: 0.06
-Nodes (37): BattleOriginalTerrainSceneCatalog, collisionRecords, objects, provenance, queryObjectIndices, recordScaleShifts, sourceWorldCount, valid (+29 more)
+Cohesion: 0.11
+Nodes (19): BattleTerrainCollisionObstacle, centerX, centerZ, footprint, FootprintPoint, x, z, halfExtentX (+11 more)
 
 ### Community 43 - "BattleOriginalAiDecisionDiagnostic"
 Cohesion: 0.04
@@ -615,56 +607,56 @@ Cohesion: 0.04
 Nodes (45): BattleReplacementAiState, active, aimAligned, aimRecoveryActive, approachSlot, approachSlotCount, arrivalReached, arrivalTickIndex (+37 more)
 
 ### Community 46 - "CampaignBattleGlViewport"
-Cohesion: 0.12
-Nodes (7): CampaignBattleGlViewport, CampaignBattleGlViewport::CampaignBattleGlViewport(), CampaignBattleGlViewport::captureCommandMapPixels(), CampaignBattleGlViewport::captureScenePixels(), CampaignBattleGlViewport::initialized(), CampaignBattleGlViewport::ready(), capture()
+Cohesion: 0.11
+Nodes (6): CampaignBattleGlViewport, CampaignBattleGlViewport::CampaignBattleGlViewport(), CampaignBattleGlViewport::captureCommandMapPixels(), CampaignBattleGlViewport::captureScenePixels(), CampaignBattleGlViewport::initialized(), CampaignBattleGlViewport::ready()
 
 ### Community 47 - "BattleObjectiveState"
 Cohesion: 0.05
-Nodes (43): battleCockpitRadarRangeMeters(), BattleObjectiveState, activeObjectProven, damage, damagePolicyProven, damageSuppressed, depleted, depletionPolicyProven (+35 more)
+Nodes (41): BattleObjectiveState, activeObjectProven, damage, damagePolicyProven, damageSuppressed, depleted, depletionPolicyProven, depletionResultCode (+33 more)
 
 ### Community 48 - "CampaignBattleRuntimeSession"
 Cohesion: 0.05
 Nodes (43): CampaignBattleRuntimeSession, active, cockpitHudColorIndex, cockpitZoomLevel, commandScreen, currentPresentationSnapshot, diagnosticTickLimit, fireRequestDiagnosticLogged (+35 more)
 
 ### Community 49 - "string"
-Cohesion: 0.05
-Nodes (42): BattleMechCollisionProfile, mechPresetId, provenance, radiusWorld, BattleMechSystemRole, Cockpit, Core, JumpJets (+34 more)
+Cohesion: 0.04
+Nodes (50): BattleMechCollisionProfile, mechPresetId, provenance, radiusWorld, BattleMechSystemRole, Cockpit, Core, JumpJets (+42 more)
 
-### Community 50 - "mw_battle_viewer.cpp"
-Cohesion: 0.03
-Nodes (127): battleCommandMapRect(), BattleCommandMapScreen, CockpitCommand, MissionStatus, None, battleCommandMapScreenName(), battleCommandMapScrName(), BattlefieldBoundaryPaletteIndices (+119 more)
+### Community 50 - "string"
+Cohesion: 0.07
+Nodes (43): applyBattleDriveDefaults(), battleSetupSlotGridList(), canonicalCockpitFamily(), canonicalTerrainColorMode(), canonicalTerrainSkyMode(), cockpitFamilyForPreset(), cockpitStrutOverlaySpec(), commandMapGroundName() (+35 more)
 
 ### Community 51 - "BattleOriginalAiSelectedTargetMovementInput"
 Cohesion: 0.05
 Nodes (41): BattleOriginalAiSelectedTargetMovementInput, cachedSceneObjectIndex, cachedSubrecordIndex, controlState46, controlState4c, controlState53, controlWord00, controlWord30 (+33 more)
 
 ### Community 52 - "OriginalContractTables"
-Cohesion: 0.09
-Nodes (39): mwMainContractMechStrength(), mwMainContractOpeningPriceK(), mwMainContractPriceCeilingK(), ContractCalendarPolicy, classFourThreshold, guaranteedOffers, decodeOriginalContractBoard(), decodeOriginalContractTables() (+31 more)
+Cohesion: 0.11
+Nodes (24): decodeOriginalContractBoard(), decodeOriginalContractTables(), encodeOriginalContractBoard(), OriginalContractBoard, classFourThreshold, offers, status, OriginalContractMission (+16 more)
 
 ### Community 53 - "BattlePersistentMechState"
-Cohesion: 0.09
-Nodes (36): BattlePersistentMechState, armorDamage, armorPercent, engine, exactDamage, gyros, heatSinksTotal, heatSinksWorking (+28 more)
+Cohesion: 0.04
+Nodes (44): BattlePersistentDamage, destroyedComponentIds, detailed, disabledComponentIds, hiddenComponentIds, mechDestroyed, mechDisabled, BattlePersistentMechState (+36 more)
 
 ### Community 54 - "ModelAssemblyComponent"
-Cohesion: 0.05
-Nodes (46): Bounds, center, max, min, radius, valid, ComponentPoseAxis, Unknown (+38 more)
+Cohesion: 0.06
+Nodes (33): Bounds, center, max, min, radius, valid, ComponentPoseAxis, Unknown (+25 more)
 
 ### Community 55 - "CockpitHudState"
-Cohesion: 0.08
-Nodes (24): CockpitHudState, aimPitchStep, airborne, bodyHeadingDegrees, boundaryContact, camera, compass, hardLanding (+16 more)
+Cohesion: 0.07
+Nodes (28): CockpitHudState, aimPitchStep, airborne, bodyHeadingDegrees, boundaryContact, camera, compass, hardLanding (+20 more)
 
-### Community 56 - "visualAndInputChecks"
-Cohesion: 0.12
-Nodes (34): battleLanceOrderCommandValid(), battleLanceOrderObjectiveEligible(), battleLanceOrderRecipientEligible(), battleLanceOrderTargetKnown(), campaignBattleMapWorldUnitsPerPixel(), campaignCockpitCommandMapRect(), byId(), CampaignCommandCrewName (+26 more)
+### Community 56 - "composeCampaignCommandPanels"
+Cohesion: 0.24
+Nodes (13): battleLanceOrderTargetKnown(), byId(), CampaignCommandCrewName, name, sourceSlot, Candidate, composeCampaignCommandPanels(), mechName() (+5 more)
 
 ### Community 57 - "BattleWeaponInstanceState"
 Cohesion: 0.05
 Nodes (39): BattleWeaponInstanceState, ammunitionOwnership, ammunitionPoolIndex, ammunitionRemaining, ammunitionStateKnown, awsLinked, condition, cooldownTicksOnFire (+31 more)
 
 ### Community 58 - "display_settings.cpp"
-Cohesion: 0.16
-Nodes (15): DisplayRect, height, width, x, y, displayResolutionLabel(), DisplaySettings, fullscreen (+7 more)
+Cohesion: 0.13
+Nodes (18): DisplayRect, height, width, x, y, DisplayResolution, height, width (+10 more)
 
 ### Community 59 - "StoryAction"
 Cohesion: 0.05
@@ -679,11 +671,11 @@ Cohesion: 0.15
 Nodes (29): cga_table_pixels(), cga_word_to_pixels(), decode_cga_payload(), decode_ega_payload(), default_input_dir(), default_out_dir(), export_one(), export_raw_chunks() (+21 more)
 
 ### Community 62 - "BattleOppositionRosterMetadata"
-Cohesion: 0.12
-Nodes (15): BattleOppositionRosterEntry, btechTypeId, count, mechPresetId, BattleOppositionRosterMetadata, combatantsSpawned, compositionProven, entries (+7 more)
+Cohesion: 0.06
+Nodes (33): BattleOppositionRosterEntry, btechTypeId, count, mechPresetId, BattleOppositionRosterMetadata, combatantsSpawned, compositionProven, entries (+25 more)
 
 ### Community 63 - "OriginalRecruitmentState"
-Cohesion: 0.11
+Cohesion: 0.12
 Nodes (26): decodeOriginalRecruitment(), encodeOriginalRecruitment(), generateOriginalRecruitBoard(), OriginalRecruitBoard, originalRecruitBoardCount(), OriginalRecruitmentState, board, pilots (+18 more)
 
 ### Community 64 - "bmp_extract.py"
@@ -692,7 +684,7 @@ Nodes (23): BitReader, decode_bin_payload(), decode_inf_dimensions(), decode_pal
 
 ### Community 65 - "vector"
 Cohesion: 0.09
-Nodes (29): battleOriginalAiActOnOwnRoute7797(), battleOriginalAiAggregate7070FromAuthoritativeState(), battleOriginalAiCampaignMovementActivation(), BattleOriginalAiMovementCandidateDiagnosticInput, aggregateWord16, approximateDistance, cachedPoseStateWord2c, cachedRawX (+21 more)
+Nodes (31): addUniqueComponentId(), battleOriginalAiAggregate7070(), battleOriginalAiAggregate7070FromAuthoritativeState(), BattleOriginalAiMovementCandidateDiagnosticInput, aggregateWord16, approximateDistance, cachedPoseStateWord2c, cachedRawX (+23 more)
 
 ### Community 66 - "mech_catalog.cpp"
 Cohesion: 0.09
@@ -703,8 +695,8 @@ Cohesion: 0.14
 Nodes (24): campaignBattlePlayerLanceSlot(), campaignCockpitRadarRangeLabel(), campaignCockpitTargetScanSpriteIndex(), campaignCockpitWeaponLamp(), decodeBin(), decodeBmpDimensions(), decompressCodec1(), decompressCodec2() (+16 more)
 
 ### Community 68 - "BattleSnapshot"
-Cohesion: 0.06
-Nodes (34): BattleCockpitRadarState, active, commandSequence, lastCommandTickIndex, rangeIndex, rangeMeters, BattleSnapshot, battlefieldBoundary (+26 more)
+Cohesion: 0.07
+Nodes (29): battleLanceOrderObjectiveEligible(), BattleSnapshot, battlefieldBoundary, camera, cockpitRadar, combatAiPolicy, combatAiPolicyProvenance, combatants (+21 more)
 
 ### Community 69 - "BattleHeatState"
 Cohesion: 0.06
@@ -712,54 +704,58 @@ Nodes (34): BattleHeatCoolingPolicy, OriginalCoolingWithArcticDouble, BattleHeat
 
 ### Community 70 - "BattlePersistentDamage"
 Cohesion: 0.10
-Nodes (20): BattlePersistentDamage, destroyedComponentIds, detailed, disabledComponentIds, hiddenComponentIds, mechDestroyed, mechDisabled, bytesHash() (+12 more)
+Nodes (27): bytesHash(), CampaignMechRepairKind, All, ArmorSection, CriticalComponent, Weapon, criticalFields(), decodeCampaignMechSave() (+19 more)
 
 ### Community 71 - "iostream"
-Cohesion: 0.07
-Nodes (34): originalAiDestinationJumpDue(), originalAiFlightControl(), originalAiFlightDrag(), OriginalAiFlightInput, acceleration, desiredHeading, forward, fuel (+26 more)
+Cohesion: 0.16
+Nodes (17): originalAiDestinationJumpDue(), originalAiFlightControl(), originalAiFlightDrag(), OriginalAiFlightOutput, forward, fuel, heat, turn (+9 more)
 
 ### Community 72 - "BattleInputCommand"
 Cohesion: 0.06
 Nodes (32): BattleInputCommand, acknowledgeConclusion, aimPitchStepDelta, centerTorso, confirmRetreat, cycleCockpitRadarRange, cycleTargetScan, entityId (+24 more)
 
 ### Community 73 - "array"
-Cohesion: 0.11
-Nodes (16): campaignBattleObjectiveTargetRectangleCount(), campaignBattleTargetRectangleCount(), ImpactLinePrimitive, end, shadeBytes, start, ImpactSpherePrimitive, center (+8 more)
+Cohesion: 0.07
+Nodes (29): campaignBattleDamageSmokeStipple(), CampaignBattleGlVirtualViewportRect, height, width, x, y, campaignBattleObjectiveTargetRectangleCount(), campaignBattleTargetRectangleCount() (+21 more)
 
 ### Community 74 - "mw1989_viewer.py"
-Cohesion: 0.14
+Cohesion: 0.13
 Nodes (17): _bbox(), build_auto_assemblies(), build_auto_assemblies_for_resource(), build_composite_record(), build_loaded_record(), build_loaded_record_runtime(), find_frame_runs(), _format_record_range() (+9 more)
 
 ### Community 75 - "CampaignCockpitDynamicLayers"
-Cohesion: 0.09
-Nodes (23): CampaignCockpitDynamicLayers, font, hudNumbers, reason, retreatPrompt, struts, valid, widgets (+15 more)
+Cohesion: 0.07
+Nodes (29): CampaignCockpitDynamicLayers, font, hudNumbers, reason, retreatPrompt, struts, valid, widgets (+21 more)
+
+### Community 76 - "GamSave"
+Cohesion: 0.15
+Nodes (4): _armor_damage_to_quality(), _chassis_display_name(), choose_mech_slot(), load_mech_slot_into_form()
 
 ### Community 77 - "OriginalMechMarket"
-Cohesion: 0.11
-Nodes (35): OriginalMechMarket::count(), decodeOriginalMarketTables(), decodeOriginalMechMarket(), encodeOriginalMechMarket(), generateOriginalMechMarket(), originalMarketAcceptsSale(), originalMarketPrice(), OriginalMarketTables (+27 more)
+Cohesion: 0.16
+Nodes (25): OriginalMechMarket::count(), decodeOriginalMarketTables(), decodeOriginalMechMarket(), encodeOriginalMechMarket(), generateOriginalMechMarket(), originalMarketAcceptsSale(), originalMarketPrice(), OriginalMechMarket (+17 more)
 
 ### Community 78 - "CampaignBattleOutcomePackage"
-Cohesion: 0.06
-Nodes (39): campaignBattleConsequencePlanFingerprint(), campaignBattleConsequencePlanFromOutcome(), CampaignBattleDebriefPresentation, Defeat, None, Victory, campaignBattleDebriefPresentationForOutcome(), CampaignBattleLaunchSource (+31 more)
+Cohesion: 0.07
+Nodes (30): CampaignBattleLaunchSource, AcceptedContract, DarkWingFinal, Unknown, campaignBattleLaunchSourceName(), CampaignBattleOutcome, Defeat, Unsupported (+22 more)
 
 ### Community 79 - "CampaignBattlePresentationPackage"
 Cohesion: 0.06
 Nodes (31): CampaignBattlePresentationPackage, aimPitchStep, battlefieldBoundaryValid, cameraHeadingDegrees, cameraHeadingRadians, cameraValid, cockpitReady, combatantCount (+23 more)
 
 ### Community 80 - "OriginalBattlePlacement"
-Cohesion: 0.05
-Nodes (50): decodeDedicatedObjective(), decodeOriginalBattlePlacement(), decodePlacementSide(), decodePosition(), headingRadiansToward(), opposingModeForPlayerMode(), OriginalBattleDedicatedObjectivePlacement, bankId (+42 more)
+Cohesion: 0.06
+Nodes (37): decodeDedicatedObjective(), decodeOriginalBattlePlacement(), decodePlacementSide(), decodePosition(), headingRadiansToward(), OriginalBattleDedicatedObjectivePlacement, bankId, coordinateOffset (+29 more)
 
 ### Community 81 - "ContractOffer"
 Cohesion: 0.06
 Nodes (30): ContractOffer, advanceCeilingPercent, advancePercent, employerHouse, generationSlot, hasHostileTargetHouse, heavyCount, houseAdvancePercent (+22 more)
 
-### Community 82 - "CampaignCockpitFamily"
-Cohesion: 0.10
-Nodes (20): CampaignCockpitLayout, centerPanel, compassPanel, family, id, leftPanel, rightPanel, viewport (+12 more)
+### Community 82 - "CampaignCockpitGaugeState"
+Cohesion: 0.08
+Nodes (26): CampaignCockpitGaugeState, forwardBars, heatBars, heatBottomY, heatX, jumpActivationThresholdY, jumpFuelFillHeight, jumpGauge (+18 more)
 
 ### Community 83 - "mw_campaign_battle_adapter_smoke.cpp"
-Cohesion: 0.08
+Cohesion: 0.09
 Nodes (36): CampaignBattleLaunchInput, acceptedContract, replay, runOptions, startParams, runCampaignBattleLaunchAdapter(), runStandaloneBattle(), StandaloneBattleRunOptions (+28 more)
 
 ### Community 84 - "BattleCollisionDiagnostic"
@@ -770,13 +766,13 @@ Nodes (30): BattleCollisionDiagnostic, damageApplied, damageSemanticsProven, dis
 Cohesion: 0.14
 Nodes (13): CampaignCockpitHudColor, bgra, id, rgb, CampaignEgaPaletteBank, bankIndex, colorPairs, reason (+5 more)
 
-### Community 86 - "print_save"
-Cohesion: 0.13
-Nodes (5): print_save(), _read_u16le(), _read_u32le(), load_into_form(), _write_u32le()
+### Community 86 - "_validate_int"
+Cohesion: 0.19
+Nodes (6): _read_u16le(), apply_form(), load_into_form(), selected_slot_index(), _validate_int(), _write_u16le()
 
 ### Community 87 - ".create"
-Cohesion: 0.19
-Nodes (23): battleOriginalAiControlInitialization6fd8(), battleOriginalTerrainSceneQuery(), battleWorldLibraryAbiFingerprint(), runBattleReplay(), validateBattlefieldBoundary(), validateMissionSetupContract(), check(), close() (+15 more)
+Cohesion: 0.39
+Nodes (13): battleOriginalTerrainSceneQuery(), check(), close(), dosComparison(), exportSamples(), fixture(), main(), pose() (+5 more)
 
 ### Community 88 - "BattleOriginalAiInitialBodyPoseDiagnostic"
 Cohesion: 0.07
@@ -791,12 +787,12 @@ Cohesion: 0.15
 Nodes (26): addMark(), clamp(), currentParams(), currentUnknownIndex(), data, drawMap(), EGA, EGA_SOURCE_TO_GAME (+18 more)
 
 ### Community 91 - "BattlePostureRuntime"
-Cohesion: 0.09
-Nodes (37): advanceBattlePosture(), attemptBattleStandUp(), battleActuatorLossDisables(), BattlePosture, Falling, Prone, Rising, Upright (+29 more)
+Cohesion: 0.08
+Nodes (41): advanceBattlePosture(), attemptBattleStandUp(), battleActuatorLossDisables(), BattlePosture, Falling, Prone, Rising, Upright (+33 more)
 
-### Community 92 - "campaign_salvage.cpp"
-Cohesion: 0.29
-Nodes (10): applyBattleDriveRuntimeTuning(), appendCampaignSalvage(), appendOriginalSalvage(), campaignDefeatedOpponents(), defeatedOpponent(), originalSalvageCondition(), check(), main() (+2 more)
+### Community 92 - "runCampaignSalvageSmoke"
+Cohesion: 0.12
+Nodes (25): applyBattleDriveRuntimeTuning(), appendCampaignSalvage(), appendOriginalSalvage(), campaignDefeatedOpponents(), decodeOriginalSalvageTables(), defeatedOpponent(), originalEmployerPayoutPercent(), originalSalvageAward() (+17 more)
 
 ### Community 93 - "BattleOriginalAiPoseStepDiagnostic"
 Cohesion: 0.07
@@ -810,9 +806,9 @@ Nodes (28): BattleTerrainSnapshot, boundsMaxX, boundsMaxZ, boundsMinX, boundsMin
 Cohesion: 0.12
 Nodes (22): campaignDebriefMechConditionPercent(), clearOriginalCampaignResultForLaunch(), compactOriginalCampaignResultCrew(), decodeOriginalCampaignResult(), decodeOriginalDebriefTables(), encodeOriginalCampaignResult(), originalCampaignResultBytes(), OriginalCampaignResultState (+14 more)
 
-### Community 96 - "Rgb"
-Cohesion: 0.10
-Nodes (26): drawDitheredTriangle(), drawFilledTriangle(), drawLine(), edgeFunction(), egaRgb(), paletteObjectColor(), Raster, height (+18 more)
+### Community 96 - "TerrainPalette"
+Cohesion: 0.25
+Nodes (8): TerrainPalette, edge, grid, ground, id, marker, objectDark, objectLight
 
 ### Community 97 - "BattleOriginalAiOrdinaryPoseTransactionDiagnostic"
 Cohesion: 0.07
@@ -823,64 +819,64 @@ Cohesion: 0.15
 Nodes (21): applyOriginalFullRepair(), applyOriginalRepairStep(), decodeOriginalRepairTables(), OriginalMechCondition, originalRepairAvailable(), OriginalRepairSession, rng, unavailable (+13 more)
 
 ### Community 99 - "GamError"
-Cohesion: 0.13
-Nodes (13): _armor_damage_to_quality(), _chassis_display_name(), GamError, main(), _parse_armor_quality(), _parse_damage_state(), _parse_date(), _parse_detail() (+5 more)
+Cohesion: 0.15
+Nodes (12): GamError, main(), _parse_armor_quality(), _parse_damage_state(), _parse_date(), _parse_detail(), _parse_sound(), _read_u32le() (+4 more)
 
 ### Community 100 - "CampaignBattlePostResultReceipt"
 Cohesion: 0.08
 Nodes (26): CampaignBattlePostResultDestination, CampaignMainMenu, Unsupported, campaignBattlePostResultDestinationName(), CampaignBattlePostResultReceipt, consequencePlanFingerprint, consequenceSaveRoundTripVerified, deferredConsequencesPresent (+18 more)
 
 ### Community 101 - "CampaignBattleRenderImpactInstance"
-Cohesion: 0.08
-Nodes (25): CampaignBattleRenderCockpitResources, backdropPath, family, hudFontPath, hudNumbersPath, palettePath, smallMechsPath, strutsPath (+17 more)
+Cohesion: 0.13
+Nodes (15): CampaignBattleRenderImpactInstance, impactTickIndex, machineGunSequence, modelResourcePath, originalMachineGunTwoUpdateSequenceProven, originalResourceMappingProven, originalSixUpdateSequenceProven, position (+7 more)
 
 ### Community 102 - "BattleCombatantLaunchState"
-Cohesion: 0.08
-Nodes (26): BattleCombatantLaunchState, ammunitionByPool, ammunitionStateValid, destroyedComponentIds, fragileAfterMinimalRepair, mechPresetId, minimalRepairApplied, persistentMechState (+18 more)
+Cohesion: 0.05
+Nodes (48): BattleCombatantLaunchState, ammunitionByPool, ammunitionStateValid, destroyedComponentIds, fragileAfterMinimalRepair, mechPresetId, minimalRepairApplied, persistentMechState (+40 more)
 
 ### Community 103 - "BattleSetupMetadata"
-Cohesion: 0.04
-Nodes (48): BattleSetupMetadata, briefingMissionId, briefingMissionIdValid, dedicatedObjective, extendedSequenceRemapRequired, handoffMissionId, initialPlacementSelector, initialPlayerTransform (+40 more)
+Cohesion: 0.08
+Nodes (26): BattleSetupMetadata, briefingMissionId, briefingMissionIdValid, dedicatedObjective, extendedSequenceRemapRequired, handoffMissionId, initialPlacementSelector, initialPlayerTransform (+18 more)
 
 ### Community 104 - "TerpckGiCollisionSubrecord"
-Cohesion: 0.12
-Nodes (16): TerpckGiCollisionSubrecord, baseHeightWord, byte7, byte8, edgeCount, edges, edgeTableLinearOffset, edgeTableOffset (+8 more)
+Cohesion: 0.06
+Nodes (31): TerpckGiCollisionSubrecord, baseHeightWord, byte7, byte8, edgeCount, edges, edgeTableLinearOffset, edgeTableOffset (+23 more)
 
 ### Community 105 - "text_catalog_builder.py"
 Cohesion: 0.17
 Nodes (19): apply_annotations(), build_blocks(), CategoryRange, classify(), extract_ascii_runs(), in_known_text_range(), is_text_byte(), looks_like_text() (+11 more)
 
-### Community 106 - "Font"
-Cohesion: 0.08
-Nodes (19): OriginalDeploymentReadiness, MissingCommander, NonfunctionalMech, Ready, ArmorOverlayRect, rect, section, Color (+11 more)
+### Community 106 - "wstring_view"
+Cohesion: 0.02
+Nodes (55): AmmoDefinition, compatibleMechCount, compatibleMechs, label, tierOneCost, CampaignBattleMapProjection, maxX, maxZ (+47 more)
 
 ### Community 107 - "BattleAiJumpRuntime"
 Cohesion: 0.07
 Nodes (30): BattleAiJumpPhase, Flying, Ground, Landing, Preparing, BattleAiJumpReason, Destination, None (+22 more)
 
 ### Community 108 - "CampaignBattleConsequencePlan"
-Cohesion: 0.09
-Nodes (23): CampaignBattleConsequencePlan, campaignDateTicks, campaignTimeDeferred, commitEligible, defeatedOpponents, houseNegativeDelta, housePositiveDelta, launchSource (+15 more)
+Cohesion: 0.08
+Nodes (25): CampaignBattleConsequencePlan, campaignDateTicks, campaignTimeDeferred, commitEligible, defeatedOpponents, houseNegativeDelta, housePositiveDelta, launchSource (+17 more)
 
 ### Community 109 - "CampaignBattleRenderProjectileInstance"
 Cohesion: 0.08
 Nodes (25): CampaignBattleRenderProjectileInstance, direction, launchAimOrigin, launchAimOriginValid, launchForwardOffset, launchModelMount, launchModelMountValid, launchShooterTransform (+17 more)
 
 ### Community 110 - "OriginalBattlefieldSetup"
-Cohesion: 0.09
-Nodes (32): battlefieldBoundaryFromOriginalSetup(), decodeOriginalBattlefieldSetup(), decodeOriginalDarkWingFinalBattlefieldSetup(), initialSideHeading(), objectiveFromOriginalSetup(), OriginalBattlefieldSetup, battlefieldBoundary, enemyStartTransform (+24 more)
+Cohesion: 0.10
+Nodes (22): battlefieldBoundaryFromOriginalSetup(), decodeOriginalBattlefieldSetup(), decodeOriginalDarkWingFinalBattlefieldSetup(), objectiveFromOriginalSetup(), OriginalBattlefieldSetup, battlefieldBoundary, enemyStartTransform, metadata (+14 more)
 
 ### Community 111 - "BattleOriginalAiCampaignMovementActivationDiagnostic"
 Cohesion: 0.08
 Nodes (25): BattleOriginalAiCampaignMovementActivationDiagnostic, activate, activeOpponentPresent, activePlayerCompanionPresent, activeSeparateObjectiveAbsent, activeSeparateObjectiveBound, actOnOwnSelectedTargetRoutesSupported, completePhase12Runtime (+17 more)
 
-### Community 112 - "CampaignMechReturnPlan"
-Cohesion: 0.12
-Nodes (15): CampaignMechReturnEntry, ammunitionByPool, ammunitionStateValid, crewSlot, mechPresetId, ownedMechIndex, pilotKilled, state (+7 more)
+### Community 112 - ".handleMessage"
+Cohesion: 0.07
+Nodes (9): battleInteractiveMode(), PoseDemoAxis, X, Y, Z, poseDemoAxisName(), resolveOriginalBattlefieldSetup(), toPoseDemoAxis() (+1 more)
 
 ### Community 113 - "ResolvedMechRuntimeState"
-Cohesion: 0.12
-Nodes (18): isResolvedMechComponentVisible(), ResolvedMechComponentState, componentId, destroyed, disabled, hidden, visible, ResolvedMechRuntimeState (+10 more)
+Cohesion: 0.08
+Nodes (31): isResolvedMechComponentVisible(), ResolvedMechComponentState, componentId, destroyed, disabled, hidden, visible, ResolvedMechRuntimeState (+23 more)
 
 ### Community 114 - "export_fnt.py"
 Cohesion: 0.23
@@ -915,8 +911,8 @@ Cohesion: 0.09
 Nodes (23): beginCampaignContractVisit(), CampaignBattlePersistentDamageTranslationPlan, allBindingsMapped, allMissionParticipantsLaunched, ambiguousPersistentFieldCount, combatantCount, combatants, exactPersistentFieldCount (+15 more)
 
 ### Community 122 - "battle_opposition.cpp"
-Cohesion: 0.27
-Nodes (11): btechExtendedStageOppositionCounts(), btechMechPresetIdsForTypeRange(), btechMechTypeDefinitionById(), btechMechTypeDefinitions(), btechOppositionRosterFromSpawnPlan(), decodeFreshBtechOppositionSpawnPlan(), mwMainContractForceScore(), mwMainContractOppositionCounts() (+3 more)
+Cohesion: 0.14
+Nodes (17): btechExtendedStageOppositionCounts(), btechMechPresetIdsForTypeRange(), BtechMechTypeDefinition, displayName, estimatedClass, mechPresetId, typeId, btechMechTypeDefinitionById() (+9 more)
 
 ### Community 123 - "BattleContractMetadata"
 Cohesion: 0.08
@@ -924,15 +920,15 @@ Nodes (23): BattleContractMetadata, advancePercent, employerHouseId, employerHou
 
 ### Community 124 - "BattleOriginalAiControlInitializationDiagnostic"
 Cohesion: 0.08
-Nodes (24): BattleOriginalAiControlInitializationDiagnostic, aggregateWord16, cachedPoseStateWord2c, exact, flagByte3e, liveObjectOccupied, liveObjectSlot, numericStateWord46 (+16 more)
+Nodes (25): battleOriginalAiControlInitialization6fd8(), BattleOriginalAiControlInitializationDiagnostic, aggregateWord16, cachedPoseStateWord2c, exact, flagByte3e, liveObjectOccupied, liveObjectSlot (+17 more)
 
-### Community 125 - "SpeakerPlayer"
-Cohesion: 0.06
-Nodes (18): SpeakerPlayer, PilotTextDefinition, id, name, quote, RecruitPilot, gunnerySkill, id (+10 more)
+### Community 125 - "RecruitPilot"
+Cohesion: 0.20
+Nodes (10): RecruitPilot, gunnerySkill, id, missionExperience, monthlyWage, name, pilotingSkill, portraitEntry (+2 more)
 
 ### Community 126 - "mw_battle_sim_smoke.cpp"
-Cohesion: 0.17
-Nodes (19): containsId(), expect(), expectNear(), joinBtechMechTypePresets(), joinOppositionCandidatePresets(), joinOppositionClasses(), joinOppositionRequests(), joinOppositionRosterSlots() (+11 more)
+Cohesion: 0.16
+Nodes (21): appendHitRectangle(), containsId(), expect(), expectNear(), joinBtechMechTypePresets(), joinOppositionCandidatePresets(), joinOppositionClasses(), joinOppositionRequests() (+13 more)
 
 ### Community 127 - "mw_player_laser_geometry_smoke.cpp"
 Cohesion: 0.22
@@ -983,20 +979,20 @@ Cohesion: 0.09
 Nodes (22): block_count, decoded_structure_probe, boundary_16x_first_16_hex, first_u16, leading_pair_bytes, leading_pair_count, leading_pair_stop_offset, leading_pair_stop_offset_hex (+14 more)
 
 ### Community 139 - "impl_"
-Cohesion: 0.09
-Nodes (14): SpeakerPlayer::status(), impl_, buffers, count, device, event, isStopped, last (+6 more)
+Cohesion: 0.08
+Nodes (16): impl_, Buffer, header, samples, buffers, count, device, event (+8 more)
 
-### Community 140 - "string"
-Cohesion: 0.09
-Nodes (22): CampaignBattleConsequenceApplyGuard, allowed, duplicateRejected, preconditionMatched, reason, valid, campaignBattleConsequencePlanApplyGuard(), CampaignBattlePersistentRosterBinding (+14 more)
+### Community 140 - "CampaignBattleRenderMachineGunFlashInstance"
+Cohesion: 0.18
+Nodes (11): CampaignBattleRenderMachineGunFlashInstance, locationId, originalOneTickLifetimeProven, originalPlacementProven, originalResourceMappingProven, rightSide, shooterEntityId, shotSequence (+3 more)
 
 ### Community 141 - "battleSnapshotFingerprint"
-Cohesion: 0.22
-Nodes (36): battleSnapshotFingerprint(), hashBattlefieldBoundary(), hashBattleResult(), hashBytes(), hashCollisionDiagnostic(), hashContractMetadata(), hashDetailedDamageState(), hashEnemyAiDiagnostics() (+28 more)
+Cohesion: 0.18
+Nodes (44): battleOriginalAiActOnOwnRoute7797(), battleOriginalAiCampaignMovementActivation(), battleSnapshotFingerprint(), collisionGridFingerprint(), collisionObstacleFingerprint(), driveableSurfaceFingerprint(), hashBattlefieldBoundary(), hashBattleResult() (+36 more)
 
-### Community 142 - "TerrainMesh"
-Cohesion: 0.08
-Nodes (23): TerrainMesh, boundsMax, boundsMin, indices, vertices, TerrainMeshVertex, colorBand, detailBits (+15 more)
+### Community 142 - "TerrainMeshVertex"
+Cohesion: 0.29
+Nodes (7): TerrainMeshVertex, colorBand, detailBits, rawValue, x, y, z
 
 ### Community 143 - "CampaignCockpitRadarGeometry"
 Cohesion: 0.09
@@ -1007,8 +1003,8 @@ Cohesion: 0.10
 Nodes (21): CampaignBattleRenderTerrainResources, boundsMaxX, boundsMaxZ, boundsMinX, boundsMinZ, environmentId, gridPaths, palettePath (+13 more)
 
 ### Community 145 - "mw_collision_damage_smoke.cpp"
-Cohesion: 0.25
-Nodes (9): OriginalCollisionDamageCall, actor, damage, externalArmor, originalCollisionDamageCalls(), check(), main(), oracle() (+1 more)
+Cohesion: 0.33
+Nodes (5): OriginalCollisionDamageCall, actor, damage, externalArmor, originalCollisionDamageCalls()
 
 ### Community 146 - "BattleOriginalAiMovementTargetSelectionDiagnostic"
 Cohesion: 0.09
@@ -1019,12 +1015,12 @@ Cohesion: 0.09
 Nodes (22): BattleOriginalAiSimulationVisibilityNearDiagnostic, endpointHeightAffectsImmediateResult, endpointOrderingExact, endpointsSwapped, exact, immediateVisible, orderedFirstX, orderedFirstY (+14 more)
 
 ### Community 148 - "mission_contract.cpp"
-Cohesion: 0.04
-Nodes (66): battleExtendedCampaignPlan(), battleFinalMissionPlan(), BattleMissionBriefing, extended, family, originalId, title, valid (+58 more)
+Cohesion: 0.09
+Nodes (25): validateMissionSetupContract(), BattleMissionBriefing, extended, family, originalId, title, valid, battleMissionBriefingFromDefinition() (+17 more)
 
-### Community 149 - "Bounds"
-Cohesion: 0.07
-Nodes (32): appendGpuBatch(), appendPlacedTerrainObject(), Bounds, center, max, min, radius, combatantAnimationElapsedMs() (+24 more)
+### Community 149 - "runSmoke"
+Cohesion: 0.05
+Nodes (55): TerrainMesh, boundsMax, boundsMin, indices, vertices, appendGpuBatch(), appendPlacedTerrainObject(), appendTerrainMesh() (+47 more)
 
 ### Community 150 - "argparse"
 Cohesion: 0.33
@@ -1058,9 +1054,9 @@ Nodes (20): codec, decoded_header_candidate, first_offsets_hex, first_sizes, hea
 Cohesion: 0.10
 Nodes (20): codec, decoded_header_candidate, first_offsets_hex, first_sizes, header_entry_count, header_layout, header_size, monotonic_nonzero_offsets (+12 more)
 
-### Community 158 - "campaignMechStateFromCombatant"
-Cohesion: 0.45
-Nodes (11): prepareNextMissionLaunchState(), campaignMechStateFromCombatant(), catalogRoundTrips(), check(), exactHash(), fixture(), main(), redeploy() (+3 more)
+### Community 158 - ".create"
+Cohesion: 0.24
+Nodes (20): campaignBattleEntryMechStateGuardFromSnapshots(), campaignBattlePersistenceReportFromSnapshot(), battlePersistentMechStateFingerprint(), battlePersistentMechStateIsPristine(), battleWorldHeaderAbiFingerprint(), battleWorldLibraryAbiFingerprint(), persistentMechDamageFingerprint(), campaignMechStateFromCombatant() (+12 more)
 
 ### Community 159 - "CampaignBattlePersistentDamageCombatantPlan"
 Cohesion: 0.10
@@ -1071,8 +1067,8 @@ Cohesion: 0.10
 Nodes (21): CampaignBattlePersistentDamageField, ArmorSections, Engine, Gyros, HeatSinkCount, JumpJetCount, LeftArmActuator, LeftLegActuator (+13 more)
 
 ### Community 161 - "BattlefieldBoundaryState"
-Cohesion: 0.10
-Nodes (21): BattlefieldBoundaryState, actorExitEncodingProven, allowedPlayerExitResultCode, exitMaskSemanticsProven, mapProjectionProven, opposingAllowedExitMask, ordinaryPlayerExitResultCode, originalMaxX (+13 more)
+Cohesion: 0.09
+Nodes (22): BattlefieldBoundaryState, actorExitEncodingProven, allowedPlayerExitResultCode, exitMaskSemanticsProven, mapProjectionProven, opposingAllowedExitMask, ordinaryPlayerExitResultCode, originalMaxX (+14 more)
 
 ### Community 162 - "BattleOriginalAiAggregateDiagnostic"
 Cohesion: 0.10
@@ -1087,12 +1083,12 @@ Cohesion: 0.10
 Nodes (21): BattleReplacementAiNavMode, AdvanceToEngagement, AdvanceToGarrison, ApproachObjective, Arrived, AssaultObjective, DefendAnchor, Detour (+13 more)
 
 ### Community 165 - "CampaignBattleRenderVisualInstance"
-Cohesion: 0.10
-Nodes (20): CampaignBattleRenderVisualInstance, aimPitchStep, animationElapsedMs, animationId, destroyedComponentIds, disabledComponentIds, entityId, forwardSpeed (+12 more)
+Cohesion: 0.08
+Nodes (31): CampaignBattleRenderVisualInstance, aimPitchStep, animationElapsedMs, animationId, destroyedComponentIds, disabledComponentIds, entityId, forwardSpeed (+23 more)
 
 ### Community 166 - "BattleOppositionSpawnPlan"
-Cohesion: 0.13
-Nodes (14): BattleOppositionSpawnPlan, candidateTypeMappingProven, combatantsSpawned, countBucketSemanticsProven, deterministicSelectionSeed, freshBattleOnly, objectLimit, opposingSlotMappingProven (+6 more)
+Cohesion: 0.11
+Nodes (17): BattleOppositionSpawnPlan, candidateTypeMappingProven, combatantsSpawned, countBucketSemanticsProven, deterministicSelectionSeed, freshBattleOnly, objectLimit, opposingSlotMappingProven (+9 more)
 
 ### Community 167 - "BattleOriginalAiDecisionResult"
 Cohesion: 0.10
@@ -1107,32 +1103,32 @@ Cohesion: 0.10
 Nodes (20): BattleOriginalTerrainSceneQueryDiagnostic, cacheContractValid, cachedObjectAccepted, cachedObjectTested, catalogAvailable, clearedCacheAfterMiss, contactCorrection, exact (+12 more)
 
 ### Community 170 - "MechDefinition"
-Cohesion: 0.10
-Nodes (20): MechDefinition, buyPrices, chassis, crewImage, heatSinks, jumpCapMeters, jumpJets, marketWeight (+12 more)
+Cohesion: 0.06
+Nodes (31): ChassisId, Battlemaster, Jenner, Locust, Marauder, PhoenixHawk, Rifleman, ShadowHawk (+23 more)
 
 ### Community 171 - "MechCatalogWeaponMount"
 Cohesion: 0.06
 Nodes (28): CatalogAmmunitionProfileSpec, presetId, profile, CatalogDamageProfileSpec, presetId, profile, MechCatalogAmmunitionProfile, maximumByPool (+20 more)
 
 ### Community 172 - "MechRuntimeState"
-Cohesion: 0.36
-Nodes (9): appendUniqueId(), containsId(), destroyedActionForComponent(), destroyMechRuntimeComponent(), disableMechRuntimeComponent(), hideMechRuntimeComponent(), resolveMechRuntimeState(), setMechRuntimeAnimation() (+1 more)
+Cohesion: 0.12
+Nodes (23): MechComponentDamageRule, componentId, debugLabel, destroyedAction, MechComponentDestroyedAction, DestroyMech, HideComponent, appendUniqueId() (+15 more)
 
 ### Community 173 - "mw_shape_dump.cpp"
 Cohesion: 0.21
 Nodes (11): dumpGpuBuffers(), dumpRecord(), dumpRuntimeIr(), hex16(), main(), parseInt(), parseRgb(), printUsage() (+3 more)
 
 ### Community 174 - "runBattleReplay"
-Cohesion: 0.28
-Nodes (13): parseBattleReplay(), serializeBattleReplay(), campaignCockpitWeaponKey(), check(), fixture(), input(), key(), main() (+5 more)
+Cohesion: 0.26
+Nodes (14): parseBattleReplay(), serializeBattleReplay(), runBattleReplay(), campaignCockpitWeaponKey(), check(), fixture(), input(), key() (+6 more)
 
 ### Community 175 - "CampaignBattleRenderBeamInstance"
 Cohesion: 0.11
 Nodes (19): CampaignBattleBeamColor, LaserYellow, PpcCyan, CampaignBattleRenderBeamInstance, color, end, halfWidth, locationId (+11 more)
 
 ### Community 176 - "CampaignBattleConsequenceCommitReceipt"
-Cohesion: 0.17
-Nodes (12): CampaignBattleConsequenceCommitReceipt, afterStateFingerprint, attempted, beforeStateFingerprint, committed, deferredConsequencesPresent, duplicateRejected, planFingerprint (+4 more)
+Cohesion: 0.11
+Nodes (19): CampaignBattleConsequenceCommitReceipt, afterStateFingerprint, attempted, beforeStateFingerprint, committed, deferredConsequencesPresent, duplicateRejected, planFingerprint (+11 more)
 
 ### Community 177 - "CampaignBattlePersistenceReport"
 Cohesion: 0.11
@@ -1158,21 +1154,17 @@ Nodes (19): BattleOriginalAiSimulationVisibilitySampledDiagnostic, blockedByTerr
 Cohesion: 0.11
 Nodes (19): BattleOriginalAiTerrainProbeDiagnostic, blocked, blockingGridX, blockingGridZ, blockingRawSample, blockingStepIndex, desiredHeading, exact (+11 more)
 
-### Community 183 - "PlanetRecord"
-Cohesion: 0.10
-Nodes (15): PlanetRecord, alphaOrder, contractAvailableFlag, description, economyTier, houseId, mapX, mapY (+7 more)
+### Community 183 - "iostream"
+Cohesion: 0.09
+Nodes (20): baseCollisionParams(), expect(), expectNear(), main(), player(), check(), main(), oracle() (+12 more)
 
 ### Community 184 - "MenuAction"
 Cohesion: 0.11
 Nodes (19): MenuAction, BuyMechs, Continue, Crew, ExitToDos, ExtraAmmo, Fullscreen, MouseLook (+11 more)
 
-### Community 185 - ".slot_chassis_name"
-Cohesion: 0.19
-Nodes (3): _normalize_chassis_name(), choose_chassis(), update_selected_chassis_controls()
-
 ### Community 186 - "PcSpeaker"
-Cohesion: 0.14
-Nodes (13): PcSpeaker, bank_, clock_, firstSample_, highPass_, lowPass_, output_, phase_ (+5 more)
+Cohesion: 0.12
+Nodes (14): PcSpeaker::stop(), PcSpeaker, bank_, clock_, firstSample_, highPass_, lowPass_, output_ (+6 more)
 
 ### Community 187 - "CampaignBattleConsequenceContext"
 Cohesion: 0.11
@@ -1186,25 +1178,25 @@ Nodes (17): CampaignBattlePersistentCombatantReport, ammunitionByPool, ammunitio
 Cohesion: 0.11
 Nodes (18): BattleMajorSystemRuntimeState, crosshairVisible, destroyedSystemEffectsProven, enabled, engine, engineHeatPerOriginalUpdate, engineShutdown, gyroDamageScaleProven (+10 more)
 
-### Community 190 - "runCampaignRngSmoke"
-Cohesion: 0.44
-Nodes (6): check(), checkRng(), fixture(), main(), runCampaignRngSmoke(), same()
+### Community 190 - "MusicRenderer"
+Cohesion: 0.06
+Nodes (27): MusicRenderer, cache_, cachedFrames_, frame_, next_, produced_, sequence_, started_ (+19 more)
 
 ### Community 191 - "MechModelDefinition"
-Cohesion: 0.08
-Nodes (31): animationFrameCount(), animationFrameForElapsedMs(), applyAnimationFrame(), AssemblyFrameDefinition, debugLabel, sourceRecordIndices, ComponentFrameSequence, componentId (+23 more)
+Cohesion: 0.12
+Nodes (19): animationFrameCount(), animationFrameForElapsedMs(), applyAnimationFrame(), AssemblyFrameDefinition, debugLabel, sourceRecordIndices, ComponentFrameSequence, componentId (+11 more)
 
 ### Community 192 - "CampaignBattleMapPlayerMarker"
 Cohesion: 0.12
 Nodes (15): campaignBattleMapPlayerBlipBgra(), CampaignBattleMapPlayerMarker, bgra, contrastOutline, egaIndex, pixels, shape, CampaignBattleMapPlayerMarkerShape (+7 more)
 
 ### Community 193 - "MissionSequenceState"
-Cohesion: 0.14
-Nodes (14): MissionSequenceState, campaignModuleReturned, employerPayoutPercent, kind, missionIds, opposition, originalRow, playerCarryover (+6 more)
+Cohesion: 0.11
+Nodes (18): MissionSequenceKind, ExtendedCampaign, FinalBattle, None, MissionSequenceState, campaignModuleReturned, employerPayoutPercent, kind (+10 more)
 
 ### Community 194 - "CatalogComponentSpec"
-Cohesion: 0.11
-Nodes (16): CatalogComponentSpec, bindRecordIndex, componentId, defaultPoseAxis, destroyedAction, label, localPivot, parentComponentId (+8 more)
+Cohesion: 0.20
+Nodes (9): CatalogComponentSpec, bindRecordIndex, componentId, defaultPoseAxis, destroyedAction, label, localPivot, parentComponentId (+1 more)
 
 ### Community 195 - "BattleOriginalAiDisplayVisibility50eeDiagnostic"
 Cohesion: 0.12
@@ -1219,28 +1211,28 @@ Cohesion: 0.12
 Nodes (17): BattleOriginalAiSlotProbeDiagnosticInput, cachedDestinationRawX, cachedDestinationRawY, cachedDestinationRawZ, controlState46, controlWord00, liveSlots, movingOwnerWord (+9 more)
 
 ### Community 198 - "OriginalAcceptedContractState"
-Cohesion: 0.15
-Nodes (16): decodeOriginalAcceptedContract(), encodeOriginalAcceptedContract(), originalAcceptedContractBytes(), OriginalAcceptedContractState, advancePercent, balanceK, biome, detail (+8 more)
+Cohesion: 0.11
+Nodes (20): decodeOriginalAcceptedContract(), encodeOriginalAcceptedContract(), originalAcceptedContractBytes(), OriginalAcceptedContractState, advancePercent, balanceK, biome, detail (+12 more)
 
-### Community 199 - "OriginalSalvageTables"
-Cohesion: 0.22
-Nodes (7): decodeOriginalSalvageTables(), originalEmployerPayoutPercent(), OriginalSalvageTables, employerPercents, employerThresholds, market, scrapTons
+### Community 199 - "MechArmorSectionId"
+Cohesion: 0.08
+Nodes (29): armorLocationFromOriginalIndex(), armorSectionIndex(), criticalComponentIndex(), initializeCombatantWeapons(), internalSectionForArmor(), internalSectionIndex(), mutableSystemDamageForRole(), originalAiLocation() (+21 more)
 
 ### Community 200 - "widen"
 Cohesion: 0.05
-Nodes (17): CampaignBattleMapProjection, maxX, maxZ, minX, minZ, valid, cheatMoney(), debugLog() (+9 more)
+Nodes (10): buildTimestampLine(), cheatBattleTestFinal(), cheatBattleTestFinalResult(), cheatMoney(), debugLog(), executeDebugConsoleCommand(), narrowAscii(), normalizeDebugCommand() (+2 more)
 
 ### Community 201 - "GrdPatchStats"
 Cohesion: 0.12
 Nodes (17): GrdPatchStats, cells, colorBandSamples, detailFrequencies, id, maxDetail, maxRaw, maxX (+9 more)
 
-### Community 202 - ".commitAcceptedBattleConsequencePlan"
-Cohesion: 0.14
-Nodes (5): cheatNextMonth(), MissionOutcome, Death, Defeat, Victory
+### Community 202 - "NewsNetEntry"
+Cohesion: 0.18
+Nodes (7): NewsNetEntry, day, messageId, month, text, year, cheatNextMonth()
 
 ### Community 203 - "BattleImpactEvent"
-Cohesion: 0.09
-Nodes (22): BattleImpactEvent, deliveryState, impactTickIndex, point, projectileId, shooterEntityId, shotSequence, targetEntityId (+14 more)
+Cohesion: 0.12
+Nodes (16): BattleImpactEvent, deliveryState, impactTickIndex, point, projectileId, shooterEntityId, shotSequence, targetEntityId (+8 more)
 
 ### Community 204 - "BattleOriginalAiMovementCandidateScoreDiagnostic"
 Cohesion: 0.12
@@ -1256,23 +1248,23 @@ Nodes (15): BattleOriginalAiSteeringChoiceDiagnostic, desiredHeadingInput, exact
 
 ### Community 207 - "OriginalContractOffer"
 Cohesion: 0.12
-Nodes (14): originalAcceptedContractOffer(), OriginalContractOffer, advance, advanceCeiling, category, missionClass, missionIndex, opposition (+6 more)
+Nodes (15): originalAcceptedContractOffer(), originalAcceptedOpposition(), OriginalContractOffer, advance, advanceCeiling, category, missionClass, missionIndex (+7 more)
 
 ### Community 208 - "OriginalContractRng"
-Cohesion: 0.14
-Nodes (16): originalAcceptedOpposition(), OriginalContractRng, word3f5, word3f7, originalUneventfulContract(), generateOriginalStartingMech(), OriginalMarketMech, ammoTypes (+8 more)
+Cohesion: 0.17
+Nodes (15): OriginalContractRng, word3f5, word3f7, originalUneventfulContract(), generateOriginalServiceFactor(), check(), main(), runCampaignLaunchContextSmoke() (+7 more)
 
 ### Community 209 - "mw_btech_components_smoke.cpp"
-Cohesion: 0.34
-Nodes (13): decodeOriginalGamMechDamage(), encodeOriginalGamMechDamage(), originalGamArmorRuntimeIndex(), check(), liveCaptures(), main(), oracle(), params() (+5 more)
+Cohesion: 0.17
+Nodes (20): decodeOriginalGamMechDamage(), encodeOriginalGamMechDamage(), originalGamArmorRuntimeIndex(), bytes(), check(), exactAndLegacy(), fromHex(), main() (+12 more)
 
 ### Community 210 - "TerpckGiPlanarQueryResult"
 Cohesion: 0.12
 Nodes (15): TerpckGiPlanarQueryResult, absoluteScaledX, absoluteScaledZ, broadPhaseAccepted, cachedSubrecordAccepted, cachedSubrecordTested, modeBypassedNarrowPhase, rawDeltaX (+7 more)
 
-### Community 211 - "TerpckGiCollisionRecord"
-Cohesion: 0.12
-Nodes (16): TerpckGiCollisionRecord, extentX, extentZ, modeByte4, pointer, priorityByte5, recordIndex, resultByte6 (+8 more)
+### Community 211 - "BattleMissionSequencePlan"
+Cohesion: 0.09
+Nodes (21): battleExtendedCampaignPlan(), battleFinalMissionPlan(), BattleMissionObjectiveBriefing, intent, intentProven, provenance, targetKind, BattleMissionObjectiveIntent (+13 more)
 
 ### Community 212 - "CatalogWeaponSpec"
 Cohesion: 0.12
@@ -1283,8 +1275,8 @@ Cohesion: 0.12
 Nodes (15): MechDetailedDamageState, ammunitionCriticalHits, armorSections, criticalAttempts, criticalComponents, criticalHitsApplied, criticalResolutionPending, installedWeapons (+7 more)
 
 ### Community 214 - "CampaignBattleEntryMechStateGuard"
-Cohesion: 0.12
-Nodes (17): CampaignBattleEntryMechStateGuard, allCombatantStatesPreserved, finalSnapshotFingerprint, guardFingerprint, invalidEntryStateCount, missingFinalCombatantCount, nonPristineOpposingCount, opposingCombatantCount (+9 more)
+Cohesion: 0.07
+Nodes (26): CampaignBattleConsequenceApplyGuard, allowed, duplicateRejected, preconditionMatched, reason, valid, campaignBattleConsequencePlanApplyGuard(), CampaignBattleEntryMechStateGuard (+18 more)
 
 ### Community 215 - "BattleLanceOrderReason"
 Cohesion: 0.13
@@ -1299,24 +1291,24 @@ Cohesion: 0.14
 Nodes (12): GpuBatchOptions, edgeRgb, indexMode, originalEga, scale, shadeMode, showEdges, showLines (+4 more)
 
 ### Community 218 - "GpuRenderer"
-Cohesion: 0.16
-Nodes (5): GpuBatch, GpuRenderer, OpenGLViewport, PIXELFORMATDESCRIPTOR, WglFunctions
+Cohesion: 0.15
+Nodes (6): GpuBatch, GpuRenderer, OpenGLViewport, PIXELFORMATDESCRIPTOR, _rgb01_from_hex(), WglFunctions
 
 ### Community 219 - "MechRenderInstance"
-Cohesion: 0.12
-Nodes (16): ComponentRenderRange, componentId, lineIndexCount, lineIndexOffset, sourceRecordIndex, triangleIndexCount, triangleIndexOffset, vertexCount (+8 more)
+Cohesion: 0.22
+Nodes (9): ComponentRenderRange, componentId, lineIndexCount, lineIndexOffset, sourceRecordIndex, triangleIndexCount, triangleIndexOffset, vertexCount (+1 more)
 
 ### Community 220 - "mw_battle_damage_visuals_smoke.cpp"
 Cohesion: 0.34
 Nodes (12): componentId(), damageChecks(), fixture(), hitChecks(), main(), nearPoint(), require(), runtimeChecks() (+4 more)
 
 ### Community 221 - "impl_"
-Cohesion: 0.11
-Nodes (12): impl_, buffers, device, event, mutex, quit, renderer, requested (+4 more)
+Cohesion: 0.04
+Nodes (32): MusicPlayer::requestedTrack(), MusicPlayer::status(), musicFileName(), MusicPlayer, impl_, Buffer, header, samples (+24 more)
 
 ### Community 222 - "apply_form"
-Cohesion: 0.18
-Nodes (9): run_gui(), apply_form(), choose_mech_slot(), choose_open(), choose_save_as(), parse_int(), save_current(), selected_slot_index() (+1 more)
+Cohesion: 0.20
+Nodes (8): _normalize_chassis_name(), run_gui(), choose_chassis(), choose_save_as(), parse_int(), save_current(), set_form_enabled(), update_selected_chassis_controls()
 
 ### Community 223 - "BattleOriginalAiCandidateGeometryDiagnostic"
 Cohesion: 0.14
@@ -1331,8 +1323,8 @@ Cohesion: 0.14
 Nodes (14): BattleOriginalAiOrdinaryModeZeroPostStepDiagnostic, animationModeWord4cAfter, animationModeWord4cBefore, commandByte50After, commandByte50Before, componentAnimationSideEffectsExcluded, exact, frameWord53After (+6 more)
 
 ### Community 226 - "BattleOriginalAiOrdinaryPoseCommitDiagnostic"
-Cohesion: 0.14
-Nodes (14): BattleOriginalAiOrdinaryPoseCommitDiagnostic, associatedRecordProbeFlagValue, clearsControlWords, clearsMotionWords30Through3c, exact, movingBranch, nextSlotProbeWord, poseAccepted (+6 more)
+Cohesion: 0.13
+Nodes (15): battleOriginalAiOrdinaryPoseCommit(), BattleOriginalAiOrdinaryPoseCommitDiagnostic, associatedRecordProbeFlagValue, clearsControlWords, clearsMotionWords30Through3c, exact, movingBranch, nextSlotProbeWord (+7 more)
 
 ### Community 227 - "BattleOriginalAiPlanarPoseStepDiagnostic"
 Cohesion: 0.14
@@ -1343,16 +1335,16 @@ Cohesion: 0.14
 Nodes (14): RuntimeCommand, centerVertexIndex, commandIndex, commandType, distanceThreshold, groupWord, offset, partIndex (+6 more)
 
 ### Community 229 - "TerrainObjectPlacement"
-Cohesion: 0.29
-Nodes (7): TerrainObjectPlacement, rawX, rawZ, recordIndex, sourceIndex, x, z
+Cohesion: 0.15
+Nodes (14): mapTerrainWorldPlacementsFromRawCoordinates(), normalizeTerrainWorldPlacements(), TerrainObjectPlacement, rawX, rawZ, recordIndex, sourceIndex, x (+6 more)
 
-### Community 230 - "CrewMember"
-Cohesion: 0.22
-Nodes (9): CrewMember, gunnery, hired, missionExperience, name, piloting, portraitEntry, recruitIndex (+1 more)
+### Community 230 - "TerrainGrid"
+Cohesion: 0.15
+Nodes (14): buildTerrainMesh(), TerrainGrid, height, resourceName, samples, width, TerrainGridSample, rawValue (+6 more)
 
 ### Community 231 - "Vec3"
-Cohesion: 0.13
-Nodes (19): applyLookAt(), cross(), drawImmediateBeam(), ImpactTrianglePrimitive, a, b, c, shadeBytes (+11 more)
+Cohesion: 0.18
+Nodes (14): applyLookAt(), cross(), drawImmediateBeam(), MountedProjectilePose, direction, mountResolved, position, straightMountToTargetPath (+6 more)
 
 ### Community 232 - "CampaignCockpitWeaponPanelLayout"
 Cohesion: 0.14
@@ -1363,8 +1355,8 @@ Cohesion: 0.15
 Nodes (13): BattleCombatAiPolicy, CompatibilityModeThreePlayerCompanionMissionObjectiveRepeatedMovement, CompatibilityModeThreePlayerCompanionSelectedTargetRepeatedMovement, Disabled, OriginalBtechModeThreeNullDataPointRepeatedMovement, OriginalBtechModeZeroFirstMovementUpdate, OriginalBtechModeZeroMultiTargetRepeatedMovement, OriginalBtechModeZeroRepeatedMovement (+5 more)
 
 ### Community 234 - "BattleLanceOrderCommand"
-Cohesion: 0.07
-Nodes (27): BattleLanceOrderCommand, destination, issuer, issueTickIndex, kind, recipient, targetEntityId, targetKind (+19 more)
+Cohesion: 0.10
+Nodes (20): CampaignCommandMapOverlay, bgra, from, targeting, to, visible, CampaignCommandPage, Crew (+12 more)
 
 ### Community 235 - "BattleOriginalAiFirstMovementUpdateResult"
 Cohesion: 0.15
@@ -1373,6 +1365,10 @@ Nodes (13): BattleOriginalAiFirstMovementUpdateResult, Committed, None, Rejected
 ### Community 236 - "BattleOriginalAiSlotProbeDiagnostic"
 Cohesion: 0.15
 Nodes (13): BattleOriginalAiSlotProbeDiagnostic, blockingEntityId, blockingLiveSlot, boundary, boundaryClassifierBypassed, boundaryClassifierCalled, dispatchesSharedImpact, exact (+5 more)
+
+### Community 237 - "BattleMissionDefinition"
+Cohesion: 0.11
+Nodes (16): BattleMissionDefinition, extended, family, loadedOffset, mwMainFileOffset, originalId, title, battleMissionDefinitions() (+8 more)
 
 ### Community 238 - "RuntimePrimitive"
 Cohesion: 0.17
@@ -1390,25 +1386,25 @@ Nodes (12): CatalogMobilitySpec, mobility, presetId, MechCatalogMobility, jumpCa
 Cohesion: 0.15
 Nodes (11): MechCatalogDestroyedSlotQuality, AssemblyOnly, ComponentClean, Unverified, MechCatalogEntry, animationIds, debugName, defaultResourcePath (+3 more)
 
-### Community 243 - "CampaignCockpitGaugeState"
-Cohesion: 0.15
-Nodes (13): CampaignCockpitGaugeState, forwardBars, heatBars, heatBottomY, heatX, jumpActivationThresholdY, jumpFuelFillHeight, jumpGauge (+5 more)
+### Community 243 - "OriginalMarketTables"
+Cohesion: 0.12
+Nodes (16): generateOriginalStartingMech(), OriginalMarketMech, ammoTypes, ammunition, chassis, condition, OriginalMarketTables, ammoCapacities (+8 more)
 
-### Community 244 - "CockpitLayout"
-Cohesion: 0.15
-Nodes (13): CockpitLayout, centerPanel, compassPanel, compassTopMarkerOffsetY, crosshairCenterY, family, id, leftPanel (+5 more)
+### Community 244 - "OriginalAiFlightInput"
+Cohesion: 0.12
+Nodes (16): OriginalAiFlightInput, acceleration, desiredHeading, forward, fuel, heading, height, installed (+8 more)
 
 ### Community 245 - "runMouseLookAppChecks"
 Cohesion: 0.40
 Nodes (9): check(), checkClose(), fixture(), main(), ppm(), renderChecks(), runMouseLookAppChecks(), runtimeChecks() (+1 more)
 
-### Community 246 - "CampaignBattlePresentationMode"
-Cohesion: 0.18
-Nodes (13): campaignBattleInterpolatedPresentationPackageFromSnapshots(), CampaignBattlePresentationMode, Cockpit, CockpitCommandMap, External, MissionStatus, TacticalMap, campaignBattlePresentationModeName() (+5 more)
+### Community 246 - "BattleLanceOrderCommand"
+Cohesion: 0.13
+Nodes (15): battleLanceOrderLabel(), BattleLanceOrderCommand, destination, issuer, issueTickIndex, kind, recipient, targetEntityId (+7 more)
 
 ### Community 247 - "BattleLanceOrderState"
-Cohesion: 0.17
-Nodes (12): battleLanceOrderStatusLabel(), BattleLanceOrderState, acceptTickIndex, activated, activationTickIndex, arrivalTickIndex, arrived, issued (+4 more)
+Cohesion: 0.09
+Nodes (22): battleLanceOrderStatusLabel(), BattleLanceOrderPhase, Arrived, Engaging, Inactive, MissionDefault, Released, Retreating (+14 more)
 
 ### Community 248 - "BattleMajorSystemWarningEvent"
 Cohesion: 0.17
@@ -1418,9 +1414,9 @@ Nodes (12): BattleMajorSystemId, Engine, Gyros, LifeSupport, Sensors, BattleMajo
 Cohesion: 0.17
 Nodes (12): BattleOriginalAiActOnOwnRouteDiagnostic, actOnOwn, callsMovementPoint94a4, callsTargetSelector23bf, controlWord00, exact, numericSideModeWord, requiresSeparateObjectPose (+4 more)
 
-### Community 250 - "BattleOriginalAiComponentHeadingDiagnostic"
-Cohesion: 0.17
-Nodes (12): BattleOriginalAiComponentHeadingDiagnostic, bodyHeading, componentRelativeHeadingAfter, componentRelativeHeadingBefore, componentRelativeHeadingCandidate, desiredHeading, exact, limitedCorrection (+4 more)
+### Community 250 - "mw_mech_colors_smoke.cpp"
+Cohesion: 0.36
+Nodes (10): catalogChecks(), descriptorChecks(), main(), objectChecks(), palette(), require(), rgb(), sameGeometry() (+2 more)
 
 ### Community 251 - "BattleOriginalAiDisplayVisibility50eeInput"
 Cohesion: 0.17
@@ -1447,16 +1443,16 @@ Cohesion: 0.17
 Nodes (12): MechCriticalComponentId, Count, Engine, Gyros, HeatSinks, JumpJets, LeftArmActuator, LeftLegActuator (+4 more)
 
 ### Community 257 - "mw_battlemaster_feet_smoke.cpp"
-Cohesion: 0.36
-Nodes (7): checkFoot(), checkSource(), main(), normal(), point(), require(), sameBatch()
+Cohesion: 0.19
+Nodes (11): checkFoot(), checkSource(), main(), normal(), point(), require(), sameBatch(), ascii() (+3 more)
 
 ### Community 258 - "behaviorChecks"
-Cohesion: 0.15
-Nodes (14): behaviorChecks(), distance(), issue(), Key, Kind, order(), Phase, Pointer (+6 more)
+Cohesion: 0.17
+Nodes (27): battleLanceOrderCommandValid(), battleLanceOrderRecipientEligible(), campaignBattleMapWorldUnitsPerPixel(), campaignCockpitCommandMapRect(), campaignCommandOverlayPixels(), campaignCommandScreenKey(), campaignCommandScreenPointer(), companions() (+19 more)
 
 ### Community 259 - "runPhase16ValidationSmoke"
-Cohesion: 0.23
-Nodes (12): campaignBattlePersistenceReportFromSnapshot(), battlePersistentMechStateFingerprint(), persistentMechDamageFingerprint(), damageHash(), check(), exactHash(), importActor(), main() (+4 more)
+Cohesion: 0.36
+Nodes (8): check(), exactHash(), importActor(), main(), name(), perWeaponReplay(), runPhase16ValidationSmoke(), writeBytes()
 
 ### Community 260 - "TerpckRecordInfo"
 Cohesion: 0.17
@@ -1471,12 +1467,8 @@ Cohesion: 0.18
 Nodes (5): DibSurface, bitmap, dc, pixels, previous
 
 ### Community 264 - "pc_speaker.cpp"
-Cohesion: 0.38
-Nodes (6): PcSpeaker::stop(), PcSpeaker::tick(), dword(), opcode(), tag(), word()
-
-### Community 265 - "SpeakerBank"
-Cohesion: 0.18
-Nodes (5): PcSpeaker::PcSpeaker(), SpeakerBank, bytes, offsets, thread
+Cohesion: 0.24
+Nodes (9): PcSpeaker::tick(), dword(), opcode(), PcSpeaker::PcSpeaker(), SpeakerBank, bytes, offsets, tag() (+1 more)
 
 ### Community 266 - "BattleCriticalHitKind"
 Cohesion: 0.18
@@ -1503,8 +1495,8 @@ Cohesion: 0.18
 Nodes (11): BattleTerrainDriveableSurfaceFeature, centerX, centerZ, halfExtentX, halfExtentZ, height, interaction, recordIndex (+3 more)
 
 ### Community 272 - "runCampaignSequenceSmoke"
-Cohesion: 0.16
-Nodes (15): campaignPilotExperienceAfterSurvivedMission(), CampaignPilotExperienceState, missionCounter, promoted, skill, originalBattlePlacementSelectorForMission(), originalBattleSequenceScenario(), originalMissionSequenceContinues() (+7 more)
+Cohesion: 0.33
+Nodes (8): originalMissionSequenceContinues(), originalMissionStageServiceRequired(), bytes(), check(), compareDamage(), main(), rawActor(), runCampaignSequenceSmoke()
 
 ### Community 273 - "os"
 Cohesion: 0.33
@@ -1519,12 +1511,12 @@ Cohesion: 0.20
 Nodes (6): campaignBattleExternalCameraAfterDrag(), campaignBattleExternalCameraAfterWheel(), CampaignBattleExternalCameraOrbit, distance, pitchDegrees, yawOffsetDegrees
 
 ### Community 276 - "runBattleStartPlacementSmoke"
-Cohesion: 0.42
-Nodes (8): check(), distance(), dword(), main(), runBattleStartPlacementSmoke(), samePosition(), sourcePosition(), word()
+Cohesion: 0.39
+Nodes (9): capture(), check(), distance(), dword(), main(), runBattleStartPlacementSmoke(), samePosition(), sourcePosition() (+1 more)
 
-### Community 277 - "mw_btech_armor_smoke.cpp"
-Cohesion: 0.38
-Nodes (7): bytes(), check(), exactAndLegacy(), fromHex(), main(), oracle(), params()
+### Community 277 - "OriginalBattleMissionPlacementModes"
+Cohesion: 0.15
+Nodes (13): opposingModeForPlayerMode(), OriginalBattleMissionPlacementModes, dedicatedObjectiveAllocated, dedicatedObjectiveSourceSide, missionSelector, opposingMode, playerMode, specialObjectDamagePolicyProven (+5 more)
 
 ### Community 278 - "mw_final_battle_validation_smoke.cpp"
 Cohesion: 0.42
@@ -1534,17 +1526,21 @@ Nodes (7): capture(), check(), checkLegProfiles(), equalPixels(), importActor(),
 Cohesion: 0.20
 Nodes (9): contract_version, description, entries, generator, load_options, runtime, runtime_index_mode, scale (+1 more)
 
-### Community 280 - "BtechOppositionSpawnRequest"
+### Community 280 - "TerrainWorldObject"
 Cohesion: 0.15
-Nodes (12): BtechOppositionSpawnRequest, candidateMechPresetIds, candidateTypeMax, candidateTypeMin, countBucketIndex, estimatedClass, opposingPlacementSlot, runtimeObjectSlot (+4 more)
+Nodes (13): TerrainWorldObject, rawXHigh, rawXLow, rawYHigh, rawYLow, rawZHigh, rawZLow, recordIndex (+5 more)
 
-### Community 281 - "BattleLanceOrderPhase"
-Cohesion: 0.20
-Nodes (10): BattleLanceOrderPhase, Arrived, Engaging, Inactive, MissionDefault, Released, Retreating, Returning (+2 more)
+### Community 281 - "BattleSetupObjectiveMetadata"
+Cohesion: 0.17
+Nodes (12): BattleSetupObjectiveMetadata, bankId, coordinateOffset, gridX, gridY, legacyTargetIndex, placementMode, provenance (+4 more)
 
 ### Community 282 - "BattleOriginalAiSimulationVisibilitySample5206Diagnostic"
 Cohesion: 0.20
 Nodes (10): BattleOriginalAiSimulationVisibilitySample5206Diagnostic, gridX, gridZ, rawTerrainSample, rawX, rawY, rawZ, reachesOrPassesEndpoint (+2 more)
+
+### Community 283 - "CampaignBattleRenderCockpitResources"
+Cohesion: 0.18
+Nodes (10): CampaignBattleRenderCockpitResources, backdropPath, family, hudFontPath, hudNumbersPath, palettePath, smallMechsPath, strutsPath (+2 more)
 
 ### Community 284 - "BattleShotRuntimeEffect"
 Cohesion: 0.20
@@ -1555,12 +1551,12 @@ Cohesion: 0.40
 Nodes (5): ContractBoardStatus, HouseRefused, Invalid, NoOffers, Ready
 
 ### Community 286 - "ContractGenerationContext"
-Cohesion: 0.20
-Nodes (10): ContractGenerationContext, crewCount, dayCounter, employerHouse, forceScore, month, negativeStanding, ownedMechCount (+2 more)
+Cohesion: 0.12
+Nodes (17): mwMainContractOpeningPriceK(), mwMainContractPriceCeilingK(), ContractCalendarPolicy, classFourThreshold, guaranteedOffers, ContractGenerationContext, crewCount, dayCounter (+9 more)
 
 ### Community 287 - "RuntimePart"
-Cohesion: 0.14
-Nodes (14): RuntimePart, commands, descriptorOffset, index, sortVertex, startVertex, variantCount, variantTablePtr (+6 more)
+Cohesion: 0.20
+Nodes (10): RuntimePart, commands, descriptorOffset, index, sortVertex, startVertex, variantCount, variantTablePtr (+2 more)
 
 ### Community 288 - "CampaignPersistentStateSnapshot"
 Cohesion: 0.13
@@ -1578,9 +1574,9 @@ Nodes (9): CampaignCockpitBackdropImage, bgraPixels, codec, height, palettePath,
 Cohesion: 0.42
 Nodes (6): capture(), check(), equalPixels(), importActor(), main(), runPhase15ClosureSmoke()
 
-### Community 292 - "AmmoDefinition"
-Cohesion: 0.16
-Nodes (10): AmmoDefinition, compatibleMechCount, compatibleMechs, label, tierOneCost, ContractMissionDefinition, extended, family (+2 more)
+### Community 292 - "pureChecks"
+Cohesion: 0.42
+Nodes (8): mwMainContractMechStrength(), check(), generate(), instructionOracleChecks(), main(), pureChecks(), rejects(), runCampaignContractAvailabilitySmoke()
 
 ### Community 293 - "GridStats"
 Cohesion: 0.20
@@ -1615,7 +1611,7 @@ Cohesion: 0.22
 Nodes (9): CameraSnapshot, attachedEntityId, localForwardOffset, localHeight, mouseLookPitchRadians, posturePitchRadians, ridgePitchRadians, transform (+1 more)
 
 ### Community 301 - "EndingFrame"
-Cohesion: 0.22
+Cohesion: 0.24
 Nodes (8): EndingFrame, count, sprites, EndingSprite, entry, x, y, originalDarkWingEndingFrame()
 
 ### Community 302 - "GpuBatchStats"
@@ -1678,21 +1674,21 @@ Nodes (8): BattleShotDeliveryState, Immediate, None, ProjectileExpired, Projecti
 Cohesion: 0.54
 Nodes (5): decodeOriginalGamOwnedMechAmmunition(), encodeOriginalGamOwnedMechAmmunition(), originalGamOwnedMechAmmunitionOffset(), readU16Le(), writeU16Le()
 
-### Community 318 - "BatchBounds"
-Cohesion: 0.25
-Nodes (8): BatchBounds, maxX, maxY, maxZ, minX, minY, minZ, valid
+### Community 318 - "GpuBatch"
+Cohesion: 0.08
+Nodes (25): appendPlacedTerrainObject(), BatchBounds, batchBounds(), maxX, maxY, maxZ, minX, minY (+17 more)
 
-### Community 319 - "CampaignBattleDamageSmokePuff"
-Cohesion: 0.25
-Nodes (8): CampaignBattleDamageSmokePuff, anchor, entityId, opacity, position, recordIndex, section, stageFraction
+### Community 319 - "BattleSetupSlotMetadata"
+Cohesion: 0.20
+Nodes (10): BattleSetupSlotMetadata, gridX, gridY, originalRawPositionProven, originalRawX, originalRawZ, role, slotIndex (+2 more)
 
 ### Community 320 - "CampaignBattleGlCockpitOptions"
 Cohesion: 0.25
 Nodes (6): CampaignBattleGlCockpitOptions, commandOverlay, hudRgb, knownCommandMapEnemies, retreatPromptVisible, zoomLevel
 
-### Community 321 - "set"
-Cohesion: 0.39
-Nodes (4): ascii(), check(), main(), runCampaignStorySmoke()
+### Community 321 - "Vec3"
+Cohesion: 0.27
+Nodes (9): cross(), normalize(), subtract(), transformTerrainShapeVertex(), translatedBounds(), Vec3, x, y (+1 more)
 
 ### Community 322 - "locpck_record_004_modes/manifest.json"
 Cohesion: 0.29
@@ -1758,9 +1754,9 @@ Nodes (6): BattleOriginalAiActOnOwnRoute, ModeOneTablePoint, Open, SelectedCache
 Cohesion: 0.33
 Nodes (6): BattleShotHitLocation, CenterTorsoProvisionalStationaryLab, OriginalAiAspect2d6Table, TorsoPartitionProvisional, UnresolvedOriginalDistribution, VisibleComponentOriginalIdentity
 
-### Community 338 - "BtechMechTypeDefinition"
-Cohesion: 0.22
-Nodes (6): BtechMechTypeDefinition, displayName, estimatedClass, mechPresetId, typeId, btechMechTypeDefinitionByPreset()
+### Community 338 - "runSpeakerSceneSmoke"
+Cohesion: 0.36
+Nodes (6): check(), fixture(), key(), main(), runSpeakerSceneSmoke(), wav()
 
 ### Community 339 - "BattleWeaponReadiness"
 Cohesion: 0.22
@@ -1771,36 +1767,36 @@ Cohesion: 0.33
 Nodes (6): BattleWeaponTargetPolicy, CrosshairRayVisibleCombatantProvisional, LegacyNearestOpposingDiagnostic, SelectedScannerTargetCrosshairRayProvisional, SelectedScannerTargetProvisional, UnresolvedFailClosed
 
 ### Community 341 - "main.cpp"
-Cohesion: 0.05
+Cohesion: 0.04
 Nodes (54): BarDialogState, CrewFull, NoCandidates, None, RecruitOffer, cheatAddBattlemaster(), cheatAddJenner(), cheatAddLocust() (+46 more)
 
 ### Community 342 - "MechArmorSectionRuntimeState"
 Cohesion: 0.33
 Nodes (6): MechArmorSectionRuntimeState, armorMaximum, armorRemaining, battleDamage, entryDamageLevel, section
 
-### Community 343 - "OriginalSalvageRecords"
-Cohesion: 0.28
-Nodes (7): originalSalvageAward(), OriginalSalvageRecords, originalSimulatorEmptySalvage(), check(), equal(), main(), recordsFromHex()
+### Community 343 - "battle_hit_geometry.cpp"
+Cohesion: 0.46
+Nodes (6): battleCockpitBobOffsetWorldUnits(), battleCockpitBobSpeedRatio(), battleMechHitPointToBind(), battleMechHitPose(), component(), transform()
 
-### Community 344 - "MusicTrack"
+### Community 344 - "ReplacementAiAimSolution"
 Cohesion: 0.25
-Nodes (8): MusicPlayer::requestedTrack(), MusicTrack, Bar, Death, Ending, None, Success, Theme
+Nodes (8): ReplacementAiAimSolution, aimAligned, aimErrorRadians, direction, origin, targetPoint, terrainLineOfSightClear, valid
 
-### Community 345 - "CampaignCockpitFont"
-Cohesion: 0.29
-Nodes (6): CampaignCockpitFont, firstCode, glyphCount, height, rows, width
-
-### Community 346 - "MechRuntimeState"
+### Community 345 - "CurrentMechMarket"
 Cohesion: 0.25
-Nodes (7): clearHiddenMechRuntimeComponents(), MechRuntimeState, currentAnimationId, destroyedComponentIds, detailedDamage, disabledComponentIds, hiddenComponentIds
+Nodes (8): CurrentMechMarket, initialized, mechsForSale, original, MarketMech, askingPrice, mech, originalSlot
+
+### Community 346 - "runCampaignPilotReturnSmoke"
+Cohesion: 0.54
+Nodes (5): capture(), check(), main(), runCampaignPilotReturnSmoke(), unhex()
 
 ### Community 347 - "gpu_viewer_control_mechs/manifest.json"
 Cohesion: 0.40
 Nodes (4): contract_version, description, entries, expected_control_mechs
 
-### Community 348 - "Buffer"
-Cohesion: 0.40
-Nodes (3): Buffer, header, samples
+### Community 348 - "CampaignCockpitViewportHudLayout"
+Cohesion: 0.29
+Nodes (7): CampaignCockpitViewportHudLayout, crosshairCenterX, crosshairCenterY, labelY, leftLabelX, rightLabelX, zoomLabelOnLeft
 
 ### Community 349 - "runCampaignAcceptedGamSmoke"
 Cohesion: 0.39
@@ -1834,21 +1830,17 @@ Nodes (5): BattleOriginalAiSceneProbeCandidateDiagnosticInput, narrowPhaseHit, o
 Cohesion: 0.48
 Nodes (4): check(), main(), ppm(), runStartupDisplaySmoke()
 
-### Community 357 - "TerpckGiContactCorrection"
-Cohesion: 0.40
-Nodes (5): TerpckGiContactCorrection, controlWord30, controlWord32, desiredByte0, desiredByte1
-
-### Community 358 - "BattleOppositionRosterSlot"
+### Community 357 - "BattleCockpitRadarState"
 Cohesion: 0.33
-Nodes (6): BattleOppositionRosterSlot, btechTypeId, mechPresetId, opposingPlacementSlot, runtimeObjectSlot, spawnOrdinal
+Nodes (6): BattleCockpitRadarState, active, commandSequence, lastCommandTickIndex, rangeIndex, rangeMeters
 
-### Community 359 - "CampaignBattleGlVirtualViewportRect"
+### Community 358 - "BattleProjectileTerrainHit"
 Cohesion: 0.33
-Nodes (6): CampaignBattleGlVirtualViewportRect, height, width, x, y, campaignMissionStatusMapRect()
+Nodes (6): BattleProjectileTerrainHit, obstacleId, point, recordIndex, segmentFraction, valid
 
-### Community 360 - "Buffer"
-Cohesion: 0.40
-Nodes (3): Buffer, header, samples
+### Community 359 - "BattleShotTargetKind"
+Cohesion: 0.33
+Nodes (6): BattleShotTargetKind, Combatant, None, Objective, Projectile, Terrain
 
 ### Community 361 - "MechInstalledWeaponDamageState"
 Cohesion: 0.40
@@ -1874,9 +1866,9 @@ Nodes (4): SpeakerOutput, channel, divisor, gate
 Cohesion: 0.50
 Nodes (4): campaignBattleSkyModeFromOriginalRoll(), BattleSkyMode, BiomeBright, Black
 
-### Community 367 - "BattleCockpitBobTuning"
-Cohesion: 0.50
-Nodes (4): battleCockpitBobPrototypeTuning(), BattleCockpitBobTuning, cycleMs, maxWorldUnits
+### Community 367 - "CampaignPilotExperienceState"
+Cohesion: 0.40
+Nodes (5): campaignPilotExperienceAfterSurvivedMission(), CampaignPilotExperienceState, missionCounter, promoted, skill
 
 ### Community 368 - "BattleOriginalAiMovementTargetOwnership"
 Cohesion: 0.50
@@ -1890,25 +1882,25 @@ Nodes (4): BattleReplacementAiTargetKind, Combatant, None, Objective
 Cohesion: 0.50
 Nodes (4): BattleRetrievalPhase, AwaitingContact, ContactedByPlayer, Inactive
 
-### Community 371 - "applyOriginalContractOpposition"
-Cohesion: 0.50
-Nodes (3): originalDarkWingFinalOppositionRoster(), applyOriginalContractOpposition(), applyOriginalDarkWingFinalOpposition()
+### Community 371 - "Sample"
+Cohesion: 0.40
+Nodes (5): Sample, heading, q, x, z
 
 ### Community 372 - "MechCatalogAnimationKind"
 Cohesion: 0.50
 Nodes (4): MechCatalogAnimationKind, AssemblyFrames, BindPose, ComponentFrames
 
-### Community 373 - "TerpckGiHalfPlaneEdge"
+### Community 373 - "LayoutResources"
 Cohesion: 0.40
-Nodes (5): TerpckGiHalfPlaneEdge, anchorX, anchorZ, coefficientA, coefficientB
+Nodes (5): LayoutResources, mesh, objectDither, objects, wldObjects
 
 ### Community 374 - "CampaignCommandPointerEvent"
 Cohesion: 0.50
 Nodes (4): CampaignCommandPointerEvent, Back, Move, Select
 
-### Community 375 - "TerpckGiPlaneTuple"
-Cohesion: 0.40
-Nodes (5): TerpckGiPlaneTuple, word0, word2, word4, word6
+### Community 375 - "OriginalDeploymentReadiness"
+Cohesion: 0.50
+Nodes (4): OriginalDeploymentReadiness, MissingCommander, NonfunctionalMech, Ready
 
 ### Community 376 - "BattleWeaponAmmunitionOwnership"
 Cohesion: 0.67
@@ -1918,49 +1910,29 @@ Nodes (3): BattleWeaponAmmunitionOwnership, EnergyNoAmmunition, SharedAmmunition
 Cohesion: 0.67
 Nodes (3): BattleWeaponDeliveryMode, Immediate, OriginalProjectilePool
 
-### Community 378 - "TerrainPlacementBounds"
-Cohesion: 0.40
-Nodes (5): TerrainPlacementBounds, maxX, maxZ, minX, minZ
-
-### Community 379 - "DisplayResolution"
-Cohesion: 0.67
-Nodes (3): DisplayResolution, height, width
-
-### Community 382 - "BattlePostureCameraFrame"
+### Community 378 - "Vec3i"
 Cohesion: 0.50
-Nodes (4): BattlePostureCameraFrame, forward, height, pitch
-
-### Community 383 - "PointerEntry"
-Cohesion: 0.50
-Nodes (4): PointerEntry, linear, offset, segment
-
-### Community 384 - "MissionSequenceKind"
-Cohesion: 0.50
-Nodes (4): MissionSequenceKind, ExtendedCampaign, FinalBattle, None
-
-### Community 386 - "OriginalCollisionFall"
-Cohesion: 0.67
-Nodes (3): OriginalCollisionFall, moverFalls, otherFalls
+Nodes (4): Vec3i, x, y, z
 
 ## Knowledge Gaps
 - **5053 isolated node(s):** `x`, `y`, `z`, `valid`, `minX` (+5048 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 5922 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **26 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 5923 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `App` connect `App` to `MissionSequenceKind`, `wstring_view`, `widen`, `.changeState`, `mw_battle_viewer.cpp`, `OwnedMech`, `vector`, `BattleStartParams`, `battle_world.cpp`, `MusicPlayer`, `wstring`, `CampaignPersistentStateSnapshot`, `CampaignCockpitBackdropImage`, `AmmoDefinition`, `.handleMessage`, `MechDefinition`, `CampaignBattleGlViewport`, `CampaignBattleRuntimeSession`, `CampaignBattlePersistenceReport`, `OriginalContractTables`, `PlanetRecord`, `MenuAction`, `display_settings.cpp`, `StoryAction`, `ScreenState`, `OriginalRecruitmentState`, `CampaignBattleMapPlayerMarker`, `MissionSequenceState`, `BattleSnapshot`, `OriginalAcceptedContractState`, `OriginalSalvageTables`, `widen`, `.commitAcceptedBattleConsequencePlan`, `CrewAssignmentOption`, `CampaignCockpitDynamicLayers`, `OriginalMechMarket`, `CampaignBattleOutcomePackage`, `ContractOffer`, `main.cpp`, `CampaignEgaPaletteColors`, `runCampaignCrewGamSmoke`, `CampaignCockpitFont`, `OriginalCampaignResultState`, `runCampaignRepairSmoke`, `CampaignBattlePostResultReceipt`, `CrewMember`, `Font`, `CampaignBattleConsequencePlan`, `.handleStarmapClick`, `CampaignMechReturnPlan`, `runMouseLookAppChecks`, `CampaignBattlePresentationMode`, `CampaignBattlePersistentDamageTranslationPlan`, `BattleContractMetadata`, `SpeakerPlayer`, `CampaignCockpitMinimapTerrain`?**
-  _High betweenness centrality (0.259) - this node is a cross-community bridge._
+- **Why does `App` connect `App` to `.drawGpPanel`, `widen`, `.changeState`, `OwnedMech`, `vector`, `BattleStartParams`, `SpeakerPlayer`, `MechInternalSectionId`, `wstring`, `CampaignPersistentStateSnapshot`, `battle_module.cpp`, `CampaignCockpitBackdropImage`, `.handleMessage`, `MechDefinition`, `CampaignBattleRenderScenePackage`, `CampaignBattleGlViewport`, `CampaignBattleRuntimeSession`, `CampaignBattlePersistenceReport`, `OriginalContractTables`, `BattlePersistentMechState`, `MenuAction`, `display_settings.cpp`, `StoryAction`, `ScreenState`, `OriginalRecruitmentState`, `CampaignBattleMapPlayerMarker`, `MissionSequenceState`, `BattleSnapshot`, `OriginalAcceptedContractState`, `widen`, `NewsNetEntry`, `CrewAssignmentOption`, `CampaignCockpitDynamicLayers`, `CampaignBattleOutcomePackage`, `ContractOffer`, `main.cpp`, `CampaignEgaPaletteColors`, `runCampaignCrewGamSmoke`, `CurrentMechMarket`, `runCampaignSalvageSmoke`, `impl_`, `OriginalCampaignResultState`, `runCampaignRepairSmoke`, `CampaignBattlePostResultReceipt`, `wstring_view`, `CampaignBattleConsequencePlan`, `OriginalMarketTables`, `runMouseLookAppChecks`, `CampaignBattlePersistentDamageTranslationPlan`, `BattleContractMetadata`, `RecruitPilot`, `CampaignCockpitMinimapTerrain`?**
+  _High betweenness centrality (0.260) - this node is a cross-community bridge._
 - **Are the 12 inferred relationships involving `BattleWorld` (e.g. with `runStandaloneBattle()` and `runBattleReplay()`) actually correct?**
   _`BattleWorld` has 12 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `x`, `y`, `z` to the rest of the system?**
   _5053 weakly-connected nodes found - possible missing edges._
 - **Should `App` be split into smaller, more focused modules?**
-  _Cohesion score 0.0037306359007691476 - nodes in this community are weakly interconnected._
-- **Why does `BattleStartParams` connect `BattleStartParams` to `App`, `mw_battle_viewer.cpp`, `BattleWorld`, `vector`, `battle_world.cpp`, `Options`, `mission_contract.cpp`, `BattleHitPoint`, `mw_btech_armor_smoke.cpp`, `battle_world.cpp`, `campaignMechStateFromCombatant`, `BattleMechHitProfile`, `BattlefieldBoundaryState`, `Transform`, `runBattleReplay`, `BattleObjectiveState`, `string`, `visualAndInputChecks`, `BattleRidgeState`, `BattleOppositionRosterMetadata`, `vector`, `iostream`, `mw_btech_components_smoke.cpp`, `mw_campaign_battle_adapter_smoke.cpp`, `BattleWeaponTargetPolicy`, `.create`, `BattlePostureRuntime`, `campaign_salvage.cpp`, `mw_battle_damage_visuals_smoke.cpp`, `BattleCombatantLaunchState`, `BattleSetupMetadata`, `BattleCombatAiPolicy`, `BattleSkyMode`, `applyOriginalContractOpposition`, `runMouseLookAppChecks`, `BattleContractMetadata`, `SpeakerPlayer`, `mw_player_laser_geometry_smoke.cpp`?**
-  _High betweenness centrality (0.079) - this node is a cross-community bridge._
-- **Should `wstring_view` be split into smaller, more focused modules?**
-  _Cohesion score 0.04564240790655885 - nodes in this community are weakly interconnected._
-- **Why does `CombatantSnapshot` connect `CombatantSnapshot` to `runPhase16ValidationSmoke`, `BattleViewerApp`, `mw_battle_viewer.cpp`, `BattleWorld`, `battleSnapshotFingerprint`, `runCampaignSequenceSmoke`, `Bounds`, `mw_final_battle_validation_smoke.cpp`, `battle_world.cpp`, `campaignMechStateFromCombatant`, `CampaignBattlePersistentDamageCombatantPlan`, `BattleMechHitProfile`, `battle_module.cpp`, `BattleOriginalAiMotionRuntimeState`, `runPhase15ClosureSmoke`, `BattleOriginalAiDecisionDiagnostic`, `BattleReplacementAiState`, `runBattleReplay`, `battleSpeakerRequests`, `string`, `mw_battle_viewer.cpp`, `runCampaignLiveFailureSmoke`, `runCampaignLiveVictorySmoke`, `BattlePersistentMechState`, `visualAndInputChecks`, `BattleWeaponInstanceState`, `BattleRidgeState`, `BattleMajorSystemRuntimeState`, `BattleEnemyAiState`, `BattleSnapshot`, `BattleHeatState`, `widen`, `BattleOriginalAiSteeringChoiceDiagnostic`, `MechDetailedDamageState`, `BattlePostureRuntime`, `campaign_salvage.cpp`, `BattleEnemyAiTargetKind`, `BattleMouseLookState`, `BattleCombatantLaunchState`, `BattleAiJumpRuntime`, `CampaignCockpitGaugeState`, `CampaignBattlePresentationMode`, `BattleLanceOrderState`, `BattleMajorSystemWarningEvent`, `mw_player_laser_geometry_smoke.cpp`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+  _Cohesion score 0.0037379338673238856 - nodes in this community are weakly interconnected._
+- **Why does `BattleStartParams` connect `BattleStartParams` to `App`, `behaviorChecks`, `mw_battle_viewer.cpp`, `BattleWorld`, `vector`, `battle_world.cpp`, `Options`, `battleSnapshotFingerprint`, `Combatant`, `mission_contract.cpp`, `MechInternalSectionId`, `.create`, `BattleMechHitProfile`, `BattlefieldBoundaryState`, `BattleOppositionSpawnPlan`, `runBattleReplay`, `BattleObjectiveState`, `string`, `iostream`, `BattleRidgeState`, `BattleOppositionRosterMetadata`, `MechArmorSectionId`, `widen`, `mw_btech_components_smoke.cpp`, `runSpeakerSceneSmoke`, `mw_campaign_battle_adapter_smoke.cpp`, `BattleWeaponTargetPolicy`, `.create`, `BattlePostureRuntime`, `runCampaignSalvageSmoke`, `mw_battle_damage_visuals_smoke.cpp`, `BattleCombatantLaunchState`, `BattleSetupMetadata`, `BattleCombatAiPolicy`, `BattleSkyMode`, `runMouseLookAppChecks`, `BattleContractMetadata`, `mw_player_laser_geometry_smoke.cpp`?**
+  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+- **Should `.drawGpPanel` be split into smaller, more focused modules?**
+  _Cohesion score 0.04537037037037037 - nodes in this community are weakly interconnected._
+- **Why does `CombatantSnapshot` connect `CombatantSnapshot` to `behaviorChecks`, `BattleViewerApp`, `runPhase16ValidationSmoke`, `mw_battle_viewer.cpp`, `BattleWorld`, `battleSnapshotFingerprint`, `mw_battle_viewer.cpp`, `runCampaignSequenceSmoke`, `Combatant`, `runSmoke`, `mw_final_battle_validation_smoke.cpp`, `.create`, `CampaignBattlePersistentDamageCombatantPlan`, `BattleMechHitProfile`, `battle_module.cpp`, `BattleOriginalAiMotionRuntimeState`, `runPhase15ClosureSmoke`, `BattleOriginalAiDecisionDiagnostic`, `BattleReplacementAiState`, `runBattleReplay`, `battleSpeakerRequests`, `string`, `runCampaignLiveFailureSmoke`, `runCampaignLiveVictorySmoke`, `BattlePersistentMechState`, `iostream`, `composeCampaignCommandPanels`, `BattleWeaponInstanceState`, `BattleRidgeState`, `BattleMajorSystemRuntimeState`, `BattleEnemyAiState`, `BattleSnapshot`, `BattleHeatState`, `widen`, `BattleOriginalAiSteeringChoiceDiagnostic`, `CampaignCockpitGaugeState`, `MechDetailedDamageState`, `BattlePostureRuntime`, `runCampaignSalvageSmoke`, `BattleEnemyAiTargetKind`, `BattleMouseLookState`, `BattleCombatantLaunchState`, `BattleAiJumpRuntime`, `.handleMessage`, `BattleLanceOrderState`, `BattleMajorSystemWarningEvent`, `mw_player_laser_geometry_smoke.cpp`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
