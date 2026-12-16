@@ -1,0 +1,4648 @@
+{
+  "Mech1989-Recoded-main/research/analysis/btech_combat_tables.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.866751,
+    "ast_hash": "bd4495be06467bbe66115c27a72e8604",
+    "semantic_hash": "bd4495be06467bbe66115c27a72e8604",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/analysis/mw_main_planet_table.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8668022,
+    "ast_hash": "be9d857477f213ee4891f0686a4db2c8",
+    "semantic_hash": "be9d857477f213ee4891f0686a4db2c8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/analysis/mw_main_text_catalog.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8668232,
+    "ast_hash": "01c8b1814603c6c00edda54bb61f8176",
+    "semantic_hash": "01c8b1814603c6c00edda54bb61f8176",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/analysis/phase9_cockpit_scr/cockpit_scr_layout_summary.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8668387,
+    "ast_hash": "481f9e2bf6566ec9d0aae4aa3dfa96f9",
+    "semantic_hash": "481f9e2bf6566ec9d0aae4aa3dfa96f9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/btechexe analysis/index.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8668532,
+    "ast_hash": "f351ac724c3e942dee091931d6da2e1b",
+    "semantic_hash": "f351ac724c3e942dee091931d6da2e1b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/codex_verify_fnt/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8668675,
+    "ast_hash": "047bbb5f4f8114e8b535b2f9961938fd",
+    "semantic_hash": "047bbb5f4f8114e8b535b2f9961938fd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/ARCTIC_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.866884,
+    "ast_hash": "393dbecbb9a8596402e522f484d5070d",
+    "semantic_hash": "393dbecbb9a8596402e522f484d5070d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/ARCTIC_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.866899,
+    "ast_hash": "c706d16d6f7a9dca59ea0c325037abeb",
+    "semantic_hash": "c706d16d6f7a9dca59ea0c325037abeb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/ARCTIC_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8669114,
+    "ast_hash": "e033a0d056bae38a477180249078ea54",
+    "semantic_hash": "e033a0d056bae38a477180249078ea54",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/ARCTIC_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8669236,
+    "ast_hash": "134d9dcf1c19101f77959257689feaa8",
+    "semantic_hash": "134d9dcf1c19101f77959257689feaa8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DESERT_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8669348,
+    "ast_hash": "3a159808950d443ba5dc2aabb438ec88",
+    "semantic_hash": "3a159808950d443ba5dc2aabb438ec88",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DESERT_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8669493,
+    "ast_hash": "e13a88235e77ba4143bf42b44f815d39",
+    "semantic_hash": "e13a88235e77ba4143bf42b44f815d39",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DESERT_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8669634,
+    "ast_hash": "93334295fc0f68993f8868c06c476ef1",
+    "semantic_hash": "93334295fc0f68993f8868c06c476ef1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DESERT_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.866976,
+    "ast_hash": "a39bf9970b2c263e1769770bf8962e47",
+    "semantic_hash": "a39bf9970b2c263e1769770bf8962e47",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DMGPAL_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8669891,
+    "ast_hash": "3693643c00af0108c3891c330a56c39a",
+    "semantic_hash": "3693643c00af0108c3891c330a56c39a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DMGPAL_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867002,
+    "ast_hash": "73d67413a1042829dbd5e85142c307bf",
+    "semantic_hash": "73d67413a1042829dbd5e85142c307bf",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DMGPAL_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8670146,
+    "ast_hash": "619e6c34bbbf990671d0a973dc0e3add",
+    "semantic_hash": "619e6c34bbbf990671d0a973dc0e3add",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/DMGPAL_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8670275,
+    "ast_hash": "38f84fa560e59a1aa5d584b4853bf978",
+    "semantic_hash": "38f84fa560e59a1aa5d584b4853bf978",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/LIGHT_default/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.86704,
+    "ast_hash": "23ca8b5dd109003d02e4f8efb553f7d5",
+    "semantic_hash": "23ca8b5dd109003d02e4f8efb553f7d5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/LIGHT_game_remap/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867052,
+    "ast_hash": "a3f8ed69b1c1b71b1fdb48c845722fca",
+    "semantic_hash": "a3f8ed69b1c1b71b1fdb48c845722fca",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/TROPIC_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867066,
+    "ast_hash": "6c25f172b73baab802cc02a9bf5b1e8c",
+    "semantic_hash": "6c25f172b73baab802cc02a9bf5b1e8c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/TROPIC_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8670795,
+    "ast_hash": "9471c1819f93d373efd700aef581da20",
+    "semantic_hash": "9471c1819f93d373efd700aef581da20",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/TROPIC_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8670921,
+    "ast_hash": "868ec266f2efc94232ee65fd9b2d8194",
+    "semantic_hash": "868ec266f2efc94232ee65fd9b2d8194",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/combat_palette_probe/TROPIC_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8671038,
+    "ast_hash": "7898b189b08f3b6b2d562f96b39c96c3",
+    "semantic_hash": "7898b189b08f3b6b2d562f96b39c96c3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded/POINT.BMP.BIN.codec1.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8671157,
+    "ast_hash": "a57ed461ac49f7498174166401d89edb",
+    "semantic_hash": "a57ed461ac49f7498174166401d89edb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/BMAPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867128,
+    "ast_hash": "1a2c3b265014308ea443d60d7be854fd",
+    "semantic_hash": "1a2c3b265014308ea443d60d7be854fd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/HAMPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.86714,
+    "ast_hash": "f12ef3858933674f876f95af8d927dab",
+    "semantic_hash": "f12ef3858933674f876f95af8d927dab",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/JENPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867152,
+    "ast_hash": "8eb365ae75aec4f467293c9bfdff958b",
+    "semantic_hash": "8eb365ae75aec4f467293c9bfdff958b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/LOCPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8671637,
+    "ast_hash": "d77f401694b03ed8ed0f57062a5eea09",
+    "semantic_hash": "d77f401694b03ed8ed0f57062a5eea09",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/MARPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8671756,
+    "ast_hash": "388dbf257b4b0026a9c3e9b5bc7ae834",
+    "semantic_hash": "388dbf257b4b0026a9c3e9b5bc7ae834",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/OTHPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8671887,
+    "ast_hash": "b5fdb6843c008b06bf49d7bd06b1e0cd",
+    "semantic_hash": "b5fdb6843c008b06bf49d7bd06b1e0cd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/PHAPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8672013,
+    "ast_hash": "f76543731418ae1fb901ecc718713a64",
+    "semantic_hash": "f76543731418ae1fb901ecc718713a64",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/RIFPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8672123,
+    "ast_hash": "824716b9adf9ec911eb64f97f24540d7",
+    "semantic_hash": "824716b9adf9ec911eb64f97f24540d7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/SHAPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8672242,
+    "ast_hash": "ca9b12e1dff97c6523cbc02472d681e5",
+    "semantic_hash": "ca9b12e1dff97c6523cbc02472d681e5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/TERPCK_GI.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8672364,
+    "ast_hash": "87dc4d181323ef5d284b6408f3882e39",
+    "semantic_hash": "87dc4d181323ef5d284b6408f3882e39",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pck/TERPCK_TBL.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867248,
+    "ast_hash": "2fd078e8e04b63870f828cefec4c4fe7",
+    "semantic_hash": "2fd078e8e04b63870f828cefec4c4fe7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_1PICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867262,
+    "ast_hash": "39ae294218c804dbc2f92933f3ce8dc8",
+    "semantic_hash": "39ae294218c804dbc2f92933f3ce8dc8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_1PICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867274,
+    "ast_hash": "cd68b55182836788c35f097c84463d2a",
+    "semantic_hash": "cd68b55182836788c35f097c84463d2a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_2PICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867286,
+    "ast_hash": "b77152ddbd730815a9c3c43b70fe67e0",
+    "semantic_hash": "b77152ddbd730815a9c3c43b70fe67e0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_2PICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8672996,
+    "ast_hash": "d686c1b927a0d2e6e0822f3a648fca9f",
+    "semantic_hash": "d686c1b927a0d2e6e0822f3a648fca9f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_APICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.867311,
+    "ast_hash": "778374888dea2cb0ac03d35f71fa5e32",
+    "semantic_hash": "778374888dea2cb0ac03d35f71fa5e32",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_APICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8673222,
+    "ast_hash": "a57fce214528f96e53c2faa8c3cc1ca6",
+    "semantic_hash": "a57fce214528f96e53c2faa8c3cc1ca6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_CPICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8673344,
+    "ast_hash": "8739c2d9999e9caca8bdeb636105cfa7",
+    "semantic_hash": "8739c2d9999e9caca8bdeb636105cfa7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_CPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8673518,
+    "ast_hash": "d50833f3e75ce0672764d1890ef5df9a",
+    "semantic_hash": "d50833f3e75ce0672764d1890ef5df9a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_FPICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8673654,
+    "ast_hash": "9d4c56c69648bf9ee9b407631074c198",
+    "semantic_hash": "9d4c56c69648bf9ee9b407631074c198",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_FPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8673775,
+    "ast_hash": "8429bdeea8f6c8567082e4e8aa6e8ac3",
+    "semantic_hash": "8429bdeea8f6c8567082e4e8aa6e8ac3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_GPICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8673902,
+    "ast_hash": "87e8158808ee8bb14f99a6c23267ec88",
+    "semantic_hash": "87e8158808ee8bb14f99a6c23267ec88",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_GPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8674018,
+    "ast_hash": "a18163bc1ca2f5a8ab202294c7d99d82",
+    "semantic_hash": "a18163bc1ca2f5a8ab202294c7d99d82",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_PICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8674119,
+    "ast_hash": "7000fc4952ffa37323a6567f7c716eb0",
+    "semantic_hash": "7000fc4952ffa37323a6567f7c716eb0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_PICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8674245,
+    "ast_hash": "ae9f65033adb74e013568b59e77b2118",
+    "semantic_hash": "ae9f65033adb74e013568b59e77b2118",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_TPICS.BIN.decoded.bin.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8674362,
+    "ast_hash": "3fe6a8e0b63b5d0f2d5a508679884935",
+    "semantic_hash": "3fe6a8e0b63b5d0f2d5a508679884935",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/decoded_pics_bin/MW_TPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8674476,
+    "ast_hash": "b62d78f8cf98d07f89e70d840b3ebe6e",
+    "semantic_hash": "b62d78f8cf98d07f89e70d840b3ebe6e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/fnt_export/6X6/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8674588,
+    "ast_hash": "15af6368daf8a6e9c01738a91e84eb70",
+    "semantic_hash": "15af6368daf8a6e9c01738a91e84eb70"
+  },
+  "Mech1989-Recoded-main/research/extract/fnt_export/6X6B/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8680215,
+    "ast_hash": "2bc1d1272693eadadda07fb1821ddb89",
+    "semantic_hash": "2bc1d1272693eadadda07fb1821ddb89"
+  },
+  "Mech1989-Recoded-main/research/extract/fnt_export/8X8B/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8683386,
+    "ast_hash": "bb5a7d48205c5324e397e2ad7cd4c141",
+    "semantic_hash": "bb5a7d48205c5324e397e2ad7cd4c141"
+  },
+  "Mech1989-Recoded-main/research/extract/fnt_export/FOX88/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8686283,
+    "ast_hash": "655222858dca3b4a0fb6fe02f213c9e7",
+    "semantic_hash": "655222858dca3b4a0fb6fe02f213c9e7"
+  },
+  "Mech1989-Recoded-main/research/extract/fnt_export/index.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8690567,
+    "ast_hash": "dca0abe6a7c5e770be2d17952aeb5750",
+    "semantic_hash": "dca0abe6a7c5e770be2d17952aeb5750",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/6X6.FNT.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8690703,
+    "ast_hash": "4ee5ca09dd13e0f18f35bac24192db75",
+    "semantic_hash": "4ee5ca09dd13e0f18f35bac24192db75",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/6X6B.FNT.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8690844,
+    "ast_hash": "e7411c08514061d9c804f27b7920a9a1",
+    "semantic_hash": "e7411c08514061d9c804f27b7920a9a1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/8X8B.FNT.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8690972,
+    "ast_hash": "2fa1a6e950f013fc1d24b7eba526658b",
+    "semantic_hash": "2fa1a6e950f013fc1d24b7eba526658b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/ARCTIC.PAL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8691094,
+    "ast_hash": "2579cf4f9ea7329516abfc8aa9df1fbb",
+    "semantic_hash": "2579cf4f9ea7329516abfc8aa9df1fbb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/BAT.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8691237,
+    "ast_hash": "9ad23afc601b770a1d04fca56f7b8a3e",
+    "semantic_hash": "9ad23afc601b770a1d04fca56f7b8a3e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/BMAPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869136,
+    "ast_hash": "a5820f79e9357be4ac9b14f365e0c54f",
+    "semantic_hash": "a5820f79e9357be4ac9b14f365e0c54f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/BTECH.EXE.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8691497,
+    "ast_hash": "a074d9eae0b4f65e4ab5db4825c0b0e2",
+    "semantic_hash": "a074d9eae0b4f65e4ab5db4825c0b0e2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/BTECHSND.SND.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.86916,
+    "ast_hash": "102974ed6460d7febafea856680861b4",
+    "semantic_hash": "102974ed6460d7febafea856680861b4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/COCKPIT.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8691723,
+    "ast_hash": "8d27d9334b5dc01ecb5e9910087ae2b8",
+    "semantic_hash": "8d27d9334b5dc01ecb5e9910087ae2b8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/DESERT.PAL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8691828,
+    "ast_hash": "39496ff1b3a6f76ef1108865fce8df7e",
+    "semantic_hash": "39496ff1b3a6f76ef1108865fce8df7e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/DIGITS.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869196,
+    "ast_hash": "05aeac22594b8dd39ffabde294e566a4",
+    "semantic_hash": "05aeac22594b8dd39ffabde294e566a4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/DMGPAL.PAL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8692076,
+    "ast_hash": "cad4c96e961a0c50043aa528990305c6",
+    "semantic_hash": "cad4c96e961a0c50043aa528990305c6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/DOTS.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869221,
+    "ast_hash": "098728a84697b51ef19ccb6e1ba537fe",
+    "semantic_hash": "098728a84697b51ef19ccb6e1ba537fe",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/FOX88.FNT.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8692338,
+    "ast_hash": "60cb1327a7af16064d96abed3e5ad666",
+    "semantic_hash": "60cb1327a7af16064d96abed3e5ad666",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/HAMPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8692472,
+    "ast_hash": "4bf76b029bb5b2c5a9c22a656a76651b",
+    "semantic_hash": "4bf76b029bb5b2c5a9c22a656a76651b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/HEAVY.SCR.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869259,
+    "ast_hash": "3ee436ba547eabfb650cfe68c0f8d5ee",
+    "semantic_hash": "3ee436ba547eabfb650cfe68c0f8d5ee",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/HUD_CYAN.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8692722,
+    "ast_hash": "8f2bded9fd049c4301af78c5e538bdd2",
+    "semantic_hash": "8f2bded9fd049c4301af78c5e538bdd2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/HUD_NUMS.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8692844,
+    "ast_hash": "d4101075b0b81cd8ae63fa6e5645fdd9",
+    "semantic_hash": "d4101075b0b81cd8ae63fa6e5645fdd9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/JEN.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8692946,
+    "ast_hash": "fb2fd4e187772fe2df2be7a9ddb58a9b",
+    "semantic_hash": "fb2fd4e187772fe2df2be7a9ddb58a9b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/JENPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8693058,
+    "ast_hash": "6a59d18a6a224b159329d5e6c1456c0f",
+    "semantic_hash": "6a59d18a6a224b159329d5e6c1456c0f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/LIGHT.SCR.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8693175,
+    "ast_hash": "5d72b2c2134cc600ce6c93b3ae7f2997",
+    "semantic_hash": "5d72b2c2134cc600ce6c93b3ae7f2997",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/LOC.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8693278,
+    "ast_hash": "20acf585c38243cda413a801f10a0c4d",
+    "semantic_hash": "20acf585c38243cda413a801f10a0c4d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/LOCPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8693402,
+    "ast_hash": "aa05d65e2175ab7317d3b0956d9d4ea8",
+    "semantic_hash": "aa05d65e2175ab7317d3b0956d9d4ea8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MAP.SCR.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8693502,
+    "ast_hash": "f96be8fac377e39db3a0b707c201b04e",
+    "semantic_hash": "f96be8fac377e39db3a0b707c201b04e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MAR.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869362,
+    "ast_hash": "707cef41668aae7069cbdaf71edea1af",
+    "semantic_hash": "707cef41668aae7069cbdaf71edea1af",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MARPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869376,
+    "ast_hash": "06da83dac299466141116932bc3b87cf",
+    "semantic_hash": "06da83dac299466141116932bc3b87cf",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MEDIUM.SCR.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8693936,
+    "ast_hash": "3aa63047e9f34831ca6538e213e64a0f",
+    "semantic_hash": "3aa63047e9f34831ca6538e213e64a0f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW.EXE.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869411,
+    "ast_hash": "c62a58f289700b434c7f1181e1a10b8c",
+    "semantic_hash": "c62a58f289700b434c7f1181e1a10b8c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_1PICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869428,
+    "ast_hash": "d65904998b21f5e37b1e1422aad62173",
+    "semantic_hash": "d65904998b21f5e37b1e1422aad62173",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_2PICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694422,
+    "ast_hash": "211e7c0f63eca7e5595543a6770abc7d",
+    "semantic_hash": "211e7c0f63eca7e5595543a6770abc7d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_APICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694513,
+    "ast_hash": "8c9ace73696875dbaacadae90ec59d11",
+    "semantic_hash": "8c9ace73696875dbaacadae90ec59d11",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_CPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694599,
+    "ast_hash": "a8bf36326fdf1f9fdee9dc21d4d0f435",
+    "semantic_hash": "a8bf36326fdf1f9fdee9dc21d4d0f435",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_CPICS.EXE.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694692,
+    "ast_hash": "ff8cb635c65d47f5afaa51e9586ad8aa",
+    "semantic_hash": "ff8cb635c65d47f5afaa51e9586ad8aa",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_EGA.EXE.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694785,
+    "ast_hash": "f1c228d6c873e0398bf2a08c92647833",
+    "semantic_hash": "f1c228d6c873e0398bf2a08c92647833",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_FPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694866,
+    "ast_hash": "8171ebe063800b989c7b7bc7b47723f4",
+    "semantic_hash": "8171ebe063800b989c7b7bc7b47723f4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_GPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8694942,
+    "ast_hash": "5b7d064ce1ef830002c78b2abcd03362",
+    "semantic_hash": "5b7d064ce1ef830002c78b2abcd03362",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_MAIN.EXE.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695042,
+    "ast_hash": "97d4c9b074bf98e37d7f8d4ec9be4139",
+    "semantic_hash": "97d4c9b074bf98e37d7f8d4ec9be4139",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_PICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695118,
+    "ast_hash": "c4ec2b78b4b4c02085099159cf7b8eb3",
+    "semantic_hash": "c4ec2b78b4b4c02085099159cf7b8eb3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_TANDY.EXE.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869527,
+    "ast_hash": "2e185a3254047b997ebfbe5320214727",
+    "semantic_hash": "2e185a3254047b997ebfbe5320214727",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/MW_TPICS.BIN.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695374,
+    "ast_hash": "3624b1f3f53f20721b1ce1555f6e5f72",
+    "semantic_hash": "3624b1f3f53f20721b1ce1555f6e5f72",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/OTHPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695464,
+    "ast_hash": "6be0bdc642440529bb04e30157944cd2",
+    "semantic_hash": "6be0bdc642440529bb04e30157944cd2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/PHAPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695555,
+    "ast_hash": "875fe56e69601814369719e362859b5b",
+    "semantic_hash": "875fe56e69601814369719e362859b5b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/PHO.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695648,
+    "ast_hash": "3a79239c03090d8040871c8b2ade563a",
+    "semantic_hash": "3a79239c03090d8040871c8b2ade563a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/POINT.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695726,
+    "ast_hash": "48d617e4bf29b4bab61e9b606eca1459",
+    "semantic_hash": "48d617e4bf29b4bab61e9b606eca1459",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/PROMPT.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695822,
+    "ast_hash": "74e28c54b9e1b62335813abe034506cc",
+    "semantic_hash": "74e28c54b9e1b62335813abe034506cc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/RIF.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8695915,
+    "ast_hash": "110d25bb1f1aa60f51d14454d0f88d61",
+    "semantic_hash": "110d25bb1f1aa60f51d14454d0f88d61",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/RIFPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696005,
+    "ast_hash": "fc25cc890f9a0cb9add73959452a953d",
+    "semantic_hash": "fc25cc890f9a0cb9add73959452a953d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/SHA.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696094,
+    "ast_hash": "adf0737c0c7609ddb7722399173109fc",
+    "semantic_hash": "adf0737c0c7609ddb7722399173109fc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/SHAPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696177,
+    "ast_hash": "03ca46479b12edd0390f84b4101b40b0",
+    "semantic_hash": "03ca46479b12edd0390f84b4101b40b0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/SM_MECHS.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696258,
+    "ast_hash": "cea1937b3604cf5b827524e418b7b81d",
+    "semantic_hash": "cea1937b3604cf5b827524e418b7b81d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/SNARIO.DAT.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696349,
+    "ast_hash": "fd32c8ca949f16ef6f8f0730f140f5fa",
+    "semantic_hash": "fd32c8ca949f16ef6f8f0730f140f5fa",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/STATUS.SCR.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696437,
+    "ast_hash": "a99d918f36c35b5aa3a7f5f6f3252c50",
+    "semantic_hash": "a99d918f36c35b5aa3a7f5f6f3252c50",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/STRUTS.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696513,
+    "ast_hash": "e48c6ecb72d81174d366ccdf2f1708f5",
+    "semantic_hash": "e48c6ecb72d81174d366ccdf2f1708f5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TERPCK.GI.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696597,
+    "ast_hash": "6e3e4b99bc7f2c65e91101aa2ae406cd",
+    "semantic_hash": "6e3e4b99bc7f2c65e91101aa2ae406cd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TERPCK.TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696668,
+    "ast_hash": "6a47341fc3938dd3b1e5ac26c6f01152",
+    "semantic_hash": "6a47341fc3938dd3b1e5ac26c6f01152",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE0.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696759,
+    "ast_hash": "c6562a3183288215698fe27d44d41682",
+    "semantic_hash": "c6562a3183288215698fe27d44d41682",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE0.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696835,
+    "ast_hash": "bcfb91f89c595a32154cf1edcd2fa564",
+    "semantic_hash": "bcfb91f89c595a32154cf1edcd2fa564",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE0B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8696933,
+    "ast_hash": "53f3989b6b96cda98108e0a89a2713a8",
+    "semantic_hash": "53f3989b6b96cda98108e0a89a2713a8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE0B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697019,
+    "ast_hash": "ee96e689da8556275fea4955028f6134",
+    "semantic_hash": "ee96e689da8556275fea4955028f6134",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE1.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.86971,
+    "ast_hash": "c7be54458f9f5e16a3d99649b84ad4fc",
+    "semantic_hash": "c7be54458f9f5e16a3d99649b84ad4fc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE1.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.86972,
+    "ast_hash": "c308c0c4ac49d3d06d73ceef4fadbe2c",
+    "semantic_hash": "c308c0c4ac49d3d06d73ceef4fadbe2c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE10.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869729,
+    "ast_hash": "4bcb56f3800e8e132ccbf892c1cc19a7",
+    "semantic_hash": "4bcb56f3800e8e132ccbf892c1cc19a7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE10.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697383,
+    "ast_hash": "bf0ed66f9ffe35e147452c420b65b4a8",
+    "semantic_hash": "bf0ed66f9ffe35e147452c420b65b4a8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE10B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869746,
+    "ast_hash": "d1751cbc60503d6e1c67642453fe1bdf",
+    "semantic_hash": "d1751cbc60503d6e1c67642453fe1bdf",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE10B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697546,
+    "ast_hash": "47c778ffbf3373727c45890c42a2dad0",
+    "semantic_hash": "47c778ffbf3373727c45890c42a2dad0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE11.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697639,
+    "ast_hash": "df320ee4677d01f4eea693ba5368c033",
+    "semantic_hash": "df320ee4677d01f4eea693ba5368c033",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE11.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697724,
+    "ast_hash": "0a71eb9647de033bfa59dfb0664646fd",
+    "semantic_hash": "0a71eb9647de033bfa59dfb0664646fd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE11B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697817,
+    "ast_hash": "e91100a9e96f87851251754e695c9de0",
+    "semantic_hash": "e91100a9e96f87851251754e695c9de0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE11B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697915,
+    "ast_hash": "34e0ce63f9a81d03d5b90920aa0a8c3d",
+    "semantic_hash": "34e0ce63f9a81d03d5b90920aa0a8c3d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE12.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8697987,
+    "ast_hash": "8317237ea8717ae8d38a5a4d0aaa6493",
+    "semantic_hash": "8317237ea8717ae8d38a5a4d0aaa6493",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE12.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869806,
+    "ast_hash": "aa78763ba2c1dd7af10ebbce4c58bba7",
+    "semantic_hash": "aa78763ba2c1dd7af10ebbce4c58bba7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE12B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869814,
+    "ast_hash": "65448242bab8aa5f7d503ff87b018c72",
+    "semantic_hash": "65448242bab8aa5f7d503ff87b018c72",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE12B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8698235,
+    "ast_hash": "0f4fe8769a212c91c9439fc41687ffdd",
+    "semantic_hash": "0f4fe8769a212c91c9439fc41687ffdd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE13.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8698325,
+    "ast_hash": "d50370317788dfc99eed4597c35e5bcd",
+    "semantic_hash": "d50370317788dfc99eed4597c35e5bcd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE13.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8698401,
+    "ast_hash": "6babba2859eee4fd527591fdb866d10c",
+    "semantic_hash": "6babba2859eee4fd527591fdb866d10c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE13B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869848,
+    "ast_hash": "302ef76b99abde39bb47ef4c44e41bf4",
+    "semantic_hash": "302ef76b99abde39bb47ef4c44e41bf4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE13B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8698578,
+    "ast_hash": "c9a7d0e726c4ecaedd9bb827d569bc2f",
+    "semantic_hash": "c9a7d0e726c4ecaedd9bb827d569bc2f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE14.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869865,
+    "ast_hash": "3f154c1bddc3e4bf51b61cafee8f6bfb",
+    "semantic_hash": "3f154c1bddc3e4bf51b61cafee8f6bfb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE14.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869874,
+    "ast_hash": "730665fa573b1be1dea427847fd5909f",
+    "semantic_hash": "730665fa573b1be1dea427847fd5909f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE14B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8698814,
+    "ast_hash": "3bba1c04ac6285f617893af34e0daa74",
+    "semantic_hash": "3bba1c04ac6285f617893af34e0daa74",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE14B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8698921,
+    "ast_hash": "30f46bbeb4f2ef051504c9026f120d9f",
+    "semantic_hash": "30f46bbeb4f2ef051504c9026f120d9f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE15.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699017,
+    "ast_hash": "b75f9e097ecd19dad93d6e94781492f0",
+    "semantic_hash": "b75f9e097ecd19dad93d6e94781492f0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE15.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.86991,
+    "ast_hash": "d7414f0fcdc968079ac3d7eeea825954",
+    "semantic_hash": "d7414f0fcdc968079ac3d7eeea825954",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE15B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699214,
+    "ast_hash": "f06baedb2b49ba6b67f8ac5163d6fed6",
+    "semantic_hash": "f06baedb2b49ba6b67f8ac5163d6fed6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE15B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699317,
+    "ast_hash": "39443ac1c236fdc22495ee2824888b63",
+    "semantic_hash": "39443ac1c236fdc22495ee2824888b63",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE1B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699415,
+    "ast_hash": "426ff5737ce024452c0c1134f7e8fd95",
+    "semantic_hash": "426ff5737ce024452c0c1134f7e8fd95",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE1B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699503,
+    "ast_hash": "bf27e66d84c35124f79bc0b24dda0c20",
+    "semantic_hash": "bf27e66d84c35124f79bc0b24dda0c20",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE2.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869959,
+    "ast_hash": "2e1227691e1b7df7aa0a5c0a2ea65d37",
+    "semantic_hash": "2e1227691e1b7df7aa0a5c0a2ea65d37",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE2.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699677,
+    "ast_hash": "0d7eb4ce9929f9b784c31c583589c3b4",
+    "semantic_hash": "0d7eb4ce9929f9b784c31c583589c3b4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE2B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.869976,
+    "ast_hash": "fb25bc904a6f246db48042dc98725291",
+    "semantic_hash": "fb25bc904a6f246db48042dc98725291",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE2B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699841,
+    "ast_hash": "781ee8843e748024783f596b998ce314",
+    "semantic_hash": "781ee8843e748024783f596b998ce314",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE3.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8699923,
+    "ast_hash": "a514a0d59a672db6ec128f3da00c9c03",
+    "semantic_hash": "a514a0d59a672db6ec128f3da00c9c03",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE3.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700004,
+    "ast_hash": "3560bd1b1fb6832c08a04f352f8d973a",
+    "semantic_hash": "3560bd1b1fb6832c08a04f352f8d973a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE3B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700101,
+    "ast_hash": "453add5253b4499dc2c494c7dda35206",
+    "semantic_hash": "453add5253b4499dc2c494c7dda35206",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE3B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870018,
+    "ast_hash": "35fc00acb416575a57c4dfcb83197f1f",
+    "semantic_hash": "35fc00acb416575a57c4dfcb83197f1f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE4.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700264,
+    "ast_hash": "e1be4336cbc54e39366bd7c6d0b8e828",
+    "semantic_hash": "e1be4336cbc54e39366bd7c6d0b8e828",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE4.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700352,
+    "ast_hash": "43f74245608c379653219835d5305bf3",
+    "semantic_hash": "43f74245608c379653219835d5305bf3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE4B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700442,
+    "ast_hash": "dee3b687855f1646ad7a275fc61d5e09",
+    "semantic_hash": "dee3b687855f1646ad7a275fc61d5e09",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE4B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700533,
+    "ast_hash": "91bf1ab3277c8a851546a945eeed362a",
+    "semantic_hash": "91bf1ab3277c8a851546a945eeed362a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE5.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700633,
+    "ast_hash": "03ac040b410ef41af2f527c62a17344c",
+    "semantic_hash": "03ac040b410ef41af2f527c62a17344c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE5.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870071,
+    "ast_hash": "19cdb9df7b3c7b766b8e1b229184971d",
+    "semantic_hash": "19cdb9df7b3c7b766b8e1b229184971d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE5B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700788,
+    "ast_hash": "86fd7626e97d1e79d2f6c318d78b7b26",
+    "semantic_hash": "86fd7626e97d1e79d2f6c318d78b7b26",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE5B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870087,
+    "ast_hash": "78bf88a07d92f48e9f52b98136f8aa9b",
+    "semantic_hash": "78bf88a07d92f48e9f52b98136f8aa9b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE6.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8700948,
+    "ast_hash": "d74f3e77480923c88632a40b779f13d7",
+    "semantic_hash": "d74f3e77480923c88632a40b779f13d7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE6.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701026,
+    "ast_hash": "347de4bcd25e5062d8498021583fb4c9",
+    "semantic_hash": "347de4bcd25e5062d8498021583fb4c9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE6B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701105,
+    "ast_hash": "c5ea1baf43de83f143513763b4836074",
+    "semantic_hash": "c5ea1baf43de83f143513763b4836074",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE6B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701181,
+    "ast_hash": "0f0e9d05235638d6d39b51010400c68f",
+    "semantic_hash": "0f0e9d05235638d6d39b51010400c68f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE7.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701272,
+    "ast_hash": "b0638af901919c18b91a006f86e4a0a9",
+    "semantic_hash": "b0638af901919c18b91a006f86e4a0a9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE7.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870136,
+    "ast_hash": "30fed21b56f0d93604a114541b1dde89",
+    "semantic_hash": "30fed21b56f0d93604a114541b1dde89",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE7B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701448,
+    "ast_hash": "91ec03f9aa11d02217acbfdeb52b48ea",
+    "semantic_hash": "91ec03f9aa11d02217acbfdeb52b48ea",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE7B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701541,
+    "ast_hash": "f87dfeae51195acb144f3444016ae45b",
+    "semantic_hash": "f87dfeae51195acb144f3444016ae45b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE8.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701622,
+    "ast_hash": "7781cd84500dc9412616ece940ee37d7",
+    "semantic_hash": "7781cd84500dc9412616ece940ee37d7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE8.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87017,
+    "ast_hash": "1725c74ac91eecf7e724a86e8f17801e",
+    "semantic_hash": "1725c74ac91eecf7e724a86e8f17801e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE8B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701792,
+    "ast_hash": "fbf7b127811e0bfad9b6c2232b1745b6",
+    "semantic_hash": "fbf7b127811e0bfad9b6c2232b1745b6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE8B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8701923,
+    "ast_hash": "12c4d0a860802362f5c6e7a7aef4ee25",
+    "semantic_hash": "12c4d0a860802362f5c6e7a7aef4ee25",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE9.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702002,
+    "ast_hash": "afb82be395c5b1de0150143349a9c045",
+    "semantic_hash": "afb82be395c5b1de0150143349a9c045",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE9.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702078,
+    "ast_hash": "8fecb445fbd97e96da0eecd22ca3a9bf",
+    "semantic_hash": "8fecb445fbd97e96da0eecd22ca3a9bf",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE9B.GRD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702157,
+    "ast_hash": "3d1706924835ec800a69e6a87d26dcfb",
+    "semantic_hash": "3d1706924835ec800a69e6a87d26dcfb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TILE9B.WLD.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702238,
+    "ast_hash": "dec2f12ab4d81a24d8f0f640e38df3ca",
+    "semantic_hash": "dec2f12ab4d81a24d8f0f640e38df3ca",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/TROPIC.PAL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702328,
+    "ast_hash": "6db9b6d5895aa926610d89af7415c46e",
+    "semantic_hash": "6db9b6d5895aa926610d89af7415c46e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/maps/WAR.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702407,
+    "ast_hash": "c11ce2ee44bd018f6d1f68437648a3e4",
+    "semantic_hash": "c11ce2ee44bd018f6d1f68437648a3e4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/ARCTIC_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702486,
+    "ast_hash": "2f65f2a228ceb17d4bf741f9f9e075cd",
+    "semantic_hash": "2f65f2a228ceb17d4bf741f9f9e075cd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/ARCTIC_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870257,
+    "ast_hash": "41b431e0bcdad85fdda1bee538fa5fa5",
+    "semantic_hash": "41b431e0bcdad85fdda1bee538fa5fa5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/ARCTIC_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702652,
+    "ast_hash": "25bca1c1d3acd9d84c1844f759e529d0",
+    "semantic_hash": "25bca1c1d3acd9d84c1844f759e529d0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/ARCTIC_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702736,
+    "ast_hash": "ef3aa048ad3ae8a8161a3cc57d3497bd",
+    "semantic_hash": "ef3aa048ad3ae8a8161a3cc57d3497bd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DESERT_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702817,
+    "ast_hash": "cd0209ecffa7d0a91b6714c456253648",
+    "semantic_hash": "cd0209ecffa7d0a91b6714c456253648",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DESERT_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8702912,
+    "ast_hash": "ada95231e5c4d5e67c14cc66c10ce849",
+    "semantic_hash": "ada95231e5c4d5e67c14cc66c10ce849",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DESERT_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703005,
+    "ast_hash": "19eb91210b8637f4b31d7da08dc22d87",
+    "semantic_hash": "19eb91210b8637f4b31d7da08dc22d87",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DESERT_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870309,
+    "ast_hash": "ae9938d2a262b0e609b3259c29af479f",
+    "semantic_hash": "ae9938d2a262b0e609b3259c29af479f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DMGPAL_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703194,
+    "ast_hash": "e95c174ae41de49dca0b4cb14a64fae1",
+    "semantic_hash": "e95c174ae41de49dca0b4cb14a64fae1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DMGPAL_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703272,
+    "ast_hash": "5dfa1cdfa86f2532d0ca55ed2bcf75be",
+    "semantic_hash": "5dfa1cdfa86f2532d0ca55ed2bcf75be",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DMGPAL_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703365,
+    "ast_hash": "db8158356005611b41d14e03937e3020",
+    "semantic_hash": "db8158356005611b41d14e03937e3020",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/DMGPAL_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703463,
+    "ast_hash": "30fdbdbb6676dd97eed5e7de27db4af8",
+    "semantic_hash": "30fdbdbb6676dd97eed5e7de27db4af8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/TROPIC_bank0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703544,
+    "ast_hash": "df3ddbd659ba1f4748659658b8f33258",
+    "semantic_hash": "df3ddbd659ba1f4748659658b8f33258",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/TROPIC_bank1/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703632,
+    "ast_hash": "bb2a9ed7ec3d844533a3cc3093c24063",
+    "semantic_hash": "bb2a9ed7ec3d844533a3cc3093c24063",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/TROPIC_bank2/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.870372,
+    "ast_hash": "c8f0105a2e0c1c4d4277fb3872106011",
+    "semantic_hash": "c8f0105a2e0c1c4d4277fb3872106011",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palette_render_probe/TROPIC_bank3/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703809,
+    "ast_hash": "c8bb514061dcfc7d01165a4999a84e2b",
+    "semantic_hash": "c8bb514061dcfc7d01165a4999a84e2b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palettes/ARCTIC.palette.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703892,
+    "ast_hash": "faf863b5b5c7fd00298c07de0a7769f8",
+    "semantic_hash": "faf863b5b5c7fd00298c07de0a7769f8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palettes/DESERT.palette.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8703973,
+    "ast_hash": "79e5410288f2787e389899115ecc66d6",
+    "semantic_hash": "79e5410288f2787e389899115ecc66d6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palettes/DMGPAL.palette.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8704069,
+    "ast_hash": "8932777035146629f0c419255b97f2e4",
+    "semantic_hash": "8932777035146629f0c419255b97f2e4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/palettes/TROPIC.palette.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8704166,
+    "ast_hash": "3229517b2ea611120fce1442cdc1bb7c",
+    "semantic_hash": "3229517b2ea611120fce1442cdc1bb7c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/BMAPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8704243,
+    "ast_hash": "f620ebeca0e32bcbd5b0339b1480c307",
+    "semantic_hash": "f620ebeca0e32bcbd5b0339b1480c307"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/HAMPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8706784,
+    "ast_hash": "b6c1220b1a22f4b71b64d733e65da961",
+    "semantic_hash": "b6c1220b1a22f4b71b64d733e65da961"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/JENPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8708868,
+    "ast_hash": "2b9fc205a7c5f5301a22ece6d1c12bf3",
+    "semantic_hash": "2b9fc205a7c5f5301a22ece6d1c12bf3"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/LOCPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8710887,
+    "ast_hash": "c9d93ff4ac3d70f76c298ed76090a719",
+    "semantic_hash": "c9d93ff4ac3d70f76c298ed76090a719"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/MARPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8712893,
+    "ast_hash": "7bd5bc4d9eb5b3ebba2accd2f8be14ca",
+    "semantic_hash": "7bd5bc4d9eb5b3ebba2accd2f8be14ca"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/OTHPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8714895,
+    "ast_hash": "bf28b3fecef2855b688f8a0fda40dfbf",
+    "semantic_hash": "bf28b3fecef2855b688f8a0fda40dfbf"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/PHAPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8716886,
+    "ast_hash": "bc27fcfccfc711a5c5dc8622d439d997",
+    "semantic_hash": "bc27fcfccfc711a5c5dc8622d439d997"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/RIFPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8718858,
+    "ast_hash": "3359c37c82714572a06e393c9a9002fc",
+    "semantic_hash": "3359c37c82714572a06e393c9a9002fc"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/SHAPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8720844,
+    "ast_hash": "317b18cd2ee5b861921440b30bd19e8f",
+    "semantic_hash": "317b18cd2ee5b861921440b30bd19e8f"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/TERPCK_GI/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8722913,
+    "ast_hash": "6d8b97aafbb03e710779752b7f2c4ee2",
+    "semantic_hash": "6d8b97aafbb03e710779752b7f2c4ee2"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_blocks/TERPCK_TBL/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8724916,
+    "ast_hash": "a47c23850ca9bc8b378835ccc6ebbbef",
+    "semantic_hash": "a47c23850ca9bc8b378835ccc6ebbbef"
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/BMAPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8726945,
+    "ast_hash": "32c927cbfaad79a8342589cccce6b38a",
+    "semantic_hash": "32c927cbfaad79a8342589cccce6b38a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/HAMPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8727052,
+    "ast_hash": "90ada21bde9f10541ad180595d423309",
+    "semantic_hash": "90ada21bde9f10541ad180595d423309",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/JENPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8727155,
+    "ast_hash": "783094e62c25b053ebf1dec520fe2c95",
+    "semantic_hash": "783094e62c25b053ebf1dec520fe2c95",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/LOCPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8727257,
+    "ast_hash": "7240a0a4ea751593059f5a3ef6b55e5d",
+    "semantic_hash": "7240a0a4ea751593059f5a3ef6b55e5d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/MARPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.872816,
+    "ast_hash": "e949c17e362101cb82f50a9cd3913154",
+    "semantic_hash": "e949c17e362101cb82f50a9cd3913154",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/OTHPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728263,
+    "ast_hash": "8b9db317e5bdc94d541c5366a1cfe184",
+    "semantic_hash": "8b9db317e5bdc94d541c5366a1cfe184",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/PHAPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728359,
+    "ast_hash": "c6bdfd98e3ab7c490fde84df6dd57b93",
+    "semantic_hash": "c6bdfd98e3ab7c490fde84df6dd57b93",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/RIFPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728454,
+    "ast_hash": "66d394d652eb0f62f7413cb153b4dab8",
+    "semantic_hash": "66d394d652eb0f62f7413cb153b4dab8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/SHAPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728557,
+    "ast_hash": "bfa37619bb6dc78d65c1387bad928092",
+    "semantic_hash": "bfa37619bb6dc78d65c1387bad928092",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/TERPCK_GI.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728652,
+    "ast_hash": "2155b9d0515192fb6f3498c42f5c44b0",
+    "semantic_hash": "2155b9d0515192fb6f3498c42f5c44b0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_decoded_maps/TERPCK_TBL.decoded.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728766,
+    "ast_hash": "d3c3c982d0a0ce2dcbfd7e41dbdf950a",
+    "semantic_hash": "d3c3c982d0a0ce2dcbfd7e41dbdf950a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/BMAPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728855,
+    "ast_hash": "fa5a725fe40a148b55f3f7335b7a87b2",
+    "semantic_hash": "fa5a725fe40a148b55f3f7335b7a87b2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/HAMPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8728957,
+    "ast_hash": "786750d88b6f4d44c94379376b7751ae",
+    "semantic_hash": "786750d88b6f4d44c94379376b7751ae",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/JENPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729055,
+    "ast_hash": "c632f813ab6c80746d55c5359e276f9c",
+    "semantic_hash": "c632f813ab6c80746d55c5359e276f9c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/LOCPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729148,
+    "ast_hash": "dca6a71c122c8ef7d54a22baa22072ba",
+    "semantic_hash": "dca6a71c122c8ef7d54a22baa22072ba",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/MARPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.872925,
+    "ast_hash": "aca4d389c7184e82b3c34b13893ae74e",
+    "semantic_hash": "aca4d389c7184e82b3c34b13893ae74e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/OTHPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729336,
+    "ast_hash": "b84875b0eb6de29210011ad06d7afbf7",
+    "semantic_hash": "b84875b0eb6de29210011ad06d7afbf7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/PHAPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729444,
+    "ast_hash": "2fb28e8107a27309ae52490f84730915",
+    "semantic_hash": "2fb28e8107a27309ae52490f84730915",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/RIFPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729517,
+    "ast_hash": "f3f272a2aee1bb26f8de42ffd61855b4",
+    "semantic_hash": "f3f272a2aee1bb26f8de42ffd61855b4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/SHAPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729594,
+    "ast_hash": "5c1a24bcb46a16c57acbb99bda56d855",
+    "semantic_hash": "5c1a24bcb46a16c57acbb99bda56d855",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/TERPCK_GI.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.872969,
+    "ast_hash": "2453c53c5d0482a347ddfaee9caa1ff1",
+    "semantic_hash": "2453c53c5d0482a347ddfaee9caa1ff1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_maps/TERPCK_TBL.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729792,
+    "ast_hash": "e4760a5c2d67c1000223edd53bc9cb3d",
+    "semantic_hash": "e4760a5c2d67c1000223edd53bc9cb3d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8729868,
+    "ast_hash": "5edd00340650d3c788594fbc5336866e",
+    "semantic_hash": "5edd00340650d3c788594fbc5336866e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.872996,
+    "ast_hash": "554a7f5fdef19c963c01ad44c2bdd64d",
+    "semantic_hash": "554a7f5fdef19c963c01ad44c2bdd64d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr160.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730059,
+    "ast_hash": "2c78b62626e89225e5f60949f2b21075",
+    "semantic_hash": "2c78b62626e89225e5f60949f2b21075",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873015,
+    "ast_hash": "718061966b0be95145407337e6db8204",
+    "semantic_hash": "718061966b0be95145407337e6db8204",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr224.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730261,
+    "ast_hash": "77de793abbe0d6a20213932f548d0c24",
+    "semantic_hash": "77de793abbe0d6a20213932f548d0c24",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr32.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730369,
+    "ast_hash": "6271534b8e5c517cb7d279fd111a9836",
+    "semantic_hash": "6271534b8e5c517cb7d279fd111a9836",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873045,
+    "ast_hash": "bec09954b8f7401e2d262b2d6f0744a9",
+    "semantic_hash": "bec09954b8f7401e2d262b2d6f0744a9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/LOCPCK_TBL.choice000.thr96.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873056,
+    "ast_hash": "09d39f8da98917df0350b67e28aa1702",
+    "semantic_hash": "09d39f8da98917df0350b67e28aa1702",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730633,
+    "ast_hash": "469ab7529e3ea3332ee274ba45406a7e",
+    "semantic_hash": "469ab7529e3ea3332ee274ba45406a7e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730767,
+    "ast_hash": "4a4eebe8a8c8ec133da4a6eff2d5a1e5",
+    "semantic_hash": "4a4eebe8a8c8ec133da4a6eff2d5a1e5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr160.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730865,
+    "ast_hash": "56d8477a41d48ab84c86db99f344c2e4",
+    "semantic_hash": "56d8477a41d48ab84c86db99f344c2e4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8730962,
+    "ast_hash": "f6c8206a8d2a6b0068ac1de7baa40969",
+    "semantic_hash": "f6c8206a8d2a6b0068ac1de7baa40969",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr224.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731058,
+    "ast_hash": "e5b49479972a74cf8e9f803f07e65eab",
+    "semantic_hash": "e5b49479972a74cf8e9f803f07e65eab",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr32.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731146,
+    "ast_hash": "9fd1d2a3c5da78ed2588a05759fb1fee",
+    "semantic_hash": "9fd1d2a3c5da78ed2588a05759fb1fee",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731234,
+    "ast_hash": "8f65fdd360bec1fd2f00b0040d969351",
+    "semantic_hash": "8f65fdd360bec1fd2f00b0040d969351",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps/MARPCK_TBL.choice000.thr96.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731327,
+    "ast_hash": "3c8a73a76cdf4743f1714706869b778c",
+    "semantic_hash": "3c8a73a76cdf4743f1714706869b778c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/BMAPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731408,
+    "ast_hash": "5747e0573abf3de1f48c7fea8aa21404",
+    "semantic_hash": "5747e0573abf3de1f48c7fea8aa21404",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/BMAPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731503,
+    "ast_hash": "4503e9ebf3a02fede861c806f163f02f",
+    "semantic_hash": "4503e9ebf3a02fede861c806f163f02f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/BMAPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731604,
+    "ast_hash": "807d3c1b5c69a2a0af1bc815f13ed445",
+    "semantic_hash": "807d3c1b5c69a2a0af1bc815f13ed445",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/BMAPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731678,
+    "ast_hash": "ea83852968b7bca98a77926796d9d39f",
+    "semantic_hash": "ea83852968b7bca98a77926796d9d39f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/HAMPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731768,
+    "ast_hash": "8446f743a384884d24a58bf6564b6583",
+    "semantic_hash": "8446f743a384884d24a58bf6564b6583",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/HAMPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731859,
+    "ast_hash": "c879dd4360536c3fad54058912f57e28",
+    "semantic_hash": "c879dd4360536c3fad54058912f57e28",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/HAMPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8731945,
+    "ast_hash": "ab6bef60a115d6b29d1d9b73a2feeb6e",
+    "semantic_hash": "ab6bef60a115d6b29d1d9b73a2feeb6e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/HAMPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732045,
+    "ast_hash": "e9771ea61d8160667dcdacaedcc08ad4",
+    "semantic_hash": "e9771ea61d8160667dcdacaedcc08ad4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/JENPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732147,
+    "ast_hash": "f54db77d22a976cc7cd4e764aeb45a59",
+    "semantic_hash": "f54db77d22a976cc7cd4e764aeb45a59",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/JENPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732226,
+    "ast_hash": "2050aa32dadfea1bf94bbbc392de2f37",
+    "semantic_hash": "2050aa32dadfea1bf94bbbc392de2f37",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/JENPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732307,
+    "ast_hash": "4444bbd782e13accd263350de179c5c8",
+    "semantic_hash": "4444bbd782e13accd263350de179c5c8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/JENPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87324,
+    "ast_hash": "ca512db13c28fa4962ad466d95709f7a",
+    "semantic_hash": "ca512db13c28fa4962ad466d95709f7a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/LOCPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732483,
+    "ast_hash": "c892748b9d2a85d5df623ef4b9c77ed1",
+    "semantic_hash": "c892748b9d2a85d5df623ef4b9c77ed1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/LOCPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873257,
+    "ast_hash": "15451100281b51b8b44e9f6ac9aaeba3",
+    "semantic_hash": "15451100281b51b8b44e9f6ac9aaeba3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/LOCPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732653,
+    "ast_hash": "20691abfbc250255b3924a3ee85fd4d3",
+    "semantic_hash": "20691abfbc250255b3924a3ee85fd4d3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/LOCPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732736,
+    "ast_hash": "919b0ce5d9733217162949271c30856d",
+    "semantic_hash": "919b0ce5d9733217162949271c30856d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/MARPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873284,
+    "ast_hash": "30e3c8789802996f6c44b4fa5adeb0ba",
+    "semantic_hash": "30e3c8789802996f6c44b4fa5adeb0ba",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/MARPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8732934,
+    "ast_hash": "d68933e606307f696647fd4f503fac1d",
+    "semantic_hash": "d68933e606307f696647fd4f503fac1d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/MARPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873301,
+    "ast_hash": "ff51d4fa5e69be800b3c11449cf5356d",
+    "semantic_hash": "ff51d4fa5e69be800b3c11449cf5356d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/MARPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87331,
+    "ast_hash": "ca5b5922e537f1a85cedd4f1acbcb3c2",
+    "semantic_hash": "ca5b5922e537f1a85cedd4f1acbcb3c2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/OTHPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733194,
+    "ast_hash": "7c6991da2ed28f514f87eae82974f339",
+    "semantic_hash": "7c6991da2ed28f514f87eae82974f339",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/OTHPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733284,
+    "ast_hash": "b28556498f1902d2cd0d39df5c6687bb",
+    "semantic_hash": "b28556498f1902d2cd0d39df5c6687bb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/OTHPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733363,
+    "ast_hash": "85a1c894510d511f8b71af056881fc56",
+    "semantic_hash": "85a1c894510d511f8b71af056881fc56",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/OTHPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733451,
+    "ast_hash": "513e667c09bc41180a1ec374de0c459c",
+    "semantic_hash": "513e667c09bc41180a1ec374de0c459c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/PHAPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733535,
+    "ast_hash": "012d0a26a589edd489c8f3a9fb3326ca",
+    "semantic_hash": "012d0a26a589edd489c8f3a9fb3326ca",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/PHAPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733637,
+    "ast_hash": "29a19fb4dbd7e8d6b59dfdf4bfd2e94a",
+    "semantic_hash": "29a19fb4dbd7e8d6b59dfdf4bfd2e94a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/PHAPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733723,
+    "ast_hash": "d2ab1d175f45d1f71b7915c2af7c9553",
+    "semantic_hash": "d2ab1d175f45d1f71b7915c2af7c9553",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/PHAPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873382,
+    "ast_hash": "f9ec3508f2d743bb05b2b9539bcf8931",
+    "semantic_hash": "f9ec3508f2d743bb05b2b9539bcf8931",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/RIFPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733897,
+    "ast_hash": "6783405dbcc0d056d16aa79a8c86fc32",
+    "semantic_hash": "6783405dbcc0d056d16aa79a8c86fc32",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/RIFPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8733988,
+    "ast_hash": "e364614d53a1b3fddc6f5c773d18aa26",
+    "semantic_hash": "e364614d53a1b3fddc6f5c773d18aa26",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/RIFPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734076,
+    "ast_hash": "107d25e8fdf7a44feef845f854927a43",
+    "semantic_hash": "107d25e8fdf7a44feef845f854927a43",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/RIFPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873417,
+    "ast_hash": "879cb678d98a27290be3bd10df6c9b9a",
+    "semantic_hash": "879cb678d98a27290be3bd10df6c9b9a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/SHAPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734264,
+    "ast_hash": "eed05730a0b6395f3c160f37b0ef0e61",
+    "semantic_hash": "eed05730a0b6395f3c160f37b0ef0e61",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/SHAPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734355,
+    "ast_hash": "5fada77b7fa85e082325523123889eb2",
+    "semantic_hash": "5fada77b7fa85e082325523123889eb2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/SHAPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734436,
+    "ast_hash": "345e5fcdb1a3998d52abfb29fde43460",
+    "semantic_hash": "345e5fcdb1a3998d52abfb29fde43460",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/SHAPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734534,
+    "ast_hash": "62b917c26ab6f735ff5e96cc93cf1cd1",
+    "semantic_hash": "62b917c26ab6f735ff5e96cc93cf1cd1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_GI.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734667,
+    "ast_hash": "c284f41e0ed5cb5f0ff92ae6935fcde1",
+    "semantic_hash": "c284f41e0ed5cb5f0ff92ae6935fcde1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_GI.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734744,
+    "ast_hash": "88ccb270b1088f40dcbbd9365288b765",
+    "semantic_hash": "88ccb270b1088f40dcbbd9365288b765",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_GI.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734841,
+    "ast_hash": "92884e7ab336596305c952611986ff0d",
+    "semantic_hash": "92884e7ab336596305c952611986ff0d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_GI.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8734925,
+    "ast_hash": "19b2368f97ea3fb3b31a21976d1e65a7",
+    "semantic_hash": "19b2368f97ea3fb3b31a21976d1e65a7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873499,
+    "ast_hash": "94fffc5ed812e9c0015e6045bfc6c4cc",
+    "semantic_hash": "94fffc5ed812e9c0015e6045bfc6c4cc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8735073,
+    "ast_hash": "1ceb4b99fec1d439735cf794eedf5351",
+    "semantic_hash": "1ceb4b99fec1d439735cf794eedf5351",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8735194,
+    "ast_hash": "a65e846b330d598af6e6f104612a077a",
+    "semantic_hash": "a65e846b330d598af6e6f104612a077a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_all/TERPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8735278,
+    "ast_hash": "6dd5d150d21db345a5a6685af71cb267",
+    "semantic_hash": "6dd5d150d21db345a5a6685af71cb267",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873537,
+    "ast_hash": "efc73aa2d031e17032cf62f9e3c4035c",
+    "semantic_hash": "efc73aa2d031e17032cf62f9e3c4035c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873545,
+    "ast_hash": "f3aada781946aebb943e716815a9b6cc",
+    "semantic_hash": "f3aada781946aebb943e716815a9b6cc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr160.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873552,
+    "ast_hash": "0eee6ce905574a8744b5ffe42ce69254",
+    "semantic_hash": "0eee6ce905574a8744b5ffe42ce69254",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8735607,
+    "ast_hash": "2d5641659aa8da28fa7e3a021fe3ca7d",
+    "semantic_hash": "2d5641659aa8da28fa7e3a021fe3ca7d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr224.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8735712,
+    "ast_hash": "67fbc30a76ff299dd506e9325620c09a",
+    "semantic_hash": "67fbc30a76ff299dd506e9325620c09a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr32.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873579,
+    "ast_hash": "6b9081b3c18bfc6373b2b845764b130f",
+    "semantic_hash": "6b9081b3c18bfc6373b2b845764b130f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8735862,
+    "ast_hash": "7244bc5311f859492936e6ccf240ca75",
+    "semantic_hash": "7244bc5311f859492936e6ccf240ca75",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_ref_byte_pair_maps_jenpck/JENPCK_TBL.choice000.thr96.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873593,
+    "ast_hash": "d7baaf4a2693d5ac03ee11d22f5487f3",
+    "semantic_hash": "d7baaf4a2693d5ac03ee11d22f5487f3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr000_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736005,
+    "ast_hash": "3e447cb17857e157f6dfaf19464ac32c",
+    "semantic_hash": "3e447cb17857e157f6dfaf19464ac32c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr032_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736086,
+    "ast_hash": "d60df2f19a14e45c85f5efe853c507db",
+    "semantic_hash": "d60df2f19a14e45c85f5efe853c507db",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr064_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736162,
+    "ast_hash": "61496f60dfd7469cd2063b640ba0f803",
+    "semantic_hash": "61496f60dfd7469cd2063b640ba0f803",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr096_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736246,
+    "ast_hash": "651b0b852d3a96ebe32d738f45ccfe8a",
+    "semantic_hash": "651b0b852d3a96ebe32d738f45ccfe8a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr128_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736339,
+    "ast_hash": "97f291103df677a43465fc20ce577b51",
+    "semantic_hash": "97f291103df677a43465fc20ce577b51",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr160_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736417,
+    "ast_hash": "e8eaab65e92b7e80010b163652dbbd0e",
+    "semantic_hash": "e8eaab65e92b7e80010b163652dbbd0e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr192_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736496,
+    "ast_hash": "08dccc143ca7182fa0f73e094e9ca65f",
+    "semantic_hash": "08dccc143ca7182fa0f73e094e9ca65f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_resolver_targets/JENPCK_TBL/choice0_thr224_resolver_targets.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736584,
+    "ast_hash": "d8521abd23b16c647f95c29a3f231ee0",
+    "semantic_hash": "d8521abd23b16c647f95c29a3f231ee0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/BMAPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736672,
+    "ast_hash": "ba558c56c0334eb9358c085e5791e1e8",
+    "semantic_hash": "ba558c56c0334eb9358c085e5791e1e8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/BMAPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736758,
+    "ast_hash": "64dc9259413b8c516d09d178c5cc08a2",
+    "semantic_hash": "64dc9259413b8c516d09d178c5cc08a2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/BMAPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736844,
+    "ast_hash": "7a82951d9801241bd29e405f0240ff89",
+    "semantic_hash": "7a82951d9801241bd29e405f0240ff89",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/BMAPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736906,
+    "ast_hash": "197313205047f25b3e203443f19279ea",
+    "semantic_hash": "197313205047f25b3e203443f19279ea",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/HAMPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8736985,
+    "ast_hash": "9264d3acfe08d52621d655456a456a11",
+    "semantic_hash": "9264d3acfe08d52621d655456a456a11",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/HAMPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737063,
+    "ast_hash": "e54f8b2487d7dfe6d076c74e80b64c91",
+    "semantic_hash": "e54f8b2487d7dfe6d076c74e80b64c91",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/HAMPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737142,
+    "ast_hash": "ceed592c036f9ef6cbe132a97f7c53a3",
+    "semantic_hash": "ceed592c036f9ef6cbe132a97f7c53a3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/HAMPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737226,
+    "ast_hash": "9ebe18f8d9b2b467712ee07fb4a4be57",
+    "semantic_hash": "9ebe18f8d9b2b467712ee07fb4a4be57",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/JENPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737311,
+    "ast_hash": "98455c68699493a378d8fabeb197bf4d",
+    "semantic_hash": "98455c68699493a378d8fabeb197bf4d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/JENPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737392,
+    "ast_hash": "7df028510f976f3fb801aeb6ad56aa02",
+    "semantic_hash": "7df028510f976f3fb801aeb6ad56aa02",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/JENPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737469,
+    "ast_hash": "402317a87d8750842ebdeea55161c73f",
+    "semantic_hash": "402317a87d8750842ebdeea55161c73f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/JENPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737552,
+    "ast_hash": "a16c0289e8614a7f972fddbeddd49348",
+    "semantic_hash": "a16c0289e8614a7f972fddbeddd49348",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/LOCPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737636,
+    "ast_hash": "cfd18032a5eb40bfdb7525f329f3569c",
+    "semantic_hash": "cfd18032a5eb40bfdb7525f329f3569c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/LOCPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737714,
+    "ast_hash": "abe270f1a338babeb9d01142f872d521",
+    "semantic_hash": "abe270f1a338babeb9d01142f872d521",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/LOCPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87378,
+    "ast_hash": "aff15f8f346a3de864c1fe1a327dddb7",
+    "semantic_hash": "aff15f8f346a3de864c1fe1a327dddb7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/LOCPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737884,
+    "ast_hash": "eef8efb60ebba0da330cd155cbdd8baa",
+    "semantic_hash": "eef8efb60ebba0da330cd155cbdd8baa",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/MARPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8737972,
+    "ast_hash": "a1e0ce2950c1faae5ff97548b31638d0",
+    "semantic_hash": "a1e0ce2950c1faae5ff97548b31638d0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/MARPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873804,
+    "ast_hash": "818bd28fc875094897a776b1323e977b",
+    "semantic_hash": "818bd28fc875094897a776b1323e977b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/MARPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738134,
+    "ast_hash": "5b78b6ddf4841900f9828b3808421c1c",
+    "semantic_hash": "5b78b6ddf4841900f9828b3808421c1c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/MARPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738222,
+    "ast_hash": "2312b17a4963084f7ff36e1fed0a5f88",
+    "semantic_hash": "2312b17a4963084f7ff36e1fed0a5f88",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/OTHPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738306,
+    "ast_hash": "f0a0ea795eb6cc49f59df7efa7970d2f",
+    "semantic_hash": "f0a0ea795eb6cc49f59df7efa7970d2f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/OTHPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873841,
+    "ast_hash": "992e6059302dc4ecc524c6b9708f992e",
+    "semantic_hash": "992e6059302dc4ecc524c6b9708f992e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/OTHPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738496,
+    "ast_hash": "745dd3a02bb23778b205930e7a06957e",
+    "semantic_hash": "745dd3a02bb23778b205930e7a06957e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/OTHPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873859,
+    "ast_hash": "979da6dd02584a564169d43a9cc68c33",
+    "semantic_hash": "979da6dd02584a564169d43a9cc68c33",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/PHAPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873866,
+    "ast_hash": "0442023827c938280a4d23bffe3b39a9",
+    "semantic_hash": "0442023827c938280a4d23bffe3b39a9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/PHAPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738735,
+    "ast_hash": "cb46667e5081c6c70e3546a7a3a3f704",
+    "semantic_hash": "cb46667e5081c6c70e3546a7a3a3f704",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/PHAPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873881,
+    "ast_hash": "a9891705a743e44b1a547eebdc47e5d9",
+    "semantic_hash": "a9891705a743e44b1a547eebdc47e5d9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/PHAPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738885,
+    "ast_hash": "4e31702c3928a2e7ccc7f825a8bf4bf0",
+    "semantic_hash": "4e31702c3928a2e7ccc7f825a8bf4bf0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/RIFPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8738964,
+    "ast_hash": "3386fd52d9b89452c273f53a5452cd10",
+    "semantic_hash": "3386fd52d9b89452c273f53a5452cd10",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/RIFPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873903,
+    "ast_hash": "aba3aa31fe5c9a691e5aa410a5aedaa0",
+    "semantic_hash": "aba3aa31fe5c9a691e5aa410a5aedaa0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/RIFPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873912,
+    "ast_hash": "76da3d7d3a395c261d144b4c209b1934",
+    "semantic_hash": "76da3d7d3a395c261d144b4c209b1934",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/RIFPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87392,
+    "ast_hash": "00d5d6ef1760b4f2fc7a691862b7e90b",
+    "semantic_hash": "00d5d6ef1760b4f2fc7a691862b7e90b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/SHAPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739288,
+    "ast_hash": "b7de916587faccd539118c98c159ea11",
+    "semantic_hash": "b7de916587faccd539118c98c159ea11",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/SHAPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739398,
+    "ast_hash": "47a259c5aace62a9b046bc90cda2dc2e",
+    "semantic_hash": "47a259c5aace62a9b046bc90cda2dc2e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/SHAPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739486,
+    "ast_hash": "bd194aed7bdcf1251ae31d16c5956acb",
+    "semantic_hash": "bd194aed7bdcf1251ae31d16c5956acb",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/SHAPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.873964,
+    "ast_hash": "6e063be86b8d834fee65534011fb3de6",
+    "semantic_hash": "6e063be86b8d834fee65534011fb3de6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_GI.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739727,
+    "ast_hash": "3a6c25d49e6f25547d1c26027ccd6e72",
+    "semantic_hash": "3a6c25d49e6f25547d1c26027ccd6e72",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_GI.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739834,
+    "ast_hash": "6fcb11c48695b011372ddc2baee07761",
+    "semantic_hash": "6fcb11c48695b011372ddc2baee07761",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_GI.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739898,
+    "ast_hash": "b5ded864a1b3bb44bf1efadb2278b6e9",
+    "semantic_hash": "b5ded864a1b3bb44bf1efadb2278b6e9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_GI.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8739989,
+    "ast_hash": "be56d685b923bce580561984f24a2107",
+    "semantic_hash": "be56d685b923bce580561984f24a2107",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_TBL.choice000.thr0.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740082,
+    "ast_hash": "7bf01fb511e2024ef27b4fdb4b0a2f20",
+    "semantic_hash": "7bf01fb511e2024ef27b4fdb4b0a2f20",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_TBL.choice000.thr128.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740172,
+    "ast_hash": "792989511b30ad18cf9eb502a9f57477",
+    "semantic_hash": "792989511b30ad18cf9eb502a9f57477",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_TBL.choice000.thr192.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740256,
+    "ast_hash": "b211aa92db9a4e4bdaa0e33b5d4cfc1e",
+    "semantic_hash": "b211aa92db9a4e4bdaa0e33b5d4cfc1e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_selected_frame_maps/TERPCK_TBL.choice000.thr64.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740342,
+    "ast_hash": "9f74f54bdc151328259ed3015b07925e",
+    "semantic_hash": "9f74f54bdc151328259ed3015b07925e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/BMAPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740418,
+    "ast_hash": "4d5a4239fc048af81e8de2bd77be6c6c",
+    "semantic_hash": "4d5a4239fc048af81e8de2bd77be6c6c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/HAMPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740509,
+    "ast_hash": "6892d65c21da32e924232acb1482f965",
+    "semantic_hash": "6892d65c21da32e924232acb1482f965",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/JENPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740587,
+    "ast_hash": "cd62653c299640484e585b5e834d4d4e",
+    "semantic_hash": "cd62653c299640484e585b5e834d4d4e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/LOCPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740666,
+    "ast_hash": "609af3f03f31de10a80a2616f8360409",
+    "semantic_hash": "609af3f03f31de10a80a2616f8360409",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/MARPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740737,
+    "ast_hash": "42476c197c3033bcfbc0b628b6c3298c",
+    "semantic_hash": "42476c197c3033bcfbc0b628b6c3298c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/OTHPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740826,
+    "ast_hash": "017856f622af3400a56c153e5092fd26",
+    "semantic_hash": "017856f622af3400a56c153e5092fd26",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/PHAPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874089,
+    "ast_hash": "251067e24ec1d0c6018a8199813f7348",
+    "semantic_hash": "251067e24ec1d0c6018a8199813f7348",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/RIFPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8740957,
+    "ast_hash": "03d28068db6271e006092acabc24e408",
+    "semantic_hash": "03d28068db6271e006092acabc24e408",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/SHAPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741019,
+    "ast_hash": "9620765463460c4d8c5de6e973ecb873",
+    "semantic_hash": "9620765463460c4d8c5de6e973ecb873",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/TERPCK_GI.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874108,
+    "ast_hash": "ac2625c9eb633930034ab8062fc88264",
+    "semantic_hash": "ac2625c9eb633930034ab8062fc88264",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_maps/TERPCK_TBL.shape.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741145,
+    "ast_hash": "fe6c7aca9b9203bdcbd77a5d6077bbc5",
+    "semantic_hash": "fe6c7aca9b9203bdcbd77a5d6077bbc5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/BMAPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874123,
+    "ast_hash": "a8f823b9aadf11aa4b213d61993977d7",
+    "semantic_hash": "a8f823b9aadf11aa4b213d61993977d7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/HAMPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741307,
+    "ast_hash": "be72bcb8b9803bfec00de5d0fb4d687e",
+    "semantic_hash": "be72bcb8b9803bfec00de5d0fb4d687e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/JENPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874139,
+    "ast_hash": "f0682f173e27797a46d898b289c78357",
+    "semantic_hash": "f0682f173e27797a46d898b289c78357",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/LOCPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741481,
+    "ast_hash": "d6a676c777e43e4b4c90bdda16847dc5",
+    "semantic_hash": "d6a676c777e43e4b4c90bdda16847dc5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/MARPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874155,
+    "ast_hash": "3d60496048a65c6be572c88bc21a1628",
+    "semantic_hash": "3d60496048a65c6be572c88bc21a1628",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/OTHPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741627,
+    "ast_hash": "393ef666ed30920af12fef2dc5fe3f63",
+    "semantic_hash": "393ef666ed30920af12fef2dc5fe3f63",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/PHAPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741703,
+    "ast_hash": "0c7b977bd5d63b364140a60802eed1ba",
+    "semantic_hash": "0c7b977bd5d63b364140a60802eed1ba",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/RIFPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741794,
+    "ast_hash": "aa5fa5a04e148f83f150f39121b30b28",
+    "semantic_hash": "aa5fa5a04e148f83f150f39121b30b28",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/SHAPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8741875,
+    "ast_hash": "adc86635219ade77fa32940eed4bb5a2",
+    "semantic_hash": "adc86635219ade77fa32940eed4bb5a2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/TERPCK_GI.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874196,
+    "ast_hash": "dcb699d02505ff5e51b3f28e366f6da3",
+    "semantic_hash": "dcb699d02505ff5e51b3f28e366f6da3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pck_shape_ref_probes/TERPCK_TBL.shape_refs.probe.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742046,
+    "ast_hash": "1bab8e679ec30b3bf5f45075627a2ada",
+    "semantic_hash": "1bab8e679ec30b3bf5f45075627a2ada",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_cockpit_scr/HEAVY/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742132,
+    "ast_hash": "0cb2d0678ed1d0c0ac72ed4ca7210e6e",
+    "semantic_hash": "0cb2d0678ed1d0c0ac72ed4ca7210e6e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_cockpit_scr/LIGHT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742208,
+    "ast_hash": "071f9a51f325b3b20015ebad23090da9",
+    "semantic_hash": "071f9a51f325b3b20015ebad23090da9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_cockpit_scr/MAP/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742297,
+    "ast_hash": "0feec5fe0f0e4c10bd2f8d22363116e0",
+    "semantic_hash": "0feec5fe0f0e4c10bd2f8d22363116e0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_cockpit_scr/MEDIUM/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742387,
+    "ast_hash": "04712adc997987019791d82324f9da69",
+    "semantic_hash": "04712adc997987019791d82324f9da69",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_cockpit_scr/STATUS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874249,
+    "ast_hash": "f9422b2112cc4c1358e51e5dc163c14a",
+    "semantic_hash": "f9422b2112cc4c1358e51e5dc163c14a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_cockpit_scr_remap/LIGHT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742578,
+    "ast_hash": "7430b890639c805b122e001f32e269ff",
+    "semantic_hash": "7430b890639c805b122e001f32e269ff",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_bmp/COCKPIT_TROPIC_bank0_low/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874267,
+    "ast_hash": "19a2b35eedf365eac0e323856cd99056",
+    "semantic_hash": "19a2b35eedf365eac0e323856cd99056",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_bmp/HUD_CYAN_TROPIC_bank0_low/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742754,
+    "ast_hash": "9d242a9de104fc6216b716cd258716db",
+    "semantic_hash": "9d242a9de104fc6216b716cd258716db",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_bmp/HUD_NUMS_TROPIC_bank0_low/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8742867,
+    "ast_hash": "1d5068ad1b5c9ab747b4a46fdf5a18df",
+    "semantic_hash": "1d5068ad1b5c9ab747b4a46fdf5a18df",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_bmp/STRUTS_TROPIC_bank0_low/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874297,
+    "ast_hash": "56c8e62226beaf1dec53f5e110e5c1ae",
+    "semantic_hash": "56c8e62226beaf1dec53f5e110e5c1ae",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_fnt/6X6/6X6/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.874306,
+    "ast_hash": "dd97382eabd7138dcc3fc646cc562982",
+    "semantic_hash": "dd97382eabd7138dcc3fc646cc562982"
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_fnt/6X6/index.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8745668,
+    "ast_hash": "d4b08bf306b294d2813755d71837fa9b",
+    "semantic_hash": "d4b08bf306b294d2813755d71837fa9b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_fnt/6X6B/6X6B/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8745766,
+    "ast_hash": "6119aa97ded1a91560896ee841564cd9",
+    "semantic_hash": "6119aa97ded1a91560896ee841564cd9"
+  },
+  "Mech1989-Recoded-main/research/extract/phase9_hud_fnt/6X6B/index.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8747818,
+    "ast_hash": "501ed2b64097bce05833e8f1b09305cf",
+    "semantic_hash": "501ed2b64097bce05833e8f1b09305cf",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_1PICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8747923,
+    "ast_hash": "11ea3b97a4c179c9fb169e6b09a34473",
+    "semantic_hash": "11ea3b97a4c179c9fb169e6b09a34473"
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_2PICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8749824,
+    "ast_hash": "e1775e390d2f049ee916977002f3e2ab",
+    "semantic_hash": "e1775e390d2f049ee916977002f3e2ab"
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_APICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.875162,
+    "ast_hash": "ab30908c973b5c5e29ae72bd081aa823",
+    "semantic_hash": "ab30908c973b5c5e29ae72bd081aa823"
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_CPICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8753395,
+    "ast_hash": "7fbac6edca8e319aed234f2c052d5c40",
+    "semantic_hash": "7fbac6edca8e319aed234f2c052d5c40"
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_FPICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8755202,
+    "ast_hash": "c15732d4d589f151ff45326690a5f92e",
+    "semantic_hash": "c15732d4d589f151ff45326690a5f92e"
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_GPICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8756962,
+    "ast_hash": "2821cac2775770b69d97091839825e2c",
+    "semantic_hash": "2821cac2775770b69d97091839825e2c"
+  },
+  "Mech1989-Recoded-main/research/extract/pics_bin_entries/MW_TPICS/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8758752,
+    "ast_hash": "14d531e55918974c81df5e5a1737dc43",
+    "semantic_hash": "14d531e55918974c81df5e5a1737dc43"
+  },
+  "Mech1989-Recoded-main/research/extract/probe/BAT.BMP.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8760533,
+    "ast_hash": "906b0f3ad46b0b08f6eb48deaf5169df",
+    "semantic_hash": "906b0f3ad46b0b08f6eb48deaf5169df",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/probe/BTECHSND.SND.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876064,
+    "ast_hash": "102974ed6460d7febafea856680861b4",
+    "semantic_hash": "102974ed6460d7febafea856680861b4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/probe/HEAVY.SCR.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8760738,
+    "ast_hash": "7ccbca0cec5c334db30b2cb14fa4be04",
+    "semantic_hash": "7ccbca0cec5c334db30b2cb14fa4be04",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered/POINT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876083,
+    "ast_hash": "ca0f7246d9342bc4fb9b8ea8b53436bc",
+    "semantic_hash": "ca0f7246d9342bc4fb9b8ea8b53436bc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/BAT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8760927,
+    "ast_hash": "acd9ed008799e0eab8a38783590f9ab7",
+    "semantic_hash": "acd9ed008799e0eab8a38783590f9ab7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/COCKPIT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761008,
+    "ast_hash": "381f86640d54d0c7dd75b7eb00ab6cad",
+    "semantic_hash": "381f86640d54d0c7dd75b7eb00ab6cad",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/DIGITS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761082,
+    "ast_hash": "c92c550c2ebd5bbb84d261e4a4daeae7",
+    "semantic_hash": "c92c550c2ebd5bbb84d261e4a4daeae7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/DOTS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876117,
+    "ast_hash": "0debb8e6c3f2b7766fd54c882307211e",
+    "semantic_hash": "0debb8e6c3f2b7766fd54c882307211e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/HUD_CYAN/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761263,
+    "ast_hash": "65e27e41a573aa7e50207f8627421fb4",
+    "semantic_hash": "65e27e41a573aa7e50207f8627421fb4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/HUD_NUMS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761332,
+    "ast_hash": "e3804274ef89712ede21f0cf8fe02d14",
+    "semantic_hash": "e3804274ef89712ede21f0cf8fe02d14",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/JEN/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876142,
+    "ast_hash": "b76a3874d8874c82a6e6d585aea5797f",
+    "semantic_hash": "b76a3874d8874c82a6e6d585aea5797f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/LOC/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761508,
+    "ast_hash": "61bc3def2ec8437e94d5b4be202a73b5",
+    "semantic_hash": "61bc3def2ec8437e94d5b4be202a73b5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/MAR/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761597,
+    "ast_hash": "1c46be1b6bb4f0da8eeeee4526fd6751",
+    "semantic_hash": "1c46be1b6bb4f0da8eeeee4526fd6751",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/PHO/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876171,
+    "ast_hash": "ca4b2c1e3ad8f0c0a94446cc4386de37",
+    "semantic_hash": "ca4b2c1e3ad8f0c0a94446cc4386de37",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/POINT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761797,
+    "ast_hash": "a7540153d008c47e96a2b5c096791d07",
+    "semantic_hash": "a7540153d008c47e96a2b5c096791d07",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/PROMPT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8761895,
+    "ast_hash": "588ff97528c6dd1ce8984f2832e9dca0",
+    "semantic_hash": "588ff97528c6dd1ce8984f2832e9dca0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/RIF/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762002,
+    "ast_hash": "adfca5ed7ae1a9dea648486d96e1bd67",
+    "semantic_hash": "adfca5ed7ae1a9dea648486d96e1bd67",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/SHA/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762107,
+    "ast_hash": "8d6859c94dde1d9e3cf0b980c805494f",
+    "semantic_hash": "8d6859c94dde1d9e3cf0b980c805494f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/SM_MECHS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762188,
+    "ast_hash": "13e55796845d6cbc671008282e21810f",
+    "semantic_hash": "13e55796845d6cbc671008282e21810f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/STRUTS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762271,
+    "ast_hash": "dab53e5469c85495df3c580fdd341cba",
+    "semantic_hash": "dab53e5469c85495df3c580fdd341cba",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_bmp_png_display/WAR/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762348,
+    "ast_hash": "9563295d5a3b1d73b07e3d903c2c695d",
+    "semantic_hash": "9563295d5a3b1d73b07e3d903c2c695d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_scr_png_display/HEAVY/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876244,
+    "ast_hash": "287ba59bfebf5b5fbd6f31e1b672a397",
+    "semantic_hash": "287ba59bfebf5b5fbd6f31e1b672a397",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_scr_png_display/LIGHT/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762527,
+    "ast_hash": "9c66b772731be48e8303482b5f37a425",
+    "semantic_hash": "9c66b772731be48e8303482b5f37a425",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_scr_png_display/MAP/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762636,
+    "ast_hash": "6fbfe28d7d6965ab3db211fefb27796b",
+    "semantic_hash": "6fbfe28d7d6965ab3db211fefb27796b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_scr_png_display/MEDIUM/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876275,
+    "ast_hash": "3392e172d4c351ff0c297d3177a5182c",
+    "semantic_hash": "3392e172d4c351ff0c297d3177a5182c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_btech_scr_png_display/STATUS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8762844,
+    "ast_hash": "c9412a9d374c505d51d47cd17ebc38ae",
+    "semantic_hash": "c9412a9d374c505d51d47cd17ebc38ae",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_fnt_png_display/6X6/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876294,
+    "ast_hash": "d82b0c5b8e0c6ec4d7e6d7c83e148a1f",
+    "semantic_hash": "d82b0c5b8e0c6ec4d7e6d7c83e148a1f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_fnt_png_display/6X6B/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763046,
+    "ast_hash": "c0130fa67b89cb92f02f48a35a9bba84",
+    "semantic_hash": "c0130fa67b89cb92f02f48a35a9bba84",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_fnt_png_display/8X8B/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763142,
+    "ast_hash": "24ac5828ca2acb4bb15df58de7114a85",
+    "semantic_hash": "24ac5828ca2acb4bb15df58de7114a85",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_fnt_png_display/FOX88/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763247,
+    "ast_hash": "65a22d802566ee7532f99943534f3ed4",
+    "semantic_hash": "65a22d802566ee7532f99943534f3ed4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr000/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876333,
+    "ast_hash": "65d859f2c85952cbf6963571add2b9c9",
+    "semantic_hash": "65d859f2c85952cbf6963571add2b9c9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr032/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876344,
+    "ast_hash": "64debb425adcf6b6738e102043b840ff",
+    "semantic_hash": "64debb425adcf6b6738e102043b840ff",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr064/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763528,
+    "ast_hash": "01372426a31300abf6415e992ef5e6fe",
+    "semantic_hash": "01372426a31300abf6415e992ef5e6fe",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr096/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763635,
+    "ast_hash": "bd227a83a149bd6f0690dc0ecf090ee5",
+    "semantic_hash": "bd227a83a149bd6f0690dc0ecf090ee5",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763723,
+    "ast_hash": "d5165cb6cf989698d6af168db26ed68d",
+    "semantic_hash": "d5165cb6cf989698d6af168db26ed68d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr160/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763785,
+    "ast_hash": "86c23f6e055ec2f4aaa2bb6188d52d28",
+    "semantic_hash": "86c23f6e055ec2f4aaa2bb6188d52d28",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763871,
+    "ast_hash": "6f25e98f9aa5691471c6b8cd2a234801",
+    "semantic_hash": "6f25e98f9aa5691471c6b8cd2a234801",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL/choice0_thr224/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8763933,
+    "ast_hash": "764b12d7471e9680eed52e9d08c21c1d",
+    "semantic_hash": "764b12d7471e9680eed52e9d08c21c1d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr000/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764014,
+    "ast_hash": "78e7587875522ea404c27354b97b3020",
+    "semantic_hash": "78e7587875522ea404c27354b97b3020",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr032/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764079,
+    "ast_hash": "75022fa8f371396eb00ffbc1db68c39c",
+    "semantic_hash": "75022fa8f371396eb00ffbc1db68c39c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr064/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764162,
+    "ast_hash": "476ec31b99c59824eef25847149c0966",
+    "semantic_hash": "476ec31b99c59824eef25847149c0966",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr096/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764226,
+    "ast_hash": "d2825ac1a896becc61e9d9df8d93240f",
+    "semantic_hash": "d2825ac1a896becc61e9d9df8d93240f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764296,
+    "ast_hash": "8241035d165a47dea32a530a8afdac9c",
+    "semantic_hash": "8241035d165a47dea32a530a8afdac9c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr160/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764365,
+    "ast_hash": "da3fc57e5b3f2ff4b950360ad2541f48",
+    "semantic_hash": "da3fc57e5b3f2ff4b950360ad2541f48",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764434,
+    "ast_hash": "ec0ba76779fab57c5039cb7d041ee71a",
+    "semantic_hash": "ec0ba76779fab57c5039cb7d041ee71a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_recursive_ref_probe/JENPCK_TBL_min0/choice0_thr224/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764498,
+    "ast_hash": "bea4ae3476d7a92abde95a8998b01bfd",
+    "semantic_hash": "bea4ae3476d7a92abde95a8998b01bfd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764572,
+    "ast_hash": "17daf7c70fd9517351531eb439c50bb8",
+    "semantic_hash": "17daf7c70fd9517351531eb439c50bb8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764634,
+    "ast_hash": "ef664add96a7ea4fb8667281c13adbd1",
+    "semantic_hash": "ef664add96a7ea4fb8667281c13adbd1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr160/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764706,
+    "ast_hash": "f0027b6e176f9e3f969d6db35e4910a1",
+    "semantic_hash": "f0027b6e176f9e3f969d6db35e4910a1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764803,
+    "ast_hash": "5a40eb3090a21be93ff71f97b3d6cffa",
+    "semantic_hash": "5a40eb3090a21be93ff71f97b3d6cffa",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr224/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8764892,
+    "ast_hash": "426c7d7bec5efaf57bcd46f6d54a8b91",
+    "semantic_hash": "426c7d7bec5efaf57bcd46f6d54a8b91",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr32/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876496,
+    "ast_hash": "64a03daf3a015e7f761604b0b1c1e70a",
+    "semantic_hash": "64a03daf3a015e7f761604b0b1c1e70a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765025,
+    "ast_hash": "463e2363bbafa97c2f926e66f59e8ba8",
+    "semantic_hash": "463e2363bbafa97c2f926e66f59e8ba8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/JENPCK_TBL/choice0_thr96/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765159,
+    "ast_hash": "0005801ea451f27310e48a43965d421e",
+    "semantic_hash": "0005801ea451f27310e48a43965d421e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/LOCPCK_TBL/choice0_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765223,
+    "ast_hash": "0cf6825081d96cedc6aed486731dd03e",
+    "semantic_hash": "0cf6825081d96cedc6aed486731dd03e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/MARPCK_TBL/choice0_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765292,
+    "ast_hash": "5f83f0caffddef9ef40a280068fab1b2",
+    "semantic_hash": "5f83f0caffddef9ef40a280068fab1b2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/MARPCK_TBL/choice0_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765376,
+    "ast_hash": "bff5172137c66666e4c7abee8dc335a0",
+    "semantic_hash": "bff5172137c66666e4c7abee8dc335a0",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/MARPCK_TBL/choice0_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765438,
+    "ast_hash": "581a11d822de78bbf1ae08d934c4b644",
+    "semantic_hash": "581a11d822de78bbf1ae08d934c4b644",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/MARPCK_TBL/choice0_thr224/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765504,
+    "ast_hash": "31f0035fa6c304977238b4e0ba2c7062",
+    "semantic_hash": "31f0035fa6c304977238b4e0ba2c7062",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_ref_byte_pair_probe/MARPCK_TBL/choice0_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765569,
+    "ast_hash": "9603a66b7e45234ee6e63808f844419e",
+    "semantic_hash": "9603a66b7e45234ee6e63808f844419e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765628,
+    "ast_hash": "7ecb3b863910af827276187e06be6de8",
+    "semantic_hash": "7ecb3b863910af827276187e06be6de8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765714,
+    "ast_hash": "de6788351bf546a51b2cd4c64afbf829",
+    "semantic_hash": "de6788351bf546a51b2cd4c64afbf829",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr160/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765783,
+    "ast_hash": "094a694c063dc4b90b00f1ee9c914c5e",
+    "semantic_hash": "094a694c063dc4b90b00f1ee9c914c5e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765852,
+    "ast_hash": "c3b7c8797682737a9778f301038a3768",
+    "semantic_hash": "c3b7c8797682737a9778f301038a3768",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr224/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765922,
+    "ast_hash": "bb591e7613aacad0e4965e0d10bf7d45",
+    "semantic_hash": "bb591e7613aacad0e4965e0d10bf7d45",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr32/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8765988,
+    "ast_hash": "b9e36d7cf10eedc7a3d4fe0800dd6b9a",
+    "semantic_hash": "b9e36d7cf10eedc7a3d4fe0800dd6b9a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766062,
+    "ast_hash": "b41eaf40ae1bf84e56cc0c5f119e2655",
+    "semantic_hash": "b41eaf40ae1bf84e56cc0c5f119e2655",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice0_thr96/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766127,
+    "ast_hash": "fd4e0c775f4b295d3084e38c53c92ae4",
+    "semantic_hash": "fd4e0c775f4b295d3084e38c53c92ae4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice17_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766198,
+    "ast_hash": "b79ba0576136ed46f53c556b106b7958",
+    "semantic_hash": "b79ba0576136ed46f53c556b106b7958",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice17_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766265,
+    "ast_hash": "6b75c2911df3853854e7307ac7dee7b8",
+    "semantic_hash": "6b75c2911df3853854e7307ac7dee7b8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice17_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766341,
+    "ast_hash": "4635dc6b57c24c94cf98a1e920d3d4f2",
+    "semantic_hash": "4635dc6b57c24c94cf98a1e920d3d4f2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice17_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766437,
+    "ast_hash": "ce66ded622d2630247bc7c6d268d1cee",
+    "semantic_hash": "ce66ded622d2630247bc7c6d268d1cee",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice35_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766522,
+    "ast_hash": "0452dcc7252b9e73dc141a7892a7ea53",
+    "semantic_hash": "0452dcc7252b9e73dc141a7892a7ea53",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice35_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766596,
+    "ast_hash": "24ea89ae62255e2159fa558f8025c53c",
+    "semantic_hash": "24ea89ae62255e2159fa558f8025c53c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice35_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876666,
+    "ast_hash": "9fd777e0d05d99cb48c6dea85161d060",
+    "semantic_hash": "9fd777e0d05d99cb48c6dea85161d060",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice35_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766744,
+    "ast_hash": "0d166610eafcf8b4b4c6cad8f967cba4",
+    "semantic_hash": "0d166610eafcf8b4b4c6cad8f967cba4",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice43_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766806,
+    "ast_hash": "045c95e23663d1796e69f56eb683db83",
+    "semantic_hash": "045c95e23663d1796e69f56eb683db83",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice43_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766882,
+    "ast_hash": "cb9f9aa272b3bf5503e7d8b426a25ab1",
+    "semantic_hash": "cb9f9aa272b3bf5503e7d8b426a25ab1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice43_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8766944,
+    "ast_hash": "55a52ff7dfc048149f15a763764bec15",
+    "semantic_hash": "55a52ff7dfc048149f15a763764bec15",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice43_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876701,
+    "ast_hash": "4274725978337d4da64be10ab349900e",
+    "semantic_hash": "4274725978337d4da64be10ab349900e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice51_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8767087,
+    "ast_hash": "18e8da344eac9809f527de99113aca8c",
+    "semantic_hash": "18e8da344eac9809f527de99113aca8c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice51_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8767157,
+    "ast_hash": "340d4acaf24e880c6eea8005539c68bc",
+    "semantic_hash": "340d4acaf24e880c6eea8005539c68bc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice51_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8767245,
+    "ast_hash": "98fe0b08ef79f2916b8fd3b4f76e1246",
+    "semantic_hash": "98fe0b08ef79f2916b8fd3b4f76e1246",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/LOCPCK_TBL/choice51_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768024,
+    "ast_hash": "c6d640ba1d84258744394fe36e75d2e8",
+    "semantic_hash": "c6d640ba1d84258744394fe36e75d2e8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768125,
+    "ast_hash": "de2de2a9e2aff92cfe746a7476b19528",
+    "semantic_hash": "de2de2a9e2aff92cfe746a7476b19528",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768208,
+    "ast_hash": "9712b79cc2855e9e4b28bf8515608146",
+    "semantic_hash": "9712b79cc2855e9e4b28bf8515608146",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr160/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768282,
+    "ast_hash": "ee5e90a19322259e0a0f79b9e9f687b8",
+    "semantic_hash": "ee5e90a19322259e0a0f79b9e9f687b8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768349,
+    "ast_hash": "b3da5ed324acc97f3eff81a430407ced",
+    "semantic_hash": "b3da5ed324acc97f3eff81a430407ced",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr224/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768413,
+    "ast_hash": "823f870d7964ef765cea970ba8269550",
+    "semantic_hash": "823f870d7964ef765cea970ba8269550",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr32/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768504,
+    "ast_hash": "a950fe206d3e12fa9bbf890147a7414f",
+    "semantic_hash": "a950fe206d3e12fa9bbf890147a7414f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768568,
+    "ast_hash": "2660ff71be75d176beab628a5893e24e",
+    "semantic_hash": "2660ff71be75d176beab628a5893e24e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice0_thr96/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768647,
+    "ast_hash": "7f685bd6cdbb5cceda2570637792d497",
+    "semantic_hash": "7f685bd6cdbb5cceda2570637792d497",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice17_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768716,
+    "ast_hash": "694cbdd8bdaf6a190f07e019ecbca4bc",
+    "semantic_hash": "694cbdd8bdaf6a190f07e019ecbca4bc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice17_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768783,
+    "ast_hash": "e9a55fa478580b9eaaa472943b0fa59c",
+    "semantic_hash": "e9a55fa478580b9eaaa472943b0fa59c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice17_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768864,
+    "ast_hash": "71ecd09457d530e5cb7423a2039af1d6",
+    "semantic_hash": "71ecd09457d530e5cb7423a2039af1d6",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice17_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8768923,
+    "ast_hash": "ac697005bb6033a81a9fe5a383a93a5c",
+    "semantic_hash": "ac697005bb6033a81a9fe5a383a93a5c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice35_thr0/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876901,
+    "ast_hash": "c748a086be2de1202b9c4dc24395dd85",
+    "semantic_hash": "c748a086be2de1202b9c4dc24395dd85",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice35_thr128/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876908,
+    "ast_hash": "87c0b610426c17ce18de2453e6bbe78c",
+    "semantic_hash": "87c0b610426c17ce18de2453e6bbe78c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice35_thr192/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769147,
+    "ast_hash": "0e49330cbf23a21967c49729abe1ced9",
+    "semantic_hash": "0e49330cbf23a21967c49729abe1ced9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_selected_probe/MARPCK_TBL/choice35_thr64/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769224,
+    "ast_hash": "129edae2a51f56c7740f26933db7b670",
+    "semantic_hash": "129edae2a51f56c7740f26933db7b670",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/BMAPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769307,
+    "ast_hash": "3f8bc93e1b5db38daf944113dd1790c9",
+    "semantic_hash": "3f8bc93e1b5db38daf944113dd1790c9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/HAMPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87694,
+    "ast_hash": "e5b7734fda3bfadc6478b30c3cf42a40",
+    "semantic_hash": "e5b7734fda3bfadc6478b30c3cf42a40",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/JENPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.876948,
+    "ast_hash": "5a1ec3fb9bed8152fabcdbfee68ec47b",
+    "semantic_hash": "5a1ec3fb9bed8152fabcdbfee68ec47b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/LOCPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769562,
+    "ast_hash": "173fb456a8d566659f6a036346517906",
+    "semantic_hash": "173fb456a8d566659f6a036346517906",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/MARPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769648,
+    "ast_hash": "4e22871b89d6d19f318d9888734122d9",
+    "semantic_hash": "4e22871b89d6d19f318d9888734122d9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/OTHPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769732,
+    "ast_hash": "62bf88c30efdcf2fc98c1e54995d1555",
+    "semantic_hash": "62bf88c30efdcf2fc98c1e54995d1555",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/PHAPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769815,
+    "ast_hash": "f4aee94ef8f478715dd6f72765c2aee2",
+    "semantic_hash": "f4aee94ef8f478715dd6f72765c2aee2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/RIFPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769877,
+    "ast_hash": "1b107a785656cae7017219ab68b6edf8",
+    "semantic_hash": "1b107a785656cae7017219ab68b6edf8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/SHAPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8769965,
+    "ast_hash": "e6ffa747c452db087b3d9afd50f021b3",
+    "semantic_hash": "e6ffa747c452db087b3d9afd50f021b3",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/TERPCK_GI/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770034,
+    "ast_hash": "a946ed74427ad3b3ed18159d3ecf5155",
+    "semantic_hash": "a946ed74427ad3b3ed18159d3ecf5155",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pck_type0_probe/TERPCK_TBL/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.877011,
+    "ast_hash": "274554f38eb96da74330fd54a6c73477",
+    "semantic_hash": "274554f38eb96da74330fd54a6c73477",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_1PICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770187,
+    "ast_hash": "992522d0068f4c707e0e91479b1bf20d",
+    "semantic_hash": "992522d0068f4c707e0e91479b1bf20d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_2PICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770268,
+    "ast_hash": "20388aae759430dbbb20227d9262a2a1",
+    "semantic_hash": "20388aae759430dbbb20227d9262a2a1",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_APICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770359,
+    "ast_hash": "3dc5d06ba76244f309acc758825d8b33",
+    "semantic_hash": "3dc5d06ba76244f309acc758825d8b33",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_CPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770435,
+    "ast_hash": "daa2ffb903d6a3d1fa8b37603e40591b",
+    "semantic_hash": "daa2ffb903d6a3d1fa8b37603e40591b",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_FPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770514,
+    "ast_hash": "5f68871a5b15f8e57eff49d4c10faeee",
+    "semantic_hash": "5f68871a5b15f8e57eff49d4c10faeee",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_GPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.877058,
+    "ast_hash": "b98dceb2c691b518c94530da1eea922c",
+    "semantic_hash": "b98dceb2c691b518c94530da1eea922c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin/MW_TPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770716,
+    "ast_hash": "cd75bbec523deacffbc499618a17a814",
+    "semantic_hash": "cd75bbec523deacffbc499618a17a814",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_1PICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770778,
+    "ast_hash": "135ff09055b6132e59a9d8f6a343a16a",
+    "semantic_hash": "135ff09055b6132e59a9d8f6a343a16a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_2PICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770847,
+    "ast_hash": "993e7feb102c29aad6caba72780ad52e",
+    "semantic_hash": "993e7feb102c29aad6caba72780ad52e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_APICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770928,
+    "ast_hash": "3fc96cd1851008776c0bd1b6fec4a8f7",
+    "semantic_hash": "3fc96cd1851008776c0bd1b6fec4a8f7",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_CPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8770993,
+    "ast_hash": "fede5a898e16ddf0e5fd4ae7e9eca9ff",
+    "semantic_hash": "fede5a898e16ddf0e5fd4ae7e9eca9ff",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_FPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771067,
+    "ast_hash": "d5e0a0056c7ccc5dfb0ded626b885b96",
+    "semantic_hash": "d5e0a0056c7ccc5dfb0ded626b885b96",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_GPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771152,
+    "ast_hash": "a4fb3b9b00fd459a205045d3a04ac1fc",
+    "semantic_hash": "a4fb3b9b00fd459a205045d3a04ac1fc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_bin_png_display/MW_TPICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771217,
+    "ast_hash": "e190652ad25137ba318dd505641a3f8d",
+    "semantic_hash": "e190652ad25137ba318dd505641a3f8d",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_raw/MW_PICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771312,
+    "ast_hash": "45c409b9f8029bf3420da45a1293cfa8",
+    "semantic_hash": "45c409b9f8029bf3420da45a1293cfa8",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_raw/MW_PICS_selected/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771377,
+    "ast_hash": "e56d5ca19cafa900208e7d22a9a295b2",
+    "semantic_hash": "e56d5ca19cafa900208e7d22a9a295b2",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_raw_candidates_png_display/MW_PICS_full_scan/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.877146,
+    "ast_hash": "6122510fbeb0417371a472a96d2efa60",
+    "semantic_hash": "6122510fbeb0417371a472a96d2efa60",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/rendered_pics_raw_png_display/MW_PICS/render_manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771524,
+    "ast_hash": "aba37ab325a0e3c7e520132b6e808a0e",
+    "semantic_hash": "aba37ab325a0e3c7e520132b6e808a0e",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/extract/synthetic_smoke/out/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8771603,
+    "ast_hash": "a1389c1d40db37153c03413b4afb06a8",
+    "semantic_hash": "a1389c1d40db37153c03413b4afb06a8"
+  },
+  "Mech1989-Recoded-main/research/extract/synthetic_smoke/out_from_map/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8773792,
+    "ast_hash": "bf5fd975633e9c9d39c313b6e290d9a2",
+    "semantic_hash": "bf5fd975633e9c9d39c313b6e290d9a2"
+  },
+  "Mech1989-Recoded-main/research/extract/synthetic_smoke/synthetic.map.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.877534,
+    "ast_hash": "9f771ecf349ec52f4d4a3d697c2c77fc",
+    "semantic_hash": "9f771ecf349ec52f4d4a3d697c2c77fc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/jenpck/composite_000_001_002_003_004_005_006.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8775415,
+    "ast_hash": "d489ce5e6fae317774472f8a78fbe384",
+    "semantic_hash": "d489ce5e6fae317774472f8a78fbe384",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/jenpck/record_000.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8775473,
+    "ast_hash": "80732668dd947df01a35f363fec3b7fc",
+    "semantic_hash": "80732668dd947df01a35f363fec3b7fc",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/locpck/composite_000_001_002_003_004_005_006.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8775537,
+    "ast_hash": "24c9edbe65c4aa0350a99f4a912e6c7a",
+    "semantic_hash": "24c9edbe65c4aa0350a99f4a912e6c7a",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/locpck/record_000.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8775597,
+    "ast_hash": "50a82c8bfd8bc471dbe5ed741e135ee9",
+    "semantic_hash": "50a82c8bfd8bc471dbe5ed741e135ee9",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8775668,
+    "ast_hash": "d9ac0902e436051a3df6a8eb7e39ab2e",
+    "semantic_hash": "d9ac0902e436051a3df6a8eb7e39ab2e"
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/marpck/composite_000_001_002_003_004_005_006.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8776965,
+    "ast_hash": "80081058c161a2739c1b26a5d1c74657",
+    "semantic_hash": "80081058c161a2739c1b26a5d1c74657",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/marpck/record_000.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8777044,
+    "ast_hash": "01db8e8de51e626b0bf8ec20b3f83923",
+    "semantic_hash": "01db8e8de51e626b0bf8ec20b3f83923",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/screenshots/cpp_battle_viewer_phase2/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.877711,
+    "ast_hash": "4be65399fff8b04fa97d419bb7cb09bd",
+    "semantic_hash": "4be65399fff8b04fa97d419bb7cb09bd"
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/screenshots/cpp_battle_viewer_phase3/locpck_record_004_modes/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8778613,
+    "ast_hash": "5201a710e385e6ccdb032deddc581598",
+    "semantic_hash": "5201a710e385e6ccdb032deddc581598"
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/screenshots/gpu_viewer_control_mechs/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8780162,
+    "ast_hash": "f336405032d97c97dcc27724ea514f55",
+    "semantic_hash": "f336405032d97c97dcc27724ea514f55"
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/screenshots/original_cockpit/manifest.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8781555,
+    "ast_hash": "be4cfcc137e527f6ffe275d932100a65",
+    "semantic_hash": "be4cfcc137e527f6ffe275d932100a65"
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/shapck/composite_000_001_002_003_004_005_006.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8782995,
+    "ast_hash": "1a6ff20a2803ef968b9079e08a7a4612",
+    "semantic_hash": "1a6ff20a2803ef968b9079e08a7a4612",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/golden/3d_viewer/shapck/record_000.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8783066,
+    "ast_hash": "e10080148461798dde535cd00a5bb06c",
+    "semantic_hash": "e10080148461798dde535cd00a5bb06c",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/inventory/file_inventory.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8783135,
+    "ast_hash": "39756acd0b0d700315b991ef7c6bed55",
+    "semantic_hash": "39756acd0b0d700315b991ef7c6bed55",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/research/sm_mechs_out/summary.json": {
+    "mtime": 1797336314.258396,
+    "seen": 1797416709.878321,
+    "ast_hash": "01d69654ad7cab0783e77b2fcc3c87df",
+    "semantic_hash": "01d69654ad7cab0783e77b2fcc3c87df",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/src/audio/mt32_synth.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.878329,
+    "ast_hash": "866dc6a5d8534b482c9138faa7ed0b0b",
+    "semantic_hash": "866dc6a5d8534b482c9138faa7ed0b0b"
+  },
+  "Mech1989-Recoded-main/src/audio/mt32_synth.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8784547,
+    "ast_hash": "4192710eb6a460107d89241ef48a140d",
+    "semantic_hash": "4192710eb6a460107d89241ef48a140d"
+  },
+  "Mech1989-Recoded-main/src/audio/music_player.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8785737,
+    "ast_hash": "4921b9c96ae274093d43a375c6fd74ed",
+    "semantic_hash": "4921b9c96ae274093d43a375c6fd74ed"
+  },
+  "Mech1989-Recoded-main/src/audio/music_player.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8786943,
+    "ast_hash": "7e44d46ee2fae3c7e595e8c4aaec18f2",
+    "semantic_hash": "7e44d46ee2fae3c7e595e8c4aaec18f2"
+  },
+  "Mech1989-Recoded-main/src/audio/original_music.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8788152,
+    "ast_hash": "f90015b711258256e5dfdeb6fc603536",
+    "semantic_hash": "f90015b711258256e5dfdeb6fc603536"
+  },
+  "Mech1989-Recoded-main/src/audio/original_music.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8789313,
+    "ast_hash": "1d1724478376fcaaa5a436f138be8e25",
+    "semantic_hash": "1d1724478376fcaaa5a436f138be8e25"
+  },
+  "Mech1989-Recoded-main/src/audio/pc_speaker.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8790545,
+    "ast_hash": "63d77a14ecb05308ec0011b64cb983e4",
+    "semantic_hash": "63d77a14ecb05308ec0011b64cb983e4"
+  },
+  "Mech1989-Recoded-main/src/audio/pc_speaker.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.879176,
+    "ast_hash": "d37e3ebc3c3a650b8a505ee33e27ed8f",
+    "semantic_hash": "d37e3ebc3c3a650b8a505ee33e27ed8f"
+  },
+  "Mech1989-Recoded-main/src/audio/speaker_player.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8792927,
+    "ast_hash": "bd111f54f7e3f790113d312019c3d429",
+    "semantic_hash": "bd111f54f7e3f790113d312019c3d429"
+  },
+  "Mech1989-Recoded-main/src/audio/speaker_player.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8794138,
+    "ast_hash": "ea4deff26c3749d690cb7131cceb7003",
+    "semantic_hash": "ea4deff26c3749d690cb7131cceb7003"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_ai_jump.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.87953,
+    "ast_hash": "9ee6aa46f732aa37f1e9ffade6822a18",
+    "semantic_hash": "9ee6aa46f732aa37f1e9ffade6822a18"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_ai_jump.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8796506,
+    "ast_hash": "f666c7a6e53837244c57a4a9455977ea",
+    "semantic_hash": "f666c7a6e53837244c57a4a9455977ea"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_hit_geometry.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.879766,
+    "ast_hash": "3cb8852d7b90d8f74df34260ea36c531",
+    "semantic_hash": "3cb8852d7b90d8f74df34260ea36c531"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_hit_geometry.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8798842,
+    "ast_hash": "5f874260c75af5b37164f15dda52e28e",
+    "semantic_hash": "5f874260c75af5b37164f15dda52e28e"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_lance_orders.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8799984,
+    "ast_hash": "4d1544da6b455ad7e7c7bc5a7288c4ad",
+    "semantic_hash": "4d1544da6b455ad7e7c7bc5a7288c4ad"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_module.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.880116,
+    "ast_hash": "d3993e74ac11a95127fd701a5a43bcef",
+    "semantic_hash": "d3993e74ac11a95127fd701a5a43bcef"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_module.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8802352,
+    "ast_hash": "ca2991810bc77d4de53f08b18d451812",
+    "semantic_hash": "ca2991810bc77d4de53f08b18d451812"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_opposition.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8803563,
+    "ast_hash": "04f1671794b5c5cf07428886f58977e2",
+    "semantic_hash": "04f1671794b5c5cf07428886f58977e2"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_opposition.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8804746,
+    "ast_hash": "1399bdc435aa727dd69c4fadcd539bb0",
+    "semantic_hash": "1399bdc435aa727dd69c4fadcd539bb0"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_placement.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8805907,
+    "ast_hash": "692a307e99b72e653509d925ae0c3fd9",
+    "semantic_hash": "692a307e99b72e653509d925ae0c3fd9"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_placement.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8807085,
+    "ast_hash": "f337c5ddd24a5ccd6e47c1ca498885b3",
+    "semantic_hash": "f337c5ddd24a5ccd6e47c1ca498885b3"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_posture.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8809085,
+    "ast_hash": "a17ecee5ed4b6a67c2445faafa4d6278",
+    "semantic_hash": "a17ecee5ed4b6a67c2445faafa4d6278"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_posture.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8810208,
+    "ast_hash": "60c9d4f510c29d189e03e7da5d420511",
+    "semantic_hash": "60c9d4f510c29d189e03e7da5d420511"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_setup.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.881135,
+    "ast_hash": "f4b9cf12ea672240951ef65fd32f5831",
+    "semantic_hash": "f4b9cf12ea672240951ef65fd32f5831"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_setup.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.881246,
+    "ast_hash": "7da589bbc2978b56ad0aa68cdbe18387",
+    "semantic_hash": "7da589bbc2978b56ad0aa68cdbe18387"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_world.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8813562,
+    "ast_hash": "91d31ae6d2557b1c83ee4fd375567203",
+    "semantic_hash": "91d31ae6d2557b1c83ee4fd375567203"
+  },
+  "Mech1989-Recoded-main/src/battle/battle_world.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8814733,
+    "ast_hash": "6cddc63e56d7f196cec47502efc99842",
+    "semantic_hash": "6cddc63e56d7f196cec47502efc99842"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_accepted_contract.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8815775,
+    "ast_hash": "27591effc09e071e22af0fd772fc6fda",
+    "semantic_hash": "27591effc09e071e22af0fd772fc6fda"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_ammunition.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.881679,
+    "ast_hash": "99563c10b815ed09cca7c0ec002f0939",
+    "semantic_hash": "99563c10b815ed09cca7c0ec002f0939"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_ammunition.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.88178,
+    "ast_hash": "d8ece783e4fc1911d6fbb268e77b441d",
+    "semantic_hash": "d8ece783e4fc1911d6fbb268e77b441d"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_contracts.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8818905,
+    "ast_hash": "ac4be74abf77a53791321d703a5a4a45",
+    "semantic_hash": "ac4be74abf77a53791321d703a5a4a45"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_contracts.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8820016,
+    "ast_hash": "633d82c063f0843d0b2602649c867cbb",
+    "semantic_hash": "633d82c063f0843d0b2602649c867cbb"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_crew_state.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8821113,
+    "ast_hash": "11bdea3a474d907defc1c008d042463c",
+    "semantic_hash": "11bdea3a474d907defc1c008d042463c"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_ending.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8822203,
+    "ast_hash": "d3a3310a8d8a2fe41bb034046a5a8b14",
+    "semantic_hash": "d3a3310a8d8a2fe41bb034046a5a8b14"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_market.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.882325,
+    "ast_hash": "48419d22cec4499f6ea640dca5ef3e2b",
+    "semantic_hash": "48419d22cec4499f6ea640dca5ef3e2b"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_market.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8824325,
+    "ast_hash": "d996b47f91e2d79ed825f4071b0c9390",
+    "semantic_hash": "d996b47f91e2d79ed825f4071b0c9390"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_mech_persistence.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8825426,
+    "ast_hash": "b7fc28d4dd3c2bb3a564556edc279cce",
+    "semantic_hash": "b7fc28d4dd3c2bb3a564556edc279cce"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_mech_persistence.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.882649,
+    "ast_hash": "515f01e403a77a0cbf1a94a4c4075d69",
+    "semantic_hash": "515f01e403a77a0cbf1a94a4c4075d69"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_recruitment.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.882754,
+    "ast_hash": "e00bdfa8ddda080f1d296a8ebe0bcc93",
+    "semantic_hash": "e00bdfa8ddda080f1d296a8ebe0bcc93"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_recruitment.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8828611,
+    "ast_hash": "435a7a75e28cf54a0ac0af9862ae0ff8",
+    "semantic_hash": "435a7a75e28cf54a0ac0af9862ae0ff8"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_repair.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.882966,
+    "ast_hash": "c846f4d70252092dd031316b1acc0f13",
+    "semantic_hash": "c846f4d70252092dd031316b1acc0f13"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_repair.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8830767,
+    "ast_hash": "06165c5090148c8cdbe78b5fd1896ebf",
+    "semantic_hash": "06165c5090148c8cdbe78b5fd1896ebf"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_result_state.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.883183,
+    "ast_hash": "133e25561881e7184f28c89c2d0e2227",
+    "semantic_hash": "133e25561881e7184f28c89c2d0e2227"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_salvage.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8832917,
+    "ast_hash": "2cd711769cd3e1cc59bd0eb49361aa38",
+    "semantic_hash": "2cd711769cd3e1cc59bd0eb49361aa38"
+  },
+  "Mech1989-Recoded-main/src/battle/campaign_salvage.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8834004,
+    "ast_hash": "7b07b575de54c57baaa5b5f8dee90aa1",
+    "semantic_hash": "7b07b575de54c57baaa5b5f8dee90aa1"
+  },
+  "Mech1989-Recoded-main/src/battle/mission_contract.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8835068,
+    "ast_hash": "d56d8151a7dc299125297b6d84b66dce",
+    "semantic_hash": "d56d8151a7dc299125297b6d84b66dce"
+  },
+  "Mech1989-Recoded-main/src/battle/mission_contract.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.883612,
+    "ast_hash": "192bcbef73b03354184c396adc302ce0",
+    "semantic_hash": "192bcbef73b03354184c396adc302ce0"
+  },
+  "Mech1989-Recoded-main/src/battle/original_rng.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8837128,
+    "ast_hash": "b7016aa92eefef77ec72ec5f90c64fa6",
+    "semantic_hash": "b7016aa92eefef77ec72ec5f90c64fa6"
+  },
+  "Mech1989-Recoded-main/src/legacy3d/shape_parser.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.883818,
+    "ast_hash": "20026b99d50f48d4aff11d9ffc1c83db",
+    "semantic_hash": "20026b99d50f48d4aff11d9ffc1c83db"
+  },
+  "Mech1989-Recoded-main/src/legacy3d/shape_parser.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8839307,
+    "ast_hash": "2d1af8784d7d5440daecb44bddb89344",
+    "semantic_hash": "2d1af8784d7d5440daecb44bddb89344"
+  },
+  "Mech1989-Recoded-main/src/legacy3d/terrain_parser.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8840365,
+    "ast_hash": "c1e9a1176b3fa815411ae266b9353ef2",
+    "semantic_hash": "c1e9a1176b3fa815411ae266b9353ef2"
+  },
+  "Mech1989-Recoded-main/src/legacy3d/terrain_parser.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8841436,
+    "ast_hash": "36d82e2aa33ee797f47c48c0d73b6e99",
+    "semantic_hash": "36d82e2aa33ee797f47c48c0d73b6e99"
+  },
+  "Mech1989-Recoded-main/src/main.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8842497,
+    "ast_hash": "52b0be5f90c71fef1b57a1fea5c9627a",
+    "semantic_hash": "52b0be5f90c71fef1b57a1fea5c9627a"
+  },
+  "Mech1989-Recoded-main/src/mech3d/mech_catalog.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.884349,
+    "ast_hash": "a015fcafb7552ead849fb889431ee18c",
+    "semantic_hash": "a015fcafb7552ead849fb889431ee18c"
+  },
+  "Mech1989-Recoded-main/src/mech3d/mech_catalog.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.884459,
+    "ast_hash": "d77f2bbb55a0497917102597f0803f10",
+    "semantic_hash": "d77f2bbb55a0497917102597f0803f10"
+  },
+  "Mech1989-Recoded-main/src/mech3d/mech_runtime_state.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8845677,
+    "ast_hash": "f7d4d20096285f1774a513eade134b26",
+    "semantic_hash": "f7d4d20096285f1774a513eade134b26"
+  },
+  "Mech1989-Recoded-main/src/mech3d/mech_runtime_state.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8846722,
+    "ast_hash": "75c0d77b42eedb42a0074b735571acec",
+    "semantic_hash": "75c0d77b42eedb42a0074b735571acec"
+  },
+  "Mech1989-Recoded-main/src/mech3d/model_assembly.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8848538,
+    "ast_hash": "47446871f10d1d1522c21de670b78b1d",
+    "semantic_hash": "47446871f10d1d1522c21de670b78b1d"
+  },
+  "Mech1989-Recoded-main/src/mech3d/model_assembly.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8849635,
+    "ast_hash": "ffd6de53f3122998d8eb1bf69aab626a",
+    "semantic_hash": "ffd6de53f3122998d8eb1bf69aab626a"
+  },
+  "Mech1989-Recoded-main/src/mech3d/model_geometry_patch.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8850718,
+    "ast_hash": "5f75d4e1f7342097b5e53e22e53a9291",
+    "semantic_hash": "5f75d4e1f7342097b5e53e22e53a9291"
+  },
+  "Mech1989-Recoded-main/src/mech3d/model_geometry_patch.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8851733,
+    "ast_hash": "b2282ea21f7b52feb653464f14383020",
+    "semantic_hash": "b2282ea21f7b52feb653464f14383020"
+  },
+  "Mech1989-Recoded-main/src/presentation/battle_audio.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8852758,
+    "ast_hash": "74179e55e2133cbb65e2cd9dfbc5497f",
+    "semantic_hash": "74179e55e2133cbb65e2cd9dfbc5497f"
+  },
+  "Mech1989-Recoded-main/src/presentation/battle_audio.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8853824,
+    "ast_hash": "1a4181e48192a7b9f4468fb81783765d",
+    "semantic_hash": "1a4181e48192a7b9f4468fb81783765d"
+  },
+  "Mech1989-Recoded-main/src/presentation/campaign_battle_gl_viewport.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8854837,
+    "ast_hash": "a4d53a197027a164de2f47e20f314f4b",
+    "semantic_hash": "a4d53a197027a164de2f47e20f314f4b"
+  },
+  "Mech1989-Recoded-main/src/presentation/campaign_battle_gl_viewport.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8855712,
+    "ast_hash": "75f53547e7e7f3b97ab1068a898185bb",
+    "semantic_hash": "75f53547e7e7f3b97ab1068a898185bb"
+  },
+  "Mech1989-Recoded-main/src/presentation/campaign_cockpit_compositor.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8856583,
+    "ast_hash": "02ea62ba7da39c83812da1c9ec143bc0",
+    "semantic_hash": "02ea62ba7da39c83812da1c9ec143bc0"
+  },
+  "Mech1989-Recoded-main/src/presentation/campaign_cockpit_compositor.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8857467,
+    "ast_hash": "c40b51cc2e01d3b8e372bebf1648a41d",
+    "semantic_hash": "c40b51cc2e01d3b8e372bebf1648a41d"
+  },
+  "Mech1989-Recoded-main/src/presentation/campaign_command_screen.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8858435,
+    "ast_hash": "832b47af182961833e532ead21e83bbc",
+    "semantic_hash": "832b47af182961833e532ead21e83bbc"
+  },
+  "Mech1989-Recoded-main/src/presentation/campaign_command_screen.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8859344,
+    "ast_hash": "0b031402455eac15b990bb2cc32bf203",
+    "semantic_hash": "0b031402455eac15b990bb2cc32bf203"
+  },
+  "Mech1989-Recoded-main/src/presentation/display_settings.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8860288,
+    "ast_hash": "872b5d6987935c00503a22bfacfe37aa",
+    "semantic_hash": "872b5d6987935c00503a22bfacfe37aa"
+  },
+  "Mech1989-Recoded-main/src/presentation/display_settings.h": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.886119,
+    "ast_hash": "e8bd1354ba326aa68d52ec722733b829",
+    "semantic_hash": "e8bd1354ba326aa68d52ec722733b829"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_actuator_salvage_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8862069,
+    "ast_hash": "533a42c9af13f5242c0fbd3abbbccd39",
+    "semantic_hash": "533a42c9af13f5242c0fbd3abbbccd39"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_ai_jump_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8862996,
+    "ast_hash": "1f887b3ef0dce314ecc145b10ebddd69",
+    "semantic_hash": "1f887b3ef0dce314ecc145b10ebddd69"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_audio_scene_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8863893,
+    "ast_hash": "a772b4762902bbedbc8545bc1016d649",
+    "semantic_hash": "a772b4762902bbedbc8545bc1016d649"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_audio_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8864806,
+    "ast_hash": "a3a66e73ef3035c77009e4caf46fd4bf",
+    "semantic_hash": "a3a66e73ef3035c77009e4caf46fd4bf"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_aws_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8865752,
+    "ast_hash": "9a2e2f4463f2b7ac4c0625bdb2dcf943",
+    "semantic_hash": "9a2e2f4463f2b7ac4c0625bdb2dcf943"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_collision_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8866715,
+    "ast_hash": "056c3f43728212c58ebf29f2acad76c6",
+    "semantic_hash": "056c3f43728212c58ebf29f2acad76c6"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_conclusion_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8867588,
+    "ast_hash": "c38a6eb19df27e24a0c24c2b34237b1d",
+    "semantic_hash": "c38a6eb19df27e24a0c24c2b34237b1d"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_damage_visuals_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8868492,
+    "ast_hash": "93ba4ec860c63cbab56193e6e85ebf7e",
+    "semantic_hash": "93ba4ec860c63cbab56193e6e85ebf7e"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_posture_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8869405,
+    "ast_hash": "e559483402188d9be4ccc15ab7915f0a",
+    "semantic_hash": "e559483402188d9be4ccc15ab7915f0a"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_sim_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8870304,
+    "ast_hash": "88df0d7a03de16d792f9048dfe9797f0",
+    "semantic_hash": "88df0d7a03de16d792f9048dfe9797f0"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_start_placement_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8871222,
+    "ast_hash": "18f35e76a10fcbab9ce6ebfffd095312",
+    "semantic_hash": "18f35e76a10fcbab9ce6ebfffd095312"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battle_viewer.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.887211,
+    "ast_hash": "c08bfe37ae05e401abf4c719702307f8",
+    "semantic_hash": "c08bfe37ae05e401abf4c719702307f8"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_battlemaster_feet_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8872988,
+    "ast_hash": "3a2ab1699f5220d8cc70a7972db5dfe7",
+    "semantic_hash": "3a2ab1699f5220d8cc70a7972db5dfe7"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_btech_armor_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8873858,
+    "ast_hash": "da76b16ead13c8202c1f004d65e3fcef",
+    "semantic_hash": "da76b16ead13c8202c1f004d65e3fcef"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_btech_components_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8874738,
+    "ast_hash": "0308798d4004cc236ff36d476816d2a2",
+    "semantic_hash": "0308798d4004cc236ff36d476816d2a2"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_accepted_gam_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8875597,
+    "ast_hash": "70b7dce4a96d6ac402a1773226d03aff",
+    "semantic_hash": "70b7dce4a96d6ac402a1773226d03aff"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_battle_adapter_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8876498,
+    "ast_hash": "2d3ece71fc227faeeb585c96b2c63beb",
+    "semantic_hash": "2d3ece71fc227faeeb585c96b2c63beb"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_contract_availability_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8877378,
+    "ast_hash": "83542d8871ab424d58ae13f5d53e989f",
+    "semantic_hash": "83542d8871ab424d58ae13f5d53e989f"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_crew_gam_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8878257,
+    "ast_hash": "d746a21959a5e2d3c510930b43e29c33",
+    "semantic_hash": "d746a21959a5e2d3c510930b43e29c33"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_deployment_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.887918,
+    "ast_hash": "356ae6512ae8d8768a9b5db5e246bc54",
+    "semantic_hash": "356ae6512ae8d8768a9b5db5e246bc54"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_ending_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8880055,
+    "ast_hash": "61d0e9172668876a9095034296874b82",
+    "semantic_hash": "61d0e9172668876a9095034296874b82"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_gam_corpus_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.888094,
+    "ast_hash": "bf46f22781a10e703ccff256e8452956",
+    "semantic_hash": "bf46f22781a10e703ccff256e8452956"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_launch_context_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8881817,
+    "ast_hash": "a1b43d6aef31433c237dee94cd5d16a1",
+    "semantic_hash": "a1b43d6aef31433c237dee94cd5d16a1"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_live_failure_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8882718,
+    "ast_hash": "e58a88e1e114928696b4ebc204637312",
+    "semantic_hash": "e58a88e1e114928696b4ebc204637312"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_live_victory_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8883638,
+    "ast_hash": "410cc09721837828c16757128b81316a",
+    "semantic_hash": "410cc09721837828c16757128b81316a"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_mech_market_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8884509,
+    "ast_hash": "62617a0f8258cbd8f3bef25cad0e9cec",
+    "semantic_hash": "62617a0f8258cbd8f3bef25cad0e9cec"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_mech_persistence_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.888539,
+    "ast_hash": "65fd1db2d87b0c8580d4b33efb39c06d",
+    "semantic_hash": "65fd1db2d87b0c8580d4b33efb39c06d"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_pilot_return_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8886266,
+    "ast_hash": "66b6ab3d2d093bafb84c42f99a707a22",
+    "semantic_hash": "66b6ab3d2d093bafb84c42f99a707a22"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_recruitment_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8887177,
+    "ast_hash": "8b7e22233bfc8161e1714e269b723a92",
+    "semantic_hash": "8b7e22233bfc8161e1714e269b723a92"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_repair_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.888863,
+    "ast_hash": "cd340b522234d06c421314f1b7e98f3d",
+    "semantic_hash": "cd340b522234d06c421314f1b7e98f3d"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_result_gam_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.888953,
+    "ast_hash": "38baf7c058b137653683a5114af1b9ba",
+    "semantic_hash": "38baf7c058b137653683a5114af1b9ba"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_rng_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8890448,
+    "ast_hash": "8de18b86ae827a8ef5a0830216326b80",
+    "semantic_hash": "8de18b86ae827a8ef5a0830216326b80"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_salvage_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.889133,
+    "ast_hash": "014c1e3910f42cc672284043288f0e50",
+    "semantic_hash": "014c1e3910f42cc672284043288f0e50"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_sequence_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8892202,
+    "ast_hash": "ec072000f8b1df0126f3f5b74841df1f",
+    "semantic_hash": "ec072000f8b1df0126f3f5b74841df1f"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_campaign_story_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8893096,
+    "ast_hash": "ae71277f7453a700811aa3c1068ddef0",
+    "semantic_hash": "ae71277f7453a700811aa3c1068ddef0"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_collision_damage_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8894122,
+    "ast_hash": "6292c5a5fffc5c877575ad88458f4eb3",
+    "semantic_hash": "6292c5a5fffc5c877575ad88458f4eb3"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_final_battle_validation_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8894956,
+    "ast_hash": "6b93c4fe2fcf5bb16381ac296e0346e5",
+    "semantic_hash": "6b93c4fe2fcf5bb16381ac296e0346e5"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_manual_lance_orders_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.889574,
+    "ast_hash": "9c77f3d385c69bacd451369085fdf7f1",
+    "semantic_hash": "9c77f3d385c69bacd451369085fdf7f1"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_mech_colors_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8896496,
+    "ast_hash": "f8140797e6ed2e8bfed2cb1a4ec45af8",
+    "semantic_hash": "f8140797e6ed2e8bfed2cb1a4ec45af8"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_model_assembly_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8897262,
+    "ast_hash": "757a8e75bda12e1d4ac4e1e5f26d9ab2",
+    "semantic_hash": "757a8e75bda12e1d4ac4e1e5f26d9ab2"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_mouselook_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8898032,
+    "ast_hash": "045b03a11da1e72b48bcc9abb87f7952",
+    "semantic_hash": "045b03a11da1e72b48bcc9abb87f7952"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_phase15_closure_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8898816,
+    "ast_hash": "df7f1d673d3dfd85c1c30977f4d6368f",
+    "semantic_hash": "df7f1d673d3dfd85c1c30977f4d6368f"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_phase16_validation_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.889957,
+    "ast_hash": "0008a05bdf3d350912ce4c3e2a66c59f",
+    "semantic_hash": "0008a05bdf3d350912ce4c3e2a66c59f"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_player_laser_geometry_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8900354,
+    "ast_hash": "2db12cf31fccbda176323138b39aa75e",
+    "semantic_hash": "2db12cf31fccbda176323138b39aa75e"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_release_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.890112,
+    "ast_hash": "b857358cd4c8f1e4fdc640448ee3b2d6",
+    "semantic_hash": "b857358cd4c8f1e4fdc640448ee3b2d6"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_ridge_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8901877,
+    "ast_hash": "27e5950c446799e6614bc198946a5052",
+    "semantic_hash": "27e5950c446799e6614bc198946a5052"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_shape_dump.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8902671,
+    "ast_hash": "4d1013d7ede4e09eb621856b0fc934b5",
+    "semantic_hash": "4d1013d7ede4e09eb621856b0fc934b5"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_speaker_scene_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8903425,
+    "ast_hash": "c69f50f2a1535f6e1fef79202ffdb680",
+    "semantic_hash": "c69f50f2a1535f6e1fef79202ffdb680"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_speaker_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.890419,
+    "ast_hash": "81b88e0b32ef666076410247ea915ec5",
+    "semantic_hash": "81b88e0b32ef666076410247ea915ec5"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_startup_display_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.890496,
+    "ast_hash": "00aafd74c348962f77e2ae28c0f817ec",
+    "semantic_hash": "00aafd74c348962f77e2ae28c0f817ec"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_terpck_gi_collision_smoke.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8905716,
+    "ast_hash": "dc18327d3ded56515c75517240eb7fb9",
+    "semantic_hash": "dc18327d3ded56515c75517240eb7fb9"
+  },
+  "Mech1989-Recoded-main/src/tools/mw_terrain_dump.cpp": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8906457,
+    "ast_hash": "556390f9dab6b4d91c13dcb2ba656e66",
+    "semantic_hash": "556390f9dab6b4d91c13dcb2ba656e66"
+  },
+  "Mech1989-Recoded-main/tools/bin_extractor/bin_extract.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8907256,
+    "ast_hash": "ca6f6adc034b70eb126c918330adcede",
+    "semantic_hash": "ca6f6adc034b70eb126c918330adcede"
+  },
+  "Mech1989-Recoded-main/tools/bmp_extractor/bmp_extract.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8908079,
+    "ast_hash": "89e4668cab3d8beef2bd4e0dec3bdff5",
+    "semantic_hash": "89e4668cab3d8beef2bd4e0dec3bdff5"
+  },
+  "Mech1989-Recoded-main/tools/fnt_extractor/export_fnt.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8908882,
+    "ast_hash": "47127d11ab20293e045acd8687e9529f",
+    "semantic_hash": "47127d11ab20293e045acd8687e9529f"
+  },
+  "Mech1989-Recoded-main/tools/gam_editor/gam_editor.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8909693,
+    "ast_hash": "2de75d3bb4006c39d4a98a533b1128d8",
+    "semantic_hash": "2de75d3bb4006c39d4a98a533b1128d8"
+  },
+  "Mech1989-Recoded-main/tools/mech89GL_viewer/mw1989_gpu.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.89105,
+    "ast_hash": "9fa79b9d5b07195c12431b185be1d220",
+    "semantic_hash": "9fa79b9d5b07195c12431b185be1d220"
+  },
+  "Mech1989-Recoded-main/tools/mech89GL_viewer/mw1989_runtime_shape.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8911278,
+    "ast_hash": "f8a5f872c1c830bea1631bec280de977",
+    "semantic_hash": "f8a5f872c1c830bea1631bec280de977"
+  },
+  "Mech1989-Recoded-main/tools/mech89GL_viewer/mw1989_tbl_to_mesh_v3.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8912034,
+    "ast_hash": "48d7962fcb9a50e6b4d9a204d941521d",
+    "semantic_hash": "48d7962fcb9a50e6b4d9a204d941521d"
+  },
+  "Mech1989-Recoded-main/tools/mech89GL_viewer/mw1989_viewer.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8912797,
+    "ast_hash": "5e705decc3cfd4391a65723d395e7c30",
+    "semantic_hash": "5e705decc3cfd4391a65723d395e7c30"
+  },
+  "Mech1989-Recoded-main/tools/mech89GL_viewer/validate_gpu_viewer.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8913562,
+    "ast_hash": "9534bad516284fb66d873beedcb22e10",
+    "semantic_hash": "9534bad516284fb66d873beedcb22e10"
+  },
+  "Mech1989-Recoded-main/tools/mw_pics_manual_viewer/_check.js": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8914323,
+    "ast_hash": "baca75e297a39f25019ab7d0a70c2fb9",
+    "semantic_hash": "baca75e297a39f25019ab7d0a70c2fb9"
+  },
+  "Mech1989-Recoded-main/tools/mw_pics_manual_viewer/coverage_report.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.891509,
+    "ast_hash": "96f4aff48cffdcad73d0d4add5a8d0dd",
+    "semantic_hash": "96f4aff48cffdcad73d0d4add5a8d0dd",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/tools/mw_pics_manual_viewer/export_manual_marks.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8915153,
+    "ast_hash": "492db2876a2073c818a7baf016925f21",
+    "semantic_hash": "492db2876a2073c818a7baf016925f21"
+  },
+  "Mech1989-Recoded-main/tools/mw_pics_manual_viewer/known_records.json": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8915954,
+    "ast_hash": "daf0c6b363d0aab1a9c9425f18ec4c5f",
+    "semantic_hash": "daf0c6b363d0aab1a9c9425f18ec4c5f",
+    "ast_empty": true
+  },
+  "Mech1989-Recoded-main/tools/pal_extractor/pal_extract.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.891601,
+    "ast_hash": "7b7be728ddeda635b7af5f8bdf19d936",
+    "semantic_hash": "7b7be728ddeda635b7af5f8bdf19d936"
+  },
+  "Mech1989-Recoded-main/tools/text_catalog_viewer/text_catalog_builder.py": {
+    "mtime": 1792431965.0,
+    "seen": 1797416709.8916843,
+    "ast_hash": "8d84208ccad88be996936d1fe5ab4486",
+    "semantic_hash": "8d84208ccad88be996936d1fe5ab4486"
+  },
+  "append_hitbox_guide.py": {
+    "mtime": 1797371293.905479,
+    "seen": 1797416709.8917623,
+    "ast_hash": "ae2adaabbe93236a706c3bbd50452a7f",
+    "semantic_hash": "ae2adaabbe93236a706c3bbd50452a7f"
+  },
+  "convert_mech1989.py": {
+    "mtime": 1797343525.7747722,
+    "seen": 1797416709.8918266,
+    "ast_hash": "e4ba51c4cc203f8c2f5d6140fdc0a559",
+    "semantic_hash": "e4ba51c4cc203f8c2f5d6140fdc0a559"
+  },
+  "convert_mech1989_all.py": {
+    "mtime": 1797347434.054774,
+    "seen": 1797416709.8918889,
+    "ast_hash": "e6cc648523e82dd80e2ef0633c752efa",
+    "semantic_hash": "e6cc648523e82dd80e2ef0633c752efa"
+  },
+  "convert_props_and_terrain.py": {
+    "mtime": 1797396755.0883298,
+    "seen": 1797416709.8919516,
+    "ast_hash": "ffef67e93cbf521883f544deb8556dbc",
+    "semantic_hash": "ffef67e93cbf521883f544deb8556dbc"
+  },
+  "hello.js": {
+    "mtime": 1797331192.2959118,
+    "seen": 1797416709.892028,
+    "ast_hash": "c9ba22828501fec2f725345a84ef2369",
+    "semantic_hash": "c9ba22828501fec2f725345a84ef2369"
+  },
+  "minimech_template.py": {
+    "mtime": 1797348975.318775,
+    "seen": 1797416709.8920987,
+    "ast_hash": "f65b17ad6bef203bec827ce313228ace",
+    "semantic_hash": "f65b17ad6bef203bec827ce313228ace"
+  },
+  "patch_lines.py": {
+    "mtime": 1797337076.9191363,
+    "seen": 1797416709.8921616,
+    "ast_hash": "bf3e4ca3959c1599c8ac2d8631fa1dc1",
+    "semantic_hash": "bf3e4ca3959c1599c8ac2d8631fa1dc1"
+  },
+  "preview_damage.py": {
+    "mtime": 1797348975.2867749,
+    "seen": 1797416709.8922231,
+    "ast_hash": "822689721b441c99aa1ecdaace3cbefc",
+    "semantic_hash": "822689721b441c99aa1ecdaace3cbefc"
+  },
+  "read_image.py": {
+    "mtime": 1797335858.1303957,
+    "seen": 1797416709.8922875,
+    "ast_hash": "98c361282058ff8a26f9d73cb684c82b",
+    "semantic_hash": "98c361282058ff8a26f9d73cb684c82b"
+  },
+  "sync_guides.py": {
+    "mtime": 1797371996.4128492,
+    "seen": 1797416709.892346,
+    "ast_hash": "767dfd44659fe4955c5ec9a07d4cc72e",
+    "semantic_hash": "767dfd44659fe4955c5ec9a07d4cc72e"
+  }
+}
