@@ -266,3 +266,41 @@
     * ダークウィング（Dark Wing）最終エンディング判定: `originalDarkWingEnding(result, context)` で `result == 0 && context == 99` のとき通常精算をバイパスしてエンディングへ突入。
     * エンディングデモ構成（`originalDarkWingEndingFrame`）: 全45フレーム（0〜4: 車両接近 / 5〜44: 群衆歓声＆トロフィー掲揚ループ）。
 ================================================================================
+■ 19. 全8機種初期弾薬数・2D6被弾部位確率テーブル・敵AI射撃間隔（第19章・実機解析）
+  1) 2D6 被弾部位確率テーブル（`battle_world.cpp:9825-9837` `originalAiLocation`）
+     - 命中時は 2D6（出目 `2〜12` -> インデックス `0〜10`）を振り、攻撃方向（4方向）に応じ以下で決定:
+       * 前面（Front） : `[4(CT), 1(RA), 1(RA), 3(RL), 7(RT), 4(CT), 6(LT), 2(LL), 0(LA), 0(LA), 8(HD)]`
+         -> 出目7(16.7%)=CT, 出目6(13.9%)=RT, 出目8(13.9%)=LT, 出目12(2.8%)=HD, 両腕計約22.2%, 両脚計約19.4%
+       * 背面（Rear）  : `[5(rCT), 1(RA), 1(RA), 3(RL), 7(RT), 5(rCT), 6(LT), 2(LL), 0(LA), 0(LA), 8(HD)]`
+       * 右側面（Right）: `[6(LT), 2(LL), 0(LA), 0(LA), 2(LL), 6(LT), 4(CT), 5(rCT), 1(RA), 3(RL), 8(HD)]`
+       * 左側面（Left） : `[7(RT), 3(RL), 1(RA), 1(RA), 3(RL), 7(RT), 4(CT), 5(rCT), 0(LA), 2(LL), 8(HD)]`
+  2) 敵AIの2D6命中判定＆射撃間隔（`battle_world.cpp:9869-9914`, `13152-13215`）
+     - 距離修正 `kRangeModifiers = {6, 2, 4, 6, 12}`、基本目標値 `target = (7 - gunnery) + rangeMod - 4`
+       + 射手移動修正（最大+2）+ 標的移動修正（最大+3、静止標的 -1、建物 -2）を 2D6 で判定。
+     - 射撃間隔（クールダウン）:
+       * battle_world.h:2547: uint64_t weaponCooldownTicks = 3;
+       * battle_world.h:2880: uint64_t weaponCooldownTicksRemaining = 0;
+       * battle_world.h:2950: uint64_t weaponCooldownTicksRemaining = 0;
+       * main.cpp:6935: pendingBattleStartParams_->weaponCooldownTicks = 3;
+       * main.cpp:13887: params.weaponCooldownTicks = 3;
+       * main.cpp:13993: params.weaponCooldownTicks = 3;
+       * battle_world.cpp:1975: if (combatant.weaponCooldownTicksRemaining == 0 &&
+       * battle_world.cpp:3294: snapshot.weaponCooldownTicksRemaining = combatant.weaponCooldownTicksRemaining;
+       * battle_world.cpp:3366: weapon.cooldownTicksOnFire = params.weaponCooldownTicks;
+       * battle_world.cpp:3403: combatant.weaponCooldownTicksRemaining =
+  3) 全8機種・弾薬プール最大容量（`catalogAmmunitionProfile` / 6プール: `[0:MG, 1:AC2, 2:AC5, 3:SRM2, 4:LRM5, 5:Reserve]`）
+     catalogAmmunitionProfile(
+         const std::string& presetId) {
+         const auto it = std::find_if(
+             kCatalogAmmunitionProfiles.begin(),
+             kCatalogAmmunitionProfiles.end(),
+             [&presetId](const CatalogAmmunitionProfileSpec& spec) {
+                 return matchesPreset(presetId, spec.presetId);
+             });
+         if (it == kCatalogAmmunitionProfiles.end()) {
+             throw std::runtime_error(
+                 "unknown mech ammunition profile: " + presetId);
+         }
+         return it->profile;
+     }
+================================================================================
