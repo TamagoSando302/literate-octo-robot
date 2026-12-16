@@ -10,7 +10,7 @@ from mw1989_runtime_shape import parse_runtime_records, _parse_type0_primitives
 u8 = lambda b, o: b[o]
 u16 = lambda b, o: struct.unpack_from('<H', b, o)[0]
 s16 = lambda b, o: struct.unpack_from('<h', b, o)[0]
-from convert_mech1989_all import record_triangles_colored, write_stl, write_glb, EGA_PALETTE
+from convert_mech1989_all import record_triangles_colored, write_stl, write_glb, normal, EGA_PALETTE
 
 BASE_DIR = Path(os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/research/extract/decoded_pck"))
 OUT_ROOT = Path("/sdcard/Download/MechWarrior_1989_Props_Output")
@@ -50,9 +50,9 @@ def make_sphere_triangles(center, radius, color_idx, rings=8, sectors=12):
             v2 = verts[(r + 1) * sectors + sn]
             v3 = verts[r * sectors + sn]
             if r != 0:
-                tris.append((0, v0, v1, v2, rgb))
+                tris.append((normal(v0, v1, v2), v0, v1, v2, rgb))
             if r != rings - 1:
-                tris.append((0, v0, v2, v3, rgb))
+                tris.append((normal(v0, v2, v3), v0, v2, v3, rgb))
     return tris
 
 def parse_decoded_shape_bin(bin_path):
@@ -112,7 +112,8 @@ def parse_decoded_shape_bin(bin_path):
                         if prim.kind.startswith("polygon") and len(idxs) >= 3:
                             for j in range(1, len(idxs) - 1):
                                 if max(idxs[0], idxs[j], idxs[j+1]) < len(vertices):
-                                    tris.append((pi, vertices[idxs[0]], vertices[idxs[j]], vertices[idxs[j+1]], rgb))
+                                    v0, v1, v2 = vertices[idxs[0]], vertices[idxs[j]], vertices[idxs[j+1]]
+                                    tris.append((normal(v0, v1, v2), v0, v1, v2, rgb))
                 elif ctype == 1:
                     rad = u16(buf, c + 2) / 64.0
                     c_idx = u8(buf, c + 4)
