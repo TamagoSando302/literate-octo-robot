@@ -10,7 +10,13 @@ from mw1989_runtime_shape import parse_runtime_records, _parse_type0_primitives
 u8 = lambda b, o: b[o]
 u16 = lambda b, o: struct.unpack_from('<H', b, o)[0]
 s16 = lambda b, o: struct.unpack_from('<h', b, o)[0]
-from convert_mech1989_all import record_triangles_colored, write_stl, write_glb, normal, EGA_PALETTE
+from convert_mech1989_all import record_triangles_colored, write_stl, write_glb, EGA_PALETTE
+def normal(a, b, c):
+    ux, uy, uz = b[0]-a[0], b[1]-a[1], b[2]-a[2]
+    vx, vy, vz = c[0]-a[0], c[1]-a[1], c[2]-a[2]
+    nx, ny, nz = uy*vz - uz*vy, uz*vx - ux*vz, ux*vy - uy*vx
+    l = math.hypot(nx, ny, nz) or 1.0
+    return (nx/l, ny/l, nz/l)
 
 BASE_DIR = Path(os.path.expanduser("~/literate-octo-robot/Mech1989-Recoded-main/research/extract/decoded_pck"))
 OUT_ROOT = Path("/sdcard/Download/MechWarrior_1989_Props_Output")
