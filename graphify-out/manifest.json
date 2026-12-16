@@ -9342,8 +9342,8 @@
     "semantic_hash": ""
   },
   "ALL_SCRIPTS_GUIDE.md": {
-    "mtime": 1797412002.7379303,
-    "seen": 1797412007.7542167,
+    "mtime": 1797405427.3573713,
+    "seen": 1797412087.7083108,
     "ast_hash": "eaf5843b07b9ed1c516df42032946d57",
     "semantic_hash": ""
   },
@@ -9354,9 +9354,45 @@
     "semantic_hash": ""
   },
   "PROJECT_MAP_AND_DATA_GUIDE.md": {
-    "mtime": 1797412002.7099304,
-    "seen": 1797412007.789338,
+    "mtime": 1797411963.5659304,
+    "seen": 1797412087.7426789,
     "ast_hash": "9b417b72791afcc12acef302212947dc",
+    "semantic_hash": ""
+  },
+  "AI_AGENT_BRIEFING.md": {
+    "mtime": 1797350975.4747758,
+    "seen": 1797412087.7081692,
+    "ast_hash": "2ead39a179be910c5a43cf61cbc60482",
+    "semantic_hash": ""
+  },
+  "HANDOVER.md": {
+    "mtime": 1797340427.9867706,
+    "seen": 1797412087.7086444,
+    "ast_hash": "031e2a0e646618646ba4777daa33827a",
+    "semantic_hash": ""
+  },
+  "LATEST_SCRIPTS_COLLECTION.md": {
+    "mtime": 1797344424.6587727,
+    "seen": 1797412087.7087593,
+    "ast_hash": "e54db1d9952203e41723603180b83de7",
+    "semantic_hash": ""
+  },
+  "MECH1989_MANUAL.md": {
+    "mtime": 1797350975.446776,
+    "seen": 1797412087.7088737,
+    "ast_hash": "50e758cd44e492b37ce8a9df39883de6",
+    "semantic_hash": ""
+  },
+  "SESSION_LOG_20261216.md": {
+    "mtime": 1797349708.9947753,
+    "seen": 1797412087.7427864,
+    "ast_hash": "4ee1a91c6f36d81817ad7798087a4fdb",
+    "semantic_hash": ""
+  },
+  "TERMUX_BASIC_COMMANDS.md": {
+    "mtime": 1797344848.178773,
+    "seen": 1797412087.7428415,
+    "ast_hash": "2c7eb1ea96ad29647f80ae57b56621cf",
     "semantic_hash": ""
   }
 }
