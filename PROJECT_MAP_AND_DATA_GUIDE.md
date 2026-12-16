@@ -242,3 +242,16 @@
     * 実装時は「正面から向かい合った状態で、画面右側にある3Dパーツ＝`LL`/`LA`、画面左側にある3Dパーツ＝`RL`/`RA`」
       となるよう 3D メッシュ名と部位コード（`LA`/`RA`/`LL`/`RL`）の対応を必ず統一すること。
 ================================================================================
+■ 17. キャンペーン戦略・経済・修理・サルベージ・傭兵雇用（MW_MAIN.EXE DS=0x8d00）
+  - `src/battle/campaign_market.cpp` (31〜149行 `decodeOriginalMarketTables`)
+    * メック基本価格テーブル: `MW_MAIN.EXE` `ds + 0x305f + i*2`（`ds = 0x8d00`）。
+    * マーケット出品抽選: 惑星ランク `tier` に応じ最大 `12 / tier` 機を抽選（`roll<60`: light, `<90`: heavy, `>=90`: junk）。
+  - `src/battle/campaign_repair.cpp` (5〜95行 `originalRepairTotalCost`)
+    * シャーシ別修理単価ポインタ: `ds + 0x3c1b + chassis * 2`。
+    * 修理単価補正: `adjusted = base + (base * factor / 100u)`（装甲・内部構造・損傷セクション合計に乗算）。
+  - `src/battle/campaign_salvage.cpp` (47〜86行 `originalSalvageAward`)
+    * シャーシID対応（`BTECH DS:09CC`）: `{0:Locust, 2:Jenner, 3:Phoenix Hawk, 4:Shadow Hawk, 6:Rifleman, 7:Warhammer, 8:Marauder, 9:BattleMaster}`。
+    * 戦利品査定式: 残存状態 `condition <= 35` はスクラップ売却（`scrapTons * 10`）、`> 35` は機体売却（`((priceCoeff[tier-1]-1) * condition * basePrice + 500) / 1000`）。
+  - `src/battle/campaign_recruitment.cpp` (25〜48行)
+    * 全41名のパイロットプールから経済ランク `economyTier` に応じ `rng(9 - 2 * economyTier) + 1` 名を求人提示。
+================================================================================
