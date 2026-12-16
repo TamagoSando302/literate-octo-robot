@@ -181,3 +181,14 @@
       - 中量級（Medium: Phoenix Hawk, Shadow Hawk）: `301 px`
       - 重量・強襲級（Heavy / Assault 4機種）  : `320 px`
 ================================================================================
+
+■ 13. レーザー＆PPCビームの描画・持続時間・空中迎撃仕様
+  - `src/battle/battle_module.cpp` (200〜270行 `immediateBeamFromSnapshot`)
+    * 対象武器: `small_laser`, `medium_laser`, `large_laser`, `ppc` の4種（`machine_gun` は銃口フラッシュのみ）。
+    * 表示時間: `kProvisionalLifetimeTicks = 2u`（発射後 `1〜2` シミュレーションティックの間だけ表示）。
+  - `src/presentation/campaign_battle_gl_viewport.cpp` (470〜510行 `mountedBeamForScene`)
+    * 四角柱の3Dビームシェルとして描画。コックピット視点で銃口がカメラ後方にある場合は、左右・上下位置を
+      維持したまま奥行きだけをニアクリップ前方（`25.0 + 5.0 = 30.0`）へ押し出して分裂表示を防止。
+  - `src/battle/battle_world.cpp` (13722〜13741行)
+    * レーザーの命中優先順位: ① 飛来ミサイル（空中迎撃） → ② 敵メック（3Dポリゴン） → ③ 目標建物。
+================================================================================
